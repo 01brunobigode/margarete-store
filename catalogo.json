@@ -3,7 +3,7 @@
   "atualizadoEm": "2026-12-19",
   "config": {
     "loja": "Margarete Store",
-    "whatsapp": "5511976046841",
+    "whatsapp": "5511976173954",
     "banner": "Beleza e cuidado à pronta entrega",
     "beneficio": {
       "ativo": false,
@@ -44,7 +44,7 @@
       "precoConfirmado": true,
       "descricao": "Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.",
       "foto": "imagens/lily.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": true,
       "novo": false,
       "maisVendido": false
@@ -63,7 +63,7 @@
       "precoConfirmado": true,
       "descricao": "Perfume masculino clássico, intenso e marcante, com notas amadeiradas.",
       "foto": "imagens/malbec.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": true,
       "novo": false,
       "maisVendido": false
