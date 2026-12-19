@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8edf2"/>
+      <stop offset="1" stop-color="#e7b8c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="700" fill="url(#bg)"/>
+  <circle cx="350" cy="290" r="118" fill="#fff" opacity=".72"/>
+  <path d="M350 198c-58 0-106 47-106 106 0 72 106 171 106 171s106-99 106-171c0-59-48-106-106-106zm0 147a44 44 0 1 1 0-88 44 44 0 0 1 0 88z" fill="#9c1d4b"/>
+  <text x="350" y="535" text-anchor="middle" fill="#721535" font-family="Arial,sans-serif" font-size="34" font-weight="700">Margarete Store</text>
+  <text x="350" y="580" text-anchor="middle" fill="#9c1d4b" font-family="Arial,sans-serif" font-size="24">Imagem do produto</text>
+</svg>
