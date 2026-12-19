@@ -1,0 +1,496 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-12-19",
+  "config": {
+    "loja": "Margarete Store",
+    "whatsapp": "5511976046841",
+    "banner": "Beleza e cuidado à pronta entrega",
+    "beneficio": {
+      "ativo": false,
+      "minimoCentavos": 15000,
+      "texto": "Faltam {valor} para ganhar seu benefício!"
+    }
+  },
+  "cupons": [
+    {
+      "codigo": "PRIMEIRA10",
+      "tipo": "percentual",
+      "valor": 10,
+      "minimoCentavos": 0,
+      "validade": "2027-12-31",
+      "ativo": false
+    },
+    {
+      "codigo": "MARGARETE5",
+      "tipo": "fixo",
+      "valor": 500,
+      "minimoCentavos": 5000,
+      "validade": "2027-12-31",
+      "ativo": false
+    }
+  ],
+  "produtos": [
+    {
+      "id": "lily-eau-de-parfum-75ml",
+      "nome": "Lily Eau de Parfum 75ml",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 29990,
+      "precoAntigoCentavos": 34990,
+      "precoConfirmado": true,
+      "descricao": "Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.",
+      "foto": "imagens/lily.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "malbec-tradicional-100ml",
+      "nome": "Malbec Tradicional 100ml",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 19990,
+      "precoAntigoCentavos": 22990,
+      "precoConfirmado": true,
+      "descricao": "Perfume masculino clássico, intenso e marcante, com notas amadeiradas.",
+      "foto": "imagens/malbec.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "creme-acetinado-lily",
+      "nome": "Creme Acetinado Lily",
+      "marca": "O Boticário",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "o boticario"
+      ],
+      "precoCentavos": 12490,
+      "precoConfirmado": true,
+      "descricao": "Creme hidratante acetinado que deixa a pele macia e perfumada por horas.",
+      "foto": "imagens/creme-lily.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "renew-platinum-dia-fps-25",
+      "nome": "Renew Platinum Dia FPS 25",
+      "marca": "Avon",
+      "categoria": "Skincare",
+      "tags": [
+        "skincare",
+        "avon"
+      ],
+      "precoCentavos": 7990,
+      "precoAntigoCentavos": 9990,
+      "precoConfirmado": true,
+      "descricao": "Creme facial diurno com FPS 25 para hidratação, renovação e proteção.",
+      "foto": "imagens/renew.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "batom-ultramatte-avon",
+      "nome": "Batom Ultramatte Avon",
+      "marca": "Avon",
+      "categoria": "Maquiagem",
+      "tags": [
+        "maquiagem",
+        "avon"
+      ],
+      "precoCentavos": 2990,
+      "precoAntigoCentavos": 3990,
+      "precoConfirmado": true,
+      "descricao": "Batom ultramatte com alta cobertura e cor intensa para todos os momentos.",
+      "foto": "imagens/batom-avon.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-red",
+      "nome": "Floratta Red",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 18990,
+      "precoAntigoCentavos": 21990,
+      "precoConfirmado": false,
+      "descricao": "Fragrância feminina envolvente, romântica e cheia de personalidade.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "egeo-dolce",
+      "nome": "Egeo Dolce",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 16990,
+      "precoConfirmado": false,
+      "descricao": "Perfumação doce e moderna com sensação de conforto e leveza.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "cuide-se-bem-deleite",
+      "nome": "Cuide-se Bem Deleite",
+      "marca": "O Boticário",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "o boticario"
+      ],
+      "precoCentavos": 5490,
+      "precoAntigoCentavos": 6990,
+      "precoConfirmado": false,
+      "descricao": "Loção corporal cremosa com fragrância marcante e sensação acolhedora.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "boticollection-acqua-fresca",
+      "nome": "Boticollection Acqua Fresca",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 12990,
+      "precoConfirmado": false,
+      "descricao": "Colônia fresca e vibrante inspirada em momentos leves e refrescantes.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "quasar-classic",
+      "nome": "Quasar Classic",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 13990,
+      "precoConfirmado": false,
+      "descricao": "Perfume masculino clássico com notas frescas e amadeiradas.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "far-away-original",
+      "nome": "Far Away Original",
+      "marca": "Avon",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "avon"
+      ],
+      "precoCentavos": 9990,
+      "precoAntigoCentavos": 11990,
+      "precoConfirmado": false,
+      "descricao": "Perfume feminino clássico e sofisticado para acompanhar cada ocasião.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "pur-blanca",
+      "nome": "Pur Blanca",
+      "marca": "Avon",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "avon"
+      ],
+      "precoCentavos": 8990,
+      "precoConfirmado": false,
+      "descricao": "Fragrância floral delicada com sensação de pureza e frescor.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "petit-attitude",
+      "nome": "Petit Attitude",
+      "marca": "Avon",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "avon"
+      ],
+      "precoCentavos": 5990,
+      "precoConfirmado": false,
+      "descricao": "Colônia suave e divertida ideal para o dia a dia das crianças.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "base-power-stay",
+      "nome": "Base Power Stay",
+      "marca": "Avon",
+      "categoria": "Maquiagem",
+      "tags": [
+        "maquiagem",
+        "avon"
+      ],
+      "precoCentavos": 4990,
+      "precoAntigoCentavos": 6990,
+      "precoConfirmado": false,
+      "descricao": "Base de alta cobertura com acabamento uniforme e longa duração.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "mascara-de-cilios-supershock",
+      "nome": "Máscara de Cílios Supershock",
+      "marca": "Avon",
+      "categoria": "Maquiagem",
+      "tags": [
+        "maquiagem",
+        "avon"
+      ],
+      "precoCentavos": 3990,
+      "precoConfirmado": false,
+      "descricao": "Máscara que proporciona volume, definição e cílios marcantes.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "tododia-ameixa-e-flor-de-cerejeira",
+      "nome": "Tododia Ameixa e Flor de Cerejeira",
+      "marca": "Natura",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "natura"
+      ],
+      "precoCentavos": 6990,
+      "precoAntigoCentavos": 7990,
+      "precoConfirmado": false,
+      "descricao": "Creme hidratante nutritivo com fragrância floral e frutada.",
+      "foto": "imagens/tododia-ameixa-flor-cerejeira.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "kaiak-classico-masculino",
+      "nome": "Kaiak Clássico Masculino",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 12990,
+      "precoConfirmado": false,
+      "descricao": "Desodorante colônia masculina fresca com personalidade aventura.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "essencial-exclusivo",
+      "nome": "Essencial Exclusivo",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 24990,
+      "precoAntigoCentavos": 27990,
+      "precoConfirmado": false,
+      "descricao": "Perfume masculino sofisticado, intenso e elegante.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "chronos-hidratante-facial",
+      "nome": "Chronos Hidratante Facial",
+      "marca": "Natura",
+      "categoria": "Skincare",
+      "tags": [
+        "skincare",
+        "natura"
+      ],
+      "precoCentavos": 11990,
+      "precoConfirmado": false,
+      "descricao": "Hidratação diária para manter a pele saudável, macia e protegida.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "ekos-castanha-polpa-de-maos",
+      "nome": "Ekos Castanha Polpa de Mãos",
+      "marca": "Natura",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "natura"
+      ],
+      "precoCentavos": 3990,
+      "precoConfirmado": false,
+      "descricao": "Creme nutritivo que hidrata intensamente mãos e áreas ressecadas.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "siage-mascara-capilar",
+      "nome": "Siàge Máscara Capilar",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tags": [
+        "cabelos",
+        "eudora"
+      ],
+      "precoCentavos": 7490,
+      "precoAntigoCentavos": 8990,
+      "precoConfirmado": false,
+      "descricao": "Máscara capilar de tratamento para fios mais fortes e brilhantes.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "eudora-velvet-cristal",
+      "nome": "Eudora Velvet Cristal",
+      "marca": "Eudora",
+      "categoria": "Maquiagem",
+      "tags": [
+        "maquiagem",
+        "eudora"
+      ],
+      "precoCentavos": 5990,
+      "precoConfirmado": false,
+      "descricao": "Batom cremoso com acabamento sofisticado e cor elegante.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "club-6",
+      "nome": "Club 6",
+      "marca": "Outras",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "outras"
+      ],
+      "precoCentavos": 7990,
+      "precoConfirmado": false,
+      "descricao": "Perfume moderno com presença marcante e estilo jovial.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "sutia-ultraleve",
+      "nome": "Sutiã Ultraleve",
+      "marca": "Demillus",
+      "categoria": "Lingerie",
+      "tags": [
+        "lingerie",
+        "demillus"
+      ],
+      "precoCentavos": 8990,
+      "precoAntigoCentavos": 10990,
+      "precoConfirmado": false,
+      "descricao": "Sutiã confortável com acabamento leve e suporte delicado.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    },
+    {
+      "id": "calcinha-classica-renda",
+      "nome": "Calcinha Clássica Renda",
+      "marca": "Demillus",
+      "categoria": "Lingerie",
+      "tags": [
+        "lingerie",
+        "demillus"
+      ],
+      "precoCentavos": 4990,
+      "precoConfirmado": false,
+      "descricao": "Calcinha clássica com renda, conforto e detalhes elegantes.",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false
+    }
+  ]
+}

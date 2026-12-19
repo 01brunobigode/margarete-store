@@ -1,1147 +1,336 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#9c1d4b">
-    <title>Margarete Store | Cosméticos e Beleza</title>
-    <meta name="description" content="Cosméticos originais, pronta entrega e atendimento rápido pelo WhatsApp na Margarete Store.">
-    <meta property="og:title" content="Margarete Store">
-    <meta property="og:description" content="Beleza e cuidado à pronta entrega. Produtos das melhores marcas com pedido rápido pelo WhatsApp.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --primary: #9c1d4b;
-            --primary-dark: #721535;
-            --pink: #f8edf2;
-            --green: #25d366;
-            --text: #27232a;
-            --muted: #77717a;
-            --line: #ebe5e8;
-            --card: #ffffff;
-            --background: #faf8f9;
-            --danger: #c62828;
-        }
-
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: "Poppins", sans-serif;
-            color: var(--text);
-            background: var(--background);
-            padding-bottom: 92px;
-        }
-        button, input, select, textarea { font-family: inherit; }
-        button { cursor: pointer; }
-        [hidden] { display: none !important; }
-
-        header {
-            background: linear-gradient(135deg, #b3265c 0%, #7d173e 100%);
-            color: white;
-            padding: 20px clamp(16px, 5vw, 70px);
-        }
-        .topo {
-            max-width: 1180px;
-            margin: auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-        }
-        .marca-topo strong { display: block; font-size: 1.55rem; letter-spacing: -0.5px; }
-        .marca-topo span { display: block; font-size: 0.78rem; opacity: 0.86; margin-top: 2px; }
-        .topo-acoes { display: flex; gap: 8px; }
-        .topo-acoes button {
-            border: 1px solid rgba(255,255,255,0.45);
-            background: rgba(255,255,255,0.11);
-            color: white;
-            border-radius: 22px;
-            min-height: 40px;
-            padding: 8px 13px;
-            font-size: 0.78rem;
-            font-weight: 600;
-        }
-
-        .hero {
-            background:
-                linear-gradient(90deg, rgba(64, 10, 32, 0.92), rgba(109, 24, 62, 0.55)),
-                url("https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1600&q=85")
-                center/cover;
-            min-height: 330px;
-            display: flex;
-            align-items: center;
-            color: white;
-        }
-        .hero-conteudo {
-            max-width: 1180px;
-            width: 100%;
-            margin: auto;
-            padding: 48px clamp(16px, 5vw, 70px);
-        }
-        .hero h1 {
-            max-width: 580px;
-            font-size: clamp(2rem, 5vw, 3.5rem);
-            line-height: 1.08;
-            letter-spacing: -1.5px;
-        }
-        .hero p { max-width: 520px; margin: 15px 0 22px; opacity: 0.92; }
-        .btn-hero {
-            border: none;
-            border-radius: 28px;
-            background: white;
-            color: var(--primary);
-            min-height: 48px;
-            padding: 12px 20px;
-            font-weight: 800;
-            box-shadow: 0 10px 28px rgba(0,0,0,0.15);
-        }
-
-        .confianca {
-            background: white;
-            border-bottom: 1px solid var(--line);
-        }
-        .confianca-lista {
-            max-width: 1180px;
-            margin: auto;
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            padding: 14px clamp(16px, 5vw, 70px);
-        }
-        .diferencial {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 9px;
-            min-height: 48px;
-            border-right: 1px solid var(--line);
-            font-size: 0.78rem;
-            font-weight: 700;
-            text-align: center;
-        }
-        .diferencial:last-child { border-right: none; }
-        .diferencial span { font-size: 1.25rem; }
-
-        main { max-width: 1180px; margin: auto; padding: 28px clamp(14px, 3vw, 28px) 48px; }
-        .barra-busca {
-            display: grid;
-            grid-template-columns: minmax(260px, 1fr) 170px;
-            gap: 10px;
-            margin-bottom: 14px;
-        }
-        .barra-busca input,
-        .barra-busca select {
-            width: 100%;
-            min-height: 48px;
-            border: 1px solid var(--line);
-            border-radius: 12px;
-            background: white;
-            color: var(--text);
-            padding: 10px 14px;
-            outline: none;
-        }
-        .barra-busca input:focus,
-        .barra-busca select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(156,29,75,0.08); }
-
-        .filtros-bloco { margin-bottom: 12px; }
-        .filtros-bloco h2 { font-size: 0.75rem; color: var(--muted); margin: 0 0 7px 3px; text-transform: uppercase; letter-spacing: 0.7px; }
-        .filtros {
-            display: flex;
-            gap: 8px;
-            overflow-x: auto;
-            scrollbar-width: thin;
-            padding: 2px 2px 7px;
-        }
-        .filtros button {
-            flex: 0 0 auto;
-            min-height: 40px;
-            border: 1px solid var(--line);
-            border-radius: 22px;
-            background: white;
-            color: #5d565c;
-            padding: 8px 14px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            transition: 0.18s ease;
-        }
-        .filtros button:hover { border-color: var(--primary); color: var(--primary); }
-        .filtros button.ativo { border-color: var(--primary); background: var(--primary); color: white; }
-
-        .secao-titulo {
-            display: flex;
-            align-items: end;
-            justify-content: space-between;
-            gap: 15px;
-            margin: 24px 0 12px;
-        }
-        .secao-titulo h2 { font-size: clamp(1.25rem, 3vw, 1.75rem); letter-spacing: -0.7px; }
-        .secao-titulo p { color: var(--muted); font-size: 0.82rem; }
-
-        .promocoes-faixa {
-            display: grid;
-            grid-auto-flow: column;
-            grid-auto-columns: minmax(210px, 260px);
-            gap: 12px;
-            overflow-x: auto;
-            padding: 2px 2px 14px;
-            scroll-snap-type: x mandatory;
-        }
-        .promo-card {
-            scroll-snap-align: start;
-            background: white;
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 8px 24px rgba(71,38,52,0.07);
-            cursor: pointer;
-        }
-        .promo-card img { width: 100%; height: 145px; object-fit: cover; background: #eee; }
-        .promo-card div { padding: 11px 12px 13px; }
-        .promo-card strong { display: block; min-height: 40px; font-size: 0.86rem; }
-        .promo-card span { color: var(--primary); font-weight: 800; }
-
-        .catalogo {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 16px;
-        }
-        .card {
-            position: relative;
-            background: var(--card);
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 8px 24px rgba(71,38,52,0.07);
-            display: flex;
-            flex-direction: column;
-            transition: transform 0.18s ease, box-shadow 0.18s ease;
-        }
-        .card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(71,38,52,0.12); }
-        .card-imagem {
-            position: relative;
-            height: 210px;
-            background: #f2edf0;
-            cursor: pointer;
-        }
-        .card-imagem img { width: 100%; height: 100%; object-fit: cover; }
-        .favorito {
-            position: absolute;
-            z-index: 3;
-            right: 10px;
-            top: 10px;
-            width: 40px;
-            height: 40px;
-            border: none;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.94);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-            font-size: 1.05rem;
-        }
-        .favorito.ativo { background: #fff0f5; }
-        .etiqueta {
-            position: absolute;
-            z-index: 2;
-            left: 10px;
-            top: 10px;
-            border-radius: 18px;
-            padding: 6px 9px;
-            color: white;
-            background: var(--primary);
-            font-size: 0.62rem;
-            font-weight: 800;
-        }
-        .etiqueta.sem-estoque { inset: 0; border-radius: 0; display: flex; align-items: center; justify-content: center; background: rgba(34,34,34,0.68); font-size: 0.9rem; }
-        .card-info { flex: 1; display: flex; flex-direction: column; padding: 13px; }
-        .marca-avaliacao { display: flex; justify-content: space-between; gap: 8px; }
-        .marca {
-            color: var(--primary);
-            font-size: 0.66rem;
-            font-weight: 800;
-            text-transform: uppercase;
-        }
-        .avaliacao { color: #9a7415; font-size: 0.72rem; font-weight: 700; }
-        .card h3 {
-            min-height: 42px;
-            margin: 7px 0 8px;
-            font-size: 0.92rem;
-            line-height: 1.35;
-            cursor: pointer;
-        }
-        .precos-card { display: flex; align-items: center; gap: 7px; min-height: 31px; margin-bottom: 10px; }
-        .preco-antigo { color: #999; font-size: 0.72rem; text-decoration: line-through; }
-        .preco { color: #247a45; font-size: 1.1rem; font-weight: 800; }
-        .btn-add {
-            width: 100%;
-            min-height: 44px;
-            margin-top: auto;
-            border: none;
-            border-radius: 10px;
-            background: var(--primary);
-            color: white;
-            font-size: 0.78rem;
-            font-weight: 800;
-            transition: 0.18s;
-        }
-        .btn-add:hover { background: var(--primary-dark); }
-        .btn-add:disabled { background: #aaa; cursor: not-allowed; }
-
-        .sem-resultados { grid-column: 1/-1; background: white; border: 1px solid var(--line); border-radius: 16px; padding: 38px 15px; text-align: center; color: var(--muted); }
-
-        .barra-carrinho {
-            position: fixed;
-            z-index: 40;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            min-height: 72px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            padding: 10px clamp(14px, 5vw, 70px);
-            background: #242126;
-            color: white;
-            box-shadow: 0 -8px 24px rgba(0,0,0,0.16);
-        }
-        .acoes-barra { display: flex; gap: 8px; }
-        .btn-ver-carrinho, .btn-whats {
-            min-height: 46px;
-            border-radius: 10px;
-            padding: 10px 14px;
-            font-size: 0.78rem;
-            font-weight: 800;
-        }
-        .btn-ver-carrinho { border: 1px solid #5b555c; background: #3a353d; color: white; }
-        .btn-whats { border: none; background: var(--green); color: white; }
-
-        .modal-fundo {
-            display: none;
-            position: fixed;
-            z-index: 100;
-            inset: 0;
-            background: rgba(28,20,24,0.68);
-            align-items: center;
-            justify-content: center;
-            padding: 14px;
-        }
-        .modal-fundo.aberto { display: flex; }
-        .modal-conteudo {
-            width: 100%;
-            max-width: 470px;
-            max-height: 88vh;
-            display: flex;
-            flex-direction: column;
-            background: white;
-            border-radius: 18px;
-            padding: 18px;
-            box-shadow: 0 24px 70px rgba(0,0,0,0.25);
-        }
-        .modal-topo {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            min-height: 42px;
-            border-bottom: 1px solid var(--line);
-            margin-bottom: 12px;
-            padding-bottom: 8px;
-        }
-        .modal-topo h2 { font-size: 1.1rem; }
-        .btn-fechar { width: 40px; height: 40px; border: none; border-radius: 50%; background: #f4f1f3; color: #777; font-size: 1.35rem; }
-
-        .lista-itens { overflow-y: auto; flex: 1; }
-        .item-carrinho {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            border-bottom: 1px solid var(--line);
-            padding: 10px 0;
-        }
-        .item-info strong { display: block; max-width: 210px; font-size: 0.82rem; }
-        .item-info span { color: #247a45; font-size: 0.78rem; font-weight: 800; }
-        .controle-quantidade { display: flex; align-items: center; gap: 5px; }
-        .controle-quantidade button {
-            width: 34px;
-            height: 34px;
-            border: none;
-            border-radius: 8px;
-            background: #f1edf0;
-            color: var(--text);
-            font-weight: 800;
-        }
-        .controle-quantidade .btn-remover { width: auto; padding: 0 7px; background: #ffebee; color: var(--danger); font-size: 0.68rem; }
-        .quantidade { min-width: 22px; text-align: center; font-size: 0.82rem; font-weight: 800; }
-
-        .progresso-brinde { margin: 5px 0 10px; }
-        .progresso-info { display: flex; justify-content: space-between; font-size: 0.72rem; font-weight: 700; margin-bottom: 5px; }
-        .barra-progresso { height: 7px; overflow: hidden; border-radius: 10px; background: #eee8eb; }
-        .barra-progresso div { height: 100%; border-radius: 10px; background: linear-gradient(90deg, #d993b1, var(--primary)); transition: width 0.25s; }
-
-        .modal-rodape { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 10px; }
-        .checkout-dados { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-        .campo-checkout { display: flex; flex-direction: column; gap: 4px; }
-        .campo-checkout:first-child, .campo-endereco { grid-column: 1/-1; }
-        .campo-checkout label { font-size: 0.72rem; font-weight: 700; color: #5d565c; }
-        .campo-checkout input, .campo-checkout select {
-            width: 100%;
-            min-height: 42px;
-            border: 1px solid var(--line);
-            border-radius: 8px;
-            background: white;
-            padding: 8px 10px;
-            font-size: 0.82rem;
-        }
-        .btn-limpar { min-height: 42px; border: none; border-radius: 8px; background: #f1edf0; color: #555; font-weight: 800; }
-
-        .detalhe-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; overflow-y: auto; }
-        .detalhe-grid img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; background: #eee; }
-        .detalhe-info { display: flex; flex-direction: column; }
-        .detalhe-info .marca { margin-bottom: 6px; }
-        .detalhe-info h3 { font-size: 1.35rem; margin-bottom: 8px; }
-        .detalhe-info .descricao { color: var(--muted); font-size: 0.82rem; line-height: 1.65; margin: 10px 0; }
-        .detalhe-info .btn-add { margin-top: auto; }
-        .admin-modal { max-width: 820px; }
-        .admin-conteudo { overflow-y: auto; }
-        .form-admin { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px; background: var(--pink); border-radius: 12px; padding: 12px; margin-bottom: 12px; }
-        .campo-admin { display: flex; flex-direction: column; gap: 4px; }
-        .campo-admin label { font-size: 0.72rem; font-weight: 700; color: #5d565c; }
-        .campo-admin input, .campo-admin select, .campo-admin textarea { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: white; padding: 9px 10px; font-size: 0.82rem; }
-        .campo-admin textarea { min-height: 74px; resize: vertical; }
-        .campo-foto, .campo-admin-acoes, .campo-descricao { grid-column: 1/-1; }
-        .acoes-admin { display: flex; gap: 8px; flex-wrap: wrap; }
-        .btn-salvar, .btn-cancelar-admin, .btn-restaurar { min-height: 42px; border-radius: 8px; padding: 9px 12px; font-weight: 800; }
-        .btn-salvar { border: none; background: var(--primary); color: white; }
-        .btn-cancelar-admin, .btn-restaurar { border: 1px solid var(--line); background: white; color: #555; }
-        .lista-admin { display: flex; flex-direction: column; gap: 8px; }
-        .item-admin { display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 9px; border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
-        .item-admin img { width: 58px; height: 58px; border-radius: 8px; object-fit: cover; }
-        .item-admin strong, .item-admin span { display: block; }
-        .item-admin span { color: var(--muted); font-size: 0.72rem; }
-        .acoes-item-admin { display: flex; gap: 6px; }
-        .acoes-item-admin button { min-height: 36px; border: none; border-radius: 7px; padding: 7px 9px; font-weight: 800; }
-        .editar-produto { background: #eee; }
-        .excluir-produto { background: #ffebee; color: var(--danger); }
-        .admin-rodape { display: flex; justify-content: flex-end; border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
-
-        footer { background: white; border-top: 1px solid var(--line); margin-top: 20px; padding: 25px 16px; text-align: center; color: var(--muted); }
-        footer h2 { color: var(--primary); font-size: 1.1rem; }
-        footer p { margin-top: 5px; font-size: 0.78rem; }
-        .acoes-footer { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
-        .btn-compartilhar, .btn-admin { min-height: 40px; margin-top: 12px; border-radius: 20px; padding: 8px 12px; font-size: 0.72rem; font-weight: 800; }
-        .btn-compartilhar { border: 1px solid var(--primary); background: white; color: var(--primary); }
-        .btn-admin { border: 1px solid var(--line); background: #fafafa; color: #777; }
-
-        .whatsapp-flutuante {
-            position: fixed;
-            z-index: 35;
-            right: 18px;
-            bottom: 88px;
-            width: 58px;
-            height: 58px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            background: var(--green);
-            color: white;
-            text-decoration: none;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.22);
-            font-size: 1.6rem;
-        }
-
-        @media (max-width: 900px) {
-            .catalogo { grid-template-columns: repeat(3, minmax(0,1fr)); }
-        }
-        @media (max-width: 680px) {
-            body { padding-bottom: 128px; }
-            header { padding: 14px; }
-            .topo { align-items: flex-start; }
-            .marca-topo strong { font-size: 1.25rem; }
-            .marca-topo span { max-width: 210px; }
-            .topo-acoes button { min-height: 38px; padding: 7px 9px; }
-            .topo-acoes .topo-compartilhar { display: none; }
-            .hero { min-height: 300px; }
-            .hero-conteudo { padding: 38px 16px; }
-            .hero h1 { font-size: 2.25rem; }
-            .hero p { font-size: 0.86rem; }
-            .confianca-lista { grid-template-columns: 1fr 1fr; padding: 8px 10px; }
-            .diferencial { min-height: 54px; border-bottom: 1px solid var(--line); font-size: 0.68rem; }
-            .diferencial:nth-child(2) { border-right: none; }
-            .diferencial:nth-last-child(-n+2) { border-bottom: none; }
-            main { padding: 20px 10px 40px; }
-            .barra-busca { grid-template-columns: 1fr; }
-            .barra-busca select { min-height: 44px; }
-            .secao-titulo { align-items: flex-start; }
-            .catalogo { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px; }
-            .card-imagem { height: 155px; }
-            .card-info { padding: 9px; }
-            .card h3 { min-height: 38px; font-size: 0.78rem; }
-            .preco { font-size: 0.95rem; }
-            .avaliacao { font-size: 0.64rem; }
-            .btn-add { min-height: 42px; font-size: 0.68rem; }
-            .favorito { width: 36px; height: 36px; }
-            .barra-carrinho { min-height: 104px; flex-direction: column; justify-content: center; padding: 8px 10px; gap: 6px; }
-            .barra-carrinho > div:first-child { font-size: 0.78rem; }
-            .acoes-barra { width: 100%; }
-            .acoes-barra button { flex: 1; min-height: 44px; }
-            .whatsapp-flutuante { width: 50px; height: 50px; right: 10px; bottom: 116px; }
-            .modal-conteudo { max-height: 92vh; padding: 13px; }
-            .checkout-dados { grid-template-columns: 1fr; }
-            .detalhe-grid { grid-template-columns: 1fr; }
-            .detalhe-grid img { height: 240px; }
-            .form-admin { grid-template-columns: 1fr; }
-            .campo-foto, .campo-admin-acoes, .campo-descricao { grid-column: auto; }
-            .item-admin { grid-template-columns: 50px 1fr; }
-            .item-admin img { width: 50px; height: 50px; }
-            .acoes-item-admin { grid-column: 1/-1; justify-content: flex-end; }
-        }
-        @media (max-width: 360px) {
-            .catalogo { grid-template-columns: 1fr; }
-            .card-imagem { height: 210px; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#9c1d4b">
+<title>Margarete Store | Cosméticos e Beleza</title>
+<meta name="description" content="Perfumaria, maquiagem, skincare e lingerie de O Boticário, Avon, Natura, Eudora e Demillus. Pronta entrega e pedido pelo WhatsApp.">
+<link rel="canonical" href="https://01brunobigode.github.io/margarete-store/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Margarete Store | Cosméticos e Beleza">
+<meta property="og:description" content="Beleza e cuidado à pronta entrega, com pedido rápido pelo WhatsApp.">
+<meta property="og:url" content="https://01brunobigode.github.io/margarete-store/">
+<meta property="og:image" content="https://01brunobigode.github.io/margarete-store/imagens/lily.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239c1d4b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+/* ===== BASE ===== */
+:root{--p:#9c1d4b;--pd:#721535;--bg:#faf8f9;--t:#27232a;--m:#665f68;--l:#ebe5e8;--ok:#1f7a45;--er:#c62828}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:var(--bg)}body.lock{overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:none!important}
+:focus-visible{outline:3px solid #e8a0bb;outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding:0 14px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:999}
+#prevbar{background:#27232a;color:#fff;padding:8px 14px;font-size:.82rem;text-align:center}
+.mini{min-height:36px;margin-left:6px;border:1px solid #fff6;background:#fff2;color:#fff;border-radius:18px;padding:4px 12px}
+/* ===== LOJA ===== */
+header{background:linear-gradient(135deg,#b3265c,#7d173e);color:#fff;position:sticky;top:0;z-index:30}
+.top{display:flex;align-items:center;gap:8px;padding:10px 14px}.logo{font-size:1.15rem;white-space:nowrap;letter-spacing:-.3px}
+#q{flex:1;min-width:0;min-height:44px;border:0;border-radius:22px;padding:0 16px;color:var(--t);font-size:16px}
+.ib{min-width:44px;min-height:44px;border:0;border-radius:22px;background:#ffffff26;color:#fff;padding:0 11px;white-space:nowrap}.ib i{font-style:normal;font-weight:700;margin-left:3px}
+.hero{background:linear-gradient(120deg,#4a0f27,#9c1d4b);color:#fff;padding:34px 0}.hero h1{font-size:clamp(1.6rem,5vw,2.7rem);line-height:1.12;max-width:560px}.hero p{margin-top:8px;max-width:480px;opacity:.92}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));list-style:none;background:#fff;border-bottom:1px solid var(--l);font-size:.78rem;font-weight:600;text-align:center}.trust li{padding:12px 6px}
+main{padding-top:16px;padding-bottom:90px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px}.chip{flex:none;min-height:44px;border:1px solid var(--l);background:#fff;border-radius:22px;padding:0 16px;font-weight:600}.chip.on{background:var(--p);border-color:var(--p);color:#fff}
+.fbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}.fbar select{min-height:44px;border:1px solid var(--l);border-radius:10px;background:#fff;padding:0 10px;flex:1;min-width:150px}
+.chk{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:.88rem}.chk input{width:20px;height:20px;accent-color:var(--p)}
+#cont{color:var(--m);font-size:.85rem;margin:4px 0 10px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.card{position:relative;background:#fff;border:1px solid var(--l);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card .img{position:relative;display:block;width:100%;aspect-ratio:1;border:0;background:#f2edf0;padding:0}.card .img img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:8px;top:8px;background:var(--p);color:#fff;border-radius:12px;padding:3px 9px;font-size:.72rem;font-weight:700}.tag.off{left:0;right:0;top:auto;bottom:0;border-radius:0;background:#27232acc;text-align:center}
+.nofoto::after{content:"Foto em breve";position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:.74rem;color:var(--pd);font-weight:600}
+.fav{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#fffe;font-size:1.25rem;color:var(--p)}
+.info{display:flex;flex-direction:column;gap:3px;padding:10px;flex:1}.info small{color:var(--p);font-weight:700;font-size:.72rem}.info h3{font-size:.9rem;line-height:1.3;min-height:2.6em}
+.preco{font-size:1.1rem;font-weight:800;color:var(--ok)}.preco s{font-size:.76rem;color:#8a838c;font-weight:400;margin-right:6px}.preco.consulta{font-size:.88rem;color:var(--m);font-weight:600}
+.btn{min-height:46px;border:0;border-radius:10px;background:var(--p);color:#fff;font-weight:700;padding:0 16px}.btn:hover{background:var(--pd)}.btn:disabled{background:#b9b3ba;cursor:not-allowed}
+.btn.alt{background:#fff;color:var(--p);border:1px solid var(--p)}.btn.s{min-height:44px;padding:0 12px}.btn.danger{color:var(--er);border-color:var(--er)}.info .btn{margin-top:auto}
+.lnk{background:none;border:0;color:var(--er);min-height:44px;padding:0 6px;text-decoration:underline}
+footer{background:#fff;border-top:1px solid var(--l);padding:22px 14px;text-align:center;color:var(--m);font-size:.82rem}footer a,footer button{color:var(--p);background:none;border:0;min-height:44px;padding:0 10px;text-decoration:underline}
+#waw{position:fixed;right:12px;bottom:14px;z-index:20;display:flex;gap:4px;align-items:center}#waw a{min-width:56px;height:56px;border-radius:28px;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 6px 18px #0003}#waw button{width:44px;height:44px;border-radius:50%;border:1px solid var(--l);background:#fff}
+/* ===== MODAL / TOAST ===== */
+#modal{position:fixed;inset:0;z-index:50;background:#1c1418ad;display:flex;align-items:flex-end;justify-content:center}
+.box{position:relative;background:#fff;width:100%;max-width:560px;max-height:94vh;max-height:94dvh;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px 22px}
+@media(min-width:700px){#modal{align-items:center}.box{border-radius:18px}}
+.x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#f4f1f3;font-size:1.5rem}
+.box h2{font-size:1.15rem;margin:0 44px 10px 0}.hint{color:var(--m);font-size:.84rem;margin:6px 0}
+.li{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;border-bottom:1px solid var(--l);padding:8px 0}.li img{width:52px;height:52px;object-fit:cover;border-radius:8px}.li .lnk{grid-column:2/4;justify-self:end;min-height:36px}
+.qty{display:flex;align-items:center;gap:6px}.qty button{width:44px;height:44px;border:1px solid var(--l);background:#fff;border-radius:10px;font-size:1.2rem}
+.tot{display:flex;justify-content:space-between;padding:3px 0}.tot.g{font-size:1.15rem;font-weight:800;border-top:1px solid var(--l);margin-top:6px;padding-top:8px}
+.prog{height:8px;background:#eee8eb;border-radius:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--p)}.ben{font-size:.82rem;font-weight:600;margin:8px 0 4px}.ben.ok{color:var(--ok)}
+.blk{color:var(--er);font-size:.84rem;margin:8px 0 0 18px}
+.fld{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}.fld label{font-size:.82rem;font-weight:600}
+.fld input,.fld select,.fld textarea{min-height:46px;border:1px solid #cfc7cc;border-radius:10px;padding:9px 12px;background:#fff;font-size:16px;width:100%}
+.fld.bad input,.fld.bad select,.fld input[aria-invalid=true]{border-color:var(--er);box-shadow:0 0 0 2px #c6282822}.err{color:var(--er);font-size:.8rem;min-height:0}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}pre{white-space:pre-wrap;background:#f7f3f5;border:1px solid var(--l);border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,monospace;margin:8px 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.acts .btn{flex:1 1 140px}
+#toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);max-width:92vw;background:#27232a;color:#fff;padding:12px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:90;font-size:.88rem}#toast.on{opacity:1;transform:translate(-50%,0)}#toast.err{background:var(--er)}
+/* ===== ADMIN ===== */
+#adm{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:60}
+.ahead{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--l);padding:10px 14px;z-index:2}.arow{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}.arow input{flex:1;min-width:140px;min-height:44px;border:1px solid #cfc7cc;border-radius:10px;padding:0 12px;font-size:16px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-top:8px}.tab{flex:1 0 auto;min-height:44px;border:1px solid var(--l);background:#fff;border-radius:10px;padding:0 14px;font-weight:700}.tab.on{background:var(--p);border-color:var(--p);color:#fff}
+.abody{padding-top:14px;padding-bottom:60px;max-width:760px}
+.pill{display:inline-block;border-radius:12px;padding:2px 10px;font-size:.76rem;font-weight:700}.pill.w{background:#fff3cd;color:#6b4e00}.pill.g{background:#e3f4ea;color:var(--ok)}
+.row{display:grid;grid-template-columns:56px 1fr;gap:10px;background:#fff;border:1px solid var(--l);border-radius:12px;padding:10px;margin-bottom:8px}.row img{width:56px;height:56px;object-fit:cover;border-radius:8px}.row .acts{grid-column:1/-1;margin:0}.row .acts .btn{flex:1 1 90px;font-size:.8rem}
+.prev{width:120px;height:120px;object-fit:cover;border-radius:10px;border:1px solid var(--l)}fieldset.cup{border:1px solid var(--l);border-radius:12px;padding:10px 12px;margin-bottom:12px;background:#fff}
+</style>
 </head>
 <body>
-    <header>
-        <div class="topo">
-            <div class="marca-topo">
-                <strong id="titulo-loja">Margarete Store</strong>
-                <span id="subtitulo-loja">O Boticário • Avon • Natura • Demillus • Pronta entrega</span>
-            </div>
-            <div class="topo-acoes">
-                <button type="button" class="topo-compartilhar" onclick="compartilharLoja()">🔗 Compartilhar</button>
-            </div>
-        </div>
-    </header>
+<a class="skip" href="#grade">Ir para os produtos</a>
+<div id="prevbar" hidden></div>
+<header><div class="wrap top"><strong class="logo" id="logo">Margarete Store</strong><input id="q" type="search" placeholder="O que você procura hoje?" aria-label="Buscar produtos"><button class="ib" data-act="favs" aria-label="Mostrar só favoritos">♡<i id="nfav">0</i></button><button class="ib" data-act="cart" aria-label="Abrir sacola">🛍<i id="ncart">0</i></button></div></header>
+<section class="hero"><div class="wrap"><h1 id="banner">Beleza e cuidado à pronta entrega</h1><p>Perfumaria, maquiagem e skincare das marcas que você ama, com pedido direto pelo WhatsApp.</p></div></section>
+<ul class="trust"><li>✓ Produtos originais</li><li>⚡ Pronta entrega</li><li>💳 Pix, cartão ou dinheiro</li><li>💬 Atendimento no WhatsApp</li></ul>
+<main class="wrap"><div id="filtros"></div><p id="cont" aria-live="polite"></p><div id="grade" class="grade"></div></main>
+<footer><p>Pagamento: Pix · Cartão · Dinheiro. Pedidos confirmados pela loja no WhatsApp.</p><a id="fwa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a><button data-act="showwa" id="bwa" hidden>Mostrar botão do WhatsApp</button><a href="#admin">⚙ Admin</a></footer>
+<div id="waw"><a id="wa" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">💬</a><button data-act="hidewa" aria-label="Ocultar botão do WhatsApp">×</button></div>
+<div id="modal" hidden></div><div id="adm" hidden></div><div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:20px">Ative o JavaScript para ver o catálogo da Margarete Store.</p></noscript>
+<script>
+'use strict';
+/* ===== 1. CORE (funções puras — testadas em Node) ===== */
+/*CORE-START*/
+const SEMFOTO='imagens/sem-foto.svg';
+const norm=s=>String(s==null?'':s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const brl=c=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(c/100);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const clone=o=>JSON.parse(JSON.stringify(o));
+const fromCents=c=>(c/100).toFixed(2).replace('.',',');
+const toCents=v=>{let s=String(v).trim().replace(/[R$\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');const n=Math.round(parseFloat(s)*100);return Number.isFinite(n)&&n>0?n:NaN};
+const toCents0=v=>String(v).trim()===''?0:(/^0+([.,]0+)?$/.test(String(v).trim())?0:toCents(v));
+const safeFoto=u=>/^(imagens\/[\w\-./]+|https:\/\/[^\s"'<>]+|data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+)$/.test(u||'')&&!/\.\./.test(u)?u:SEMFOTO;
+const emPromo=p=>!!p.precoConfirmado&&p.precoAntigoCentavos>p.precoCentavos;
+const desconto=p=>Math.round((1-p.precoCentavos/p.precoAntigoCentavos)*100);
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'produto';
+const idUnico=(b,l)=>{let id=b,i=2;while(l.some(p=>p.id===id))id=b+'-'+i++;return id};
+function validate(c){const e=[];if(!c||typeof c!=='object'||Array.isArray(c))return{ok:false,erros:['O arquivo não é um catálogo válido.']};
+ if(!Number.isInteger(c.versao))e.push('Campo "versao" ausente ou inválido.');
+ if(!Array.isArray(c.produtos)||!c.produtos.length)e.push('Lista de produtos ausente ou vazia.');
+ const ids=new Set();(Array.isArray(c.produtos)?c.produtos:[]).forEach((p,i)=>{const r='Produto '+(i+1)+': ';
+  if(!p||typeof p!=='object'){e.push(r+'inválido.');return}
+  if(!/^[a-z0-9-]{2,60}$/.test(p.id||''))e.push(r+'id inválido.');else if(ids.has(p.id))e.push(r+'id duplicado ('+p.id+').');ids.add(p.id);
+  if(!String(p.nome||'').trim())e.push(r+'nome vazio.');if(!p.marca)e.push(r+'marca vazia.');if(!p.categoria)e.push(r+'categoria vazia.');
+  if(!Number.isInteger(p.precoCentavos)||p.precoCentavos<=0)e.push(r+'preço deve ser um número inteiro de centavos maior que zero.');
+  if(p.precoAntigoCentavos!=null&&(!Number.isInteger(p.precoAntigoCentavos)||p.precoAntigoCentavos<=p.precoCentavos))e.push(r+'preço anterior deve ser maior que o atual.');
+  if(typeof p.emEstoque!=='boolean')e.push(r+'"emEstoque" deve ser true ou false.')});
+ (Array.isArray(c.cupons)?c.cupons:[]).forEach((k,i)=>{if(!k||!/^[A-Z0-9]{3,20}$/.test(k.codigo||'')||!['percentual','fixo'].includes(k.tipo)||!(k.valor>0)||(k.tipo==='percentual'&&k.valor>100))e.push('Cupom '+(i+1)+' inválido (código A–Z/0–9, tipo e valor).')});
+ if(!c.config||!/^\d{12,13}$/.test(String(c.config.whatsapp||'')))e.push('WhatsApp inválido em "config".');
+ else if(!c.config.beneficio||!Number.isInteger(c.config.beneficio.minimoCentavos))e.push('Benefício ausente em "config".');
+ return{ok:!e.length,erros:e}}
+function aplicaCupom(k,sub,hoje){hoje=hoje||new Date().toISOString().slice(0,10);
+ if(!k||!k.ativo)return{ok:false,msg:'Cupom inválido ou inativo.'};if(k.validade&&hoje>k.validade)return{ok:false,msg:'Este cupom venceu.'};
+ if(sub<(k.minimoCentavos||0))return{ok:false,msg:'Este cupom exige compra mínima de '+brl(k.minimoCentavos)+'.'};
+ const d=k.tipo==='percentual'?Math.round(sub*k.valor/100):k.valor;return{ok:true,desconto:Math.min(d,sub)}}
+function totais(cart,prods,cupom){const m=new Map(prods.map(p=>[p.id,p])),linhas=[],bloq=[];let sub=0;
+ for(const it of cart){const p=m.get(it.id);if(!p)continue;
+  if(!p.emEstoque)bloq.push(p.nome+' está sem estoque. Remova para continuar.');
+  if(!p.precoConfirmado)bloq.push(p.nome+' está com preço a confirmar. Remova para continuar.');
+  linhas.push({p,qtd:it.qtd,total:p.precoCentavos*it.qtd});sub+=p.precoCentavos*it.qtd}
+ let desc=0,cupomMsg='';if(cupom&&linhas.length){const r=aplicaCupom(cupom,sub);if(r.ok)desc=r.desconto;else cupomMsg=r.msg}
+ return{linhas,sub,desc,total:sub-desc,bloq,cupomMsg}}
+function validaPedido(d){const e={},ok=v=>String(v||'').trim().length>=2;
+ if(!ok(d.nome))e.nome='Informe seu nome (mínimo 2 letras).';if(!ok(d.sobrenome))e.sobrenome='Informe seu sobrenome (mínimo 2 letras).';
+ if(!['Entrega','Retirada'].includes(d.modo))e.modo='Escolha entrega ou retirada.';
+ if(d.modo==='Entrega'){if(String(d.cep||'').replace(/\D/g,'').length!==8)e.cep='O CEP deve ter 8 números.';if(!ok(d.cidade))e.cidade='Informe a cidade.';if(!ok(d.bairro))e.bairro='Informe o bairro.';if(!ok(d.rua))e.rua='Informe a rua ou avenida.';if(!String(d.numero||'').trim())e.numero='Informe o número (ou S/N).'}
+ if(!['Pix','Cartão','Dinheiro'].includes(d.pag))e.pag='Escolha a forma de pagamento.';return e}
+function mensagem(cfg,t,d,cupom){const L=['Olá! Gostaria de realizar um pedido na '+cfg.loja+'.','','PRODUTOS:'];
+ t.linhas.forEach(l=>L.push(l.qtd+'x '+l.p.nome+' — '+l.p.marca+' — '+brl(l.p.precoCentavos)));L.push('','Subtotal: '+brl(t.sub));
+ if(t.desc)L.push('Cupom '+cupom.codigo+': -'+brl(t.desc));L.push('Total: '+brl(t.total),'','CLIENTE:','Nome: '+d.nome.trim()+' '+d.sobrenome.trim(),'','ENTREGA/RETIRADA:');
+ if(d.modo==='Entrega')L.push('Entrega — '+d.rua.trim()+', '+d.numero.trim()+(d.compl&&d.compl.trim()?' ('+d.compl.trim()+')':''),d.bairro.trim()+' — '+d.cidade.trim()+' — CEP '+d.cep);else L.push('Retirada');
+ L.push('','PAGAMENTO:',d.pag+(d.pag==='Dinheiro'&&d.troco&&d.troco.trim()?' (troco para '+d.troco.trim()+')':''));
+ if(d.obs&&d.obs.trim())L.push('','OBSERVAÇÕES:',d.obs.trim());L.push('','Pedido sujeito à confirmação de estoque e valores pela loja.');return L.join('\n')}
+/*CORE-END*/
 
-    <section class="hero">
-        <div class="hero-conteudo">
-            <h1>Beleza e Cuidado à Pronta Entrega</h1>
-            <p>Perfumes, skincare e maquiagem das marcas que você ama, com atendimento rápido e pedido direto pelo WhatsApp.</p>
-            <button type="button" class="btn-hero" onclick="rolarPromocoes()">Ver Promoções</button>
-        </div>
-    </section>
+/* ===== 2. ESTADO E ARMAZENAMENTO ===== */
+const FALLBACK={"versao":1,"atualizadoEm":"2026-12-19","config":{"loja":"Margarete Store","whatsapp":"5511976046841","banner":"Beleza e cuidado à pronta entrega","beneficio":{"ativo":false,"minimoCentavos":15000,"texto":"Faltam {valor} para ganhar seu benefício!"}},"cupons":[{"codigo":"PRIMEIRA10","tipo":"percentual","valor":10,"minimoCentavos":0,"validade":"2027-12-31","ativo":false},{"codigo":"MARGARETE5","tipo":"fixo","valor":500,"minimoCentavos":5000,"validade":"2027-12-31","ativo":false}],"produtos":[{"id":"lily-eau-de-parfum-75ml","nome":"Lily Eau de Parfum 75ml","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":29990,"precoAntigoCentavos":34990,"precoConfirmado":true,"descricao":"Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.","foto":"imagens/lily.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"malbec-tradicional-100ml","nome":"Malbec Tradicional 100ml","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":19990,"precoAntigoCentavos":22990,"precoConfirmado":true,"descricao":"Perfume masculino clássico, intenso e marcante, com notas amadeiradas.","foto":"imagens/malbec.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"creme-acetinado-lily","nome":"Creme Acetinado Lily","marca":"O Boticário","categoria":"Corpo & Banho","tags":["corpo & banho","o boticario"],"precoCentavos":12490,"precoConfirmado":true,"descricao":"Creme hidratante acetinado que deixa a pele macia e perfumada por horas.","foto":"imagens/creme-lily.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"renew-platinum-dia-fps-25","nome":"Renew Platinum Dia FPS 25","marca":"Avon","categoria":"Skincare","tags":["skincare","avon"],"precoCentavos":7990,"precoAntigoCentavos":9990,"precoConfirmado":true,"descricao":"Creme facial diurno com FPS 25 para hidratação, renovação e proteção.","foto":"imagens/renew.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"batom-ultramatte-avon","nome":"Batom Ultramatte Avon","marca":"Avon","categoria":"Maquiagem","tags":["maquiagem","avon"],"precoCentavos":2990,"precoAntigoCentavos":3990,"precoConfirmado":true,"descricao":"Batom ultramatte com alta cobertura e cor intensa para todos os momentos.","foto":"imagens/batom-avon.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"floratta-red","nome":"Floratta Red","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":18990,"precoAntigoCentavos":21990,"precoConfirmado":false,"descricao":"Fragrância feminina envolvente, romântica e cheia de personalidade.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"egeo-dolce","nome":"Egeo Dolce","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":16990,"precoConfirmado":false,"descricao":"Perfumação doce e moderna com sensação de conforto e leveza.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"cuide-se-bem-deleite","nome":"Cuide-se Bem Deleite","marca":"O Boticário","categoria":"Corpo & Banho","tags":["corpo & banho","o boticario"],"precoCentavos":5490,"precoAntigoCentavos":6990,"precoConfirmado":false,"descricao":"Loção corporal cremosa com fragrância marcante e sensação acolhedora.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"boticollection-acqua-fresca","nome":"Boticollection Acqua Fresca","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":12990,"precoConfirmado":false,"descricao":"Colônia fresca e vibrante inspirada em momentos leves e refrescantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"quasar-classic","nome":"Quasar Classic","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":13990,"precoConfirmado":false,"descricao":"Perfume masculino clássico com notas frescas e amadeiradas.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"far-away-original","nome":"Far Away Original","marca":"Avon","categoria":"Perfumaria","tags":["perfumaria","avon"],"precoCentavos":9990,"precoAntigoCentavos":11990,"precoConfirmado":false,"descricao":"Perfume feminino clássico e sofisticado para acompanhar cada ocasião.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"pur-blanca","nome":"Pur Blanca","marca":"Avon","categoria":"Perfumaria","tags":["perfumaria","avon"],"precoCentavos":8990,"precoConfirmado":false,"descricao":"Fragrância floral delicada com sensação de pureza e frescor.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"petit-attitude","nome":"Petit Attitude","marca":"Avon","categoria":"Perfumaria","tags":["perfumaria","avon"],"precoCentavos":5990,"precoConfirmado":false,"descricao":"Colônia suave e divertida ideal para o dia a dia das crianças.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"base-power-stay","nome":"Base Power Stay","marca":"Avon","categoria":"Maquiagem","tags":["maquiagem","avon"],"precoCentavos":4990,"precoAntigoCentavos":6990,"precoConfirmado":false,"descricao":"Base de alta cobertura com acabamento uniforme e longa duração.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"mascara-de-cilios-supershock","nome":"Máscara de Cílios Supershock","marca":"Avon","categoria":"Maquiagem","tags":["maquiagem","avon"],"precoCentavos":3990,"precoConfirmado":false,"descricao":"Máscara que proporciona volume, definição e cílios marcantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"tododia-ameixa-e-flor-de-cerejeira","nome":"Tododia Ameixa e Flor de Cerejeira","marca":"Natura","categoria":"Corpo & Banho","tags":["corpo & banho","natura"],"precoCentavos":6990,"precoAntigoCentavos":7990,"precoConfirmado":false,"descricao":"Creme hidratante nutritivo com fragrância floral e frutada.","foto":"imagens/tododia-ameixa-flor-cerejeira.jpg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"kaiak-classico-masculino","nome":"Kaiak Clássico Masculino","marca":"Natura","categoria":"Perfumaria","tags":["perfumaria","natura"],"precoCentavos":12990,"precoConfirmado":false,"descricao":"Desodorante colônia masculina fresca com personalidade aventura.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"essencial-exclusivo","nome":"Essencial Exclusivo","marca":"Natura","categoria":"Perfumaria","tags":["perfumaria","natura"],"precoCentavos":24990,"precoAntigoCentavos":27990,"precoConfirmado":false,"descricao":"Perfume masculino sofisticado, intenso e elegante.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"chronos-hidratante-facial","nome":"Chronos Hidratante Facial","marca":"Natura","categoria":"Skincare","tags":["skincare","natura"],"precoCentavos":11990,"precoConfirmado":false,"descricao":"Hidratação diária para manter a pele saudável, macia e protegida.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"ekos-castanha-polpa-de-maos","nome":"Ekos Castanha Polpa de Mãos","marca":"Natura","categoria":"Corpo & Banho","tags":["corpo & banho","natura"],"precoCentavos":3990,"precoConfirmado":false,"descricao":"Creme nutritivo que hidrata intensamente mãos e áreas ressecadas.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"siage-mascara-capilar","nome":"Siàge Máscara Capilar","marca":"Eudora","categoria":"Cabelos","tags":["cabelos","eudora"],"precoCentavos":7490,"precoAntigoCentavos":8990,"precoConfirmado":false,"descricao":"Máscara capilar de tratamento para fios mais fortes e brilhantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"eudora-velvet-cristal","nome":"Eudora Velvet Cristal","marca":"Eudora","categoria":"Maquiagem","tags":["maquiagem","eudora"],"precoCentavos":5990,"precoConfirmado":false,"descricao":"Batom cremoso com acabamento sofisticado e cor elegante.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"club-6","nome":"Club 6","marca":"Outras","categoria":"Perfumaria","tags":["perfumaria","outras"],"precoCentavos":7990,"precoConfirmado":false,"descricao":"Perfume moderno com presença marcante e estilo jovial.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"sutia-ultraleve","nome":"Sutiã Ultraleve","marca":"Demillus","categoria":"Lingerie","tags":["lingerie","demillus"],"precoCentavos":8990,"precoAntigoCentavos":10990,"precoConfirmado":false,"descricao":"Sutiã confortável com acabamento leve e suporte delicado.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"calcinha-classica-renda","nome":"Calcinha Clássica Renda","marca":"Demillus","categoria":"Lingerie","tags":["lingerie","demillus"],"precoCentavos":4990,"precoConfirmado":false,"descricao":"Calcinha clássica com renda, conforto e detalhes elegantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false}]};
+const LS={get(k,d){try{const v=localStorage.getItem('ms1:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+ set(k,v){try{localStorage.setItem('ms1:'+k,JSON.stringify(v));return true}catch(e){toast('Não foi possível salvar neste aparelho (armazenamento cheio ou bloqueado). Os dados anteriores foram mantidos. Exporte o catálogo para não perder o trabalho.','err');return false}},
+ del(k){try{localStorage.removeItem('ms1:'+k)}catch(e){}}};
+const S={pub:null,draft:null,prev:false,adm:false,f:{q:'',marca:'',cat:'',ord:'',promo:false,fav:false,est:false},cart:LS.get('cart',[]),favs:LS.get('favs',[]),cupom:null,co:{modo:'',pag:''},step:'cart',tab:'prod',edit:null,dirty:false,aq:'',fotoData:null};
+const $=s=>document.querySelector(s);
+const cat=()=>S.prev&&S.draft?S.draft:S.pub;
+const naoPublicado=()=>!!S.draft&&JSON.stringify(S.draft)!==JSON.stringify(S.pub);
+const hoje=()=>new Date().toISOString().slice(0,10);
+const ensureDraft=()=>{if(!S.draft)S.draft=clone(S.pub)};
+function salvarDraft(){S.draft.atualizadoEm=hoje();const n=JSON.stringify(S.draft).length;if(n>3e6)toast('Atenção: o rascunho tem '+(n/1e6).toFixed(1)+' MB e pode estourar o limite do navegador. Prefira fotos na pasta imagens/.','err');return LS.set('draft',S.draft)}
+async function carregarPublicado(){try{const r=await fetch('catalogo.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!validate(j).ok)throw 0;return j}catch(e){return clone(FALLBACK)}}
+let tt;function toast(m,t){const e=$('#toast');e.textContent=m;e.className='on '+(t||'');clearTimeout(tt);tt=setTimeout(()=>{e.className=''},t==='err'?7000:2800)}
 
-    <section class="confianca" aria-label="Diferenciais da loja">
-        <div class="confianca-lista">
-            <div class="diferencial"><span>✓</span> 100% Originais</div>
-            <div class="diferencial"><span>⚡</span> Pronta Entrega</div>
-            <div class="diferencial"><span>💳</span> Pix, Cartão ou Dinheiro</div>
-            <div class="diferencial"><span>💬</span> Pedido Rápido no WhatsApp</div>
-        </div>
-    </section>
+/* ===== 3. MODAL ===== */
+let lastFocus;
+function openModal(html,label){if($('#modal').hidden)lastFocus=document.activeElement;const m=$('#modal');m.innerHTML='<div class="box" role="dialog" aria-modal="true" aria-label="'+esc(label)+'"><button class="x" data-act="close" aria-label="Fechar">×</button>'+html+'</div>';m.hidden=false;document.body.classList.add('lock');const f=m.querySelector('[autofocus]')||m.querySelector('.x');f.focus()}
+function closeModal(){const m=$('#modal');m.hidden=true;m.innerHTML='';document.body.classList.remove('lock');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 
-    <main>
-        <div class="barra-busca">
-            <input type="search" id="campo-busca" placeholder="O que você está procurando?" aria-label="Pesquisar produto pelo nome">
-            <select id="ordenar-produtos" aria-label="Ordenar produtos">
-                <option value="padrao">Ordenar: Padrão</option>
-                <option value="menor">Menor preço</option>
-                <option value="maior">Maior preço</option>
-            </select>
-        </div>
+/* ===== 4. VITRINE ===== */
+function filtrados(){const c=cat(),f=S.f,q=norm(f.q);
+ const l=c.produtos.filter(p=>(!q||norm([p.nome,p.marca,p.categoria].concat(p.tags||[]).join(' ')).includes(q))&&(!f.marca||p.marca===f.marca)&&(!f.cat||p.categoria===f.cat)&&(!f.promo||emPromo(p))&&(!f.fav||S.favs.includes(p.id))&&(!f.est||p.emEstoque));
+ if(f.ord==='menor')l.sort((a,b)=>a.precoCentavos-b.precoCentavos);if(f.ord==='maior')l.sort((a,b)=>b.precoCentavos-a.precoCentavos);
+ if(f.ord==='desc')l.sort((a,b)=>(emPromo(b)?desconto(b):0)-(emPromo(a)?desconto(a):0));return l}
+const imgTag=(p,w)=>'<img src="'+esc(safeFoto(p.foto))+'" alt="'+esc(p.nome)+'" loading="lazy" width="'+w+'" height="'+w+'" onerror="this.onerror=null;this.src=\''+SEMFOTO+'\';this.parentNode.classList.add(\'nofoto\')">';
+const precoHTML=p=>p.precoConfirmado?'<p class="preco">'+(emPromo(p)?'<s>'+brl(p.precoAntigoCentavos)+'</s>':'')+brl(p.precoCentavos)+'</p>':'<p class="preco consulta">Consulte o preço</p>';
+const botao=p=>!p.emEstoque?'<button class="btn" disabled>Indisponível</button>':!p.precoConfirmado?'<button class="btn alt" data-act="consultar" data-id="'+p.id+'">Consultar no WhatsApp</button>':'<button class="btn" data-act="add" data-id="'+p.id+'">Adicionar à sacola</button>';
+function card(p){const f=S.favs.includes(p.id),sf=safeFoto(p.foto)===SEMFOTO;
+ return '<article class="card"><button class="img'+(sf?' nofoto':'')+'" data-act="det" data-id="'+p.id+'" aria-label="Ver detalhes de '+esc(p.nome)+'">'+imgTag(p,300)+(emPromo(p)?'<span class="tag">-'+desconto(p)+'%</span>':p.novo?'<span class="tag">Novidade</span>':p.destaque?'<span class="tag">Destaque</span>':'')+(!p.emEstoque?'<span class="tag off">Sem estoque</span>':'')+'</button>'
+ +'<button class="fav" data-act="fav" data-id="'+p.id+'" aria-pressed="'+f+'" aria-label="Favoritar '+esc(p.nome)+'">'+(f?'♥':'♡')+'</button>'
+ +'<div class="info"><small>'+esc(p.marca)+'</small><h3>'+esc(p.nome)+'</h3>'+precoHTML(p)+botao(p)+'</div></article>'}
+function rFiltros(){const c=cat(),f=S.f,ms=[...new Set(c.produtos.map(p=>p.marca))].sort(),cs=[...new Set(c.produtos.map(p=>p.categoria))].sort();
+ $('#filtros').innerHTML='<div class="chips" role="group" aria-label="Marcas"><button class="chip'+(!f.marca?' on':'')+'" data-act="marca" data-v="">Todas</button>'+ms.map(m=>'<button class="chip'+(f.marca===m?' on':'')+'" data-act="marca" data-v="'+esc(m)+'">'+esc(m)+'</button>').join('')+'</div>'
+ +'<div class="fbar"><select id="fcat" aria-label="Categoria"><option value="">Todas as categorias</option>'+cs.map(x=>'<option'+(f.cat===x?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select><select id="ford" aria-label="Ordenar">'+[['','Ordenar: padrão'],['menor','Menor preço'],['maior','Maior preço'],['desc','Maior desconto']].map(o=>'<option value="'+o[0]+'"'+(f.ord===o[0]?' selected':'')+'>'+o[1]+'</option>').join('')+'</select></div>'
+ +'<div class="fbar">'+[['promo','Em promoção'],['fav','Favoritos'],['est','Só em estoque']].map(o=>'<label class="chk"><input type="checkbox" data-tg="'+o[0]+'"'+(f[o[0]]?' checked':'')+'> '+o[1]+'</label>').join('')+'<button class="btn alt s" data-act="limpar">Limpar filtros</button></div>'}
+function rLoja(){const c=cat();document.title=c.config.loja+' | Cosméticos e Beleza';$('#logo').textContent=c.config.loja;$('#banner').textContent=c.config.banner;
+ const w='https://wa.me/'+c.config.whatsapp;$('#wa').href=w;$('#fwa').href=w;const h=LS.get('wahide',false);$('#waw').hidden=h;$('#bwa').hidden=!h;
+ const l=filtrados();$('#cont').textContent=l.length+(l.length===1?' produto':' produtos');$('#grade').innerHTML=l.length?l.map(card).join(''):'<p class="hint">Nenhum produto encontrado com estes filtros.</p>';
+ $('#nfav').textContent=S.favs.length;$('#ncart').textContent=S.cart.reduce((s,i)=>s+i.qtd,0)}
+function detalhes(id){const p=cat().produtos.find(x=>x.id===id);if(!p)return;
+ openModal('<h2>'+esc(p.nome)+'</h2><div class="img'+(safeFoto(p.foto)===SEMFOTO?' nofoto':'')+'" style="position:relative;aspect-ratio:1;max-height:340px;margin-bottom:10px">'+imgTag(p,340).replace('<img','<img style="width:100%;height:100%;object-fit:contain;background:#f2edf0;border-radius:12px"')+'</div><p class="hint">'+esc(p.marca)+' · '+esc(p.categoria)+'</p>'+precoHTML(p)+(emPromo(p)?'<p class="hint">Economia de '+brl(p.precoAntigoCentavos-p.precoCentavos)+' ('+desconto(p)+'% de desconto)</p>':'')+(!p.precoConfirmado?'<p class="hint">Valor sujeito a confirmação pela loja.</p>':'')+'<p class="hint">'+(p.emEstoque?'Disponível':'Sem estoque no momento')+'</p><p>'+esc(p.descricao)+'</p><div class="acts">'+botao(p)+'<button class="btn alt" data-act="fav" data-id="'+p.id+'">'+(S.favs.includes(p.id)?'♥ Favoritado':'♡ Favoritar')+'</button><button class="btn alt" data-act="share" data-id="'+p.id+'">Compartilhar</button></div>',p.nome)}
+function adicionar(id){const p=cat().produtos.find(x=>x.id===id);if(!p)return;if(!p.emEstoque)return toast('Produto sem estoque.','err');if(!p.precoConfirmado)return toast('Preço a confirmar: consulte pelo WhatsApp.','err');
+ const it=S.cart.find(i=>i.id===id);if(it){if(it.qtd>=99)return toast('Quantidade máxima atingida.','err');it.qtd++}else S.cart.push({id,qtd:1});LS.set('cart',S.cart);rLoja();toast('Adicionado à sacola.')}
+function consultar(id){const p=cat().produtos.find(x=>x.id===id);if(p)window.open('https://wa.me/'+cat().config.whatsapp+'?text='+encodeURIComponent('Olá! Gostaria de saber o preço e a disponibilidade de: '+p.nome+' ('+p.marca+').'),'_blank','noopener')}
+async function compartilhar(id){const p=cat().produtos.find(x=>x.id===id),u=location.href.split('#')[0]+'#produto-'+id;try{if(navigator.share){await navigator.share({title:p.nome,text:p.nome+' — '+cat().config.loja,url:u});return}await navigator.clipboard.writeText(u);toast('Link copiado.')}catch(e){if(e&&e.name!=='AbortError')toast('Não foi possível compartilhar. Copie o link da barra do navegador.','err')}}
 
-        <div class="filtros-bloco">
-            <h2>Filtrar por marca</h2>
-            <nav class="filtros" id="filtros-marca" aria-label="Filtros por marca">
-                <button type="button" class="ativo" onclick="filtrarMarca('Todos', this)">Todos</button>
-                <button type="button" onclick="filtrarMarca('O Boticário', this)">O Boticário</button>
-                <button type="button" onclick="filtrarMarca('Avon', this)">Avon</button>
-                <button type="button" onclick="filtrarMarca('Natura', this)">Natura</button>
-                <button type="button" onclick="filtrarMarca('Demillus', this)">Demillus</button>
-                <button type="button" onclick="filtrarMarca('Outras', this)">Outras Marcas</button>
-                <button type="button" onclick="filtrarMarca('Favoritos', this)">❤️ Favoritos</button>
-            </nav>
-        </div>
+/* ===== 5. SACOLA E CHECKOUT ===== */
+const T=()=>totais(S.cart,cat().produtos,S.cupom);
+function abrirSacola(step){S.step=step||'cart';rSacola()}
+function rSacola(){const t=T(),cfg=cat().config;let h;
+ if(S.step==='cart'){const b=cfg.beneficio,ord=LS.get('orders',[]).slice(0,5);
+  h='<h2>Sua sacola</h2>'+(t.linhas.length?t.linhas.map(l=>'<div class="li">'+imgTag(l.p,52)+'<div><b>'+esc(l.p.nome)+'</b><br><small>'+brl(l.p.precoCentavos)+' · '+esc(l.p.marca)+'</small>'+(!l.p.emEstoque?'<br><span class="pill w">Sem estoque</span>':'')+(!l.p.precoConfirmado?'<br><span class="pill w">Preço a confirmar</span>':'')+'</div><div class="qty"><button data-act="menos" data-id="'+l.p.id+'" aria-label="Diminuir quantidade">−</button><b>'+l.qtd+'</b><button data-act="mais" data-id="'+l.p.id+'" aria-label="Aumentar quantidade">+</button></div><button class="lnk" data-act="rm" data-id="'+l.p.id+'">Remover</button></div>').join(''):'<p class="hint">Sua sacola está vazia.</p>')
+  +(b.ativo&&t.linhas.length?(t.sub>=b.minimoCentavos?'<p class="ben ok">Você atingiu o valor do benefício!</p>':'<p class="ben">'+esc(b.texto.replace('{valor}',brl(b.minimoCentavos-t.sub)))+'</p><div class="prog"><i style="width:'+Math.round(t.sub*100/b.minimoCentavos)+'%"></i></div>'):'')
+  +(t.linhas.length?'<div class="fld" style="margin-top:12px"><label for="cup">Cupom de desconto</label><div style="display:flex;gap:8px"><input id="cup" value="'+esc(S.cupom?S.cupom.codigo:'')+'" autocapitalize="characters"><button class="btn alt" data-act="cupom">Aplicar</button></div><small class="err">'+esc(t.cupomMsg)+'</small></div>'
+  +'<div class="tot"><span>Subtotal</span><span>'+brl(t.sub)+'</span></div>'+(t.desc?'<div class="tot"><span>Desconto ('+esc(S.cupom.codigo)+')</span><span>-'+brl(t.desc)+'</span></div>':'')+'<div class="tot g"><span>Total</span><span>'+brl(t.total)+'</span></div>'
+  +(t.bloq.length?'<ul class="blk">'+t.bloq.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'<div class="acts"><button class="btn" data-act="next"'+(t.bloq.length?' disabled':'')+'>Continuar</button></div>':'')
+  +(ord.length?'<h2 style="margin-top:18px">Meus pedidos neste aparelho</h2><p class="hint">O histórico é local e não acompanha você em outros aparelhos.</p>'+ord.map(o=>'<div class="tot"><span>'+esc(o.id)+' · '+new Date(o.data).toLocaleDateString('pt-BR')+' · '+brl(o.total)+' · '+esc(o.status)+'</span><button class="lnk" style="color:var(--p)" data-act="refazer" data-id="'+esc(o.id)+'">Refazer</button></div>').join(''):'')}
+ else if(S.step==='dados'){const d=S.co,ent=d.modo==='Entrega',fl=(id,l,x)=>'<div class="fld" data-f="'+id+'"><label for="c_'+id+'">'+l+'</label><input id="c_'+id+'" name="'+id+'" value="'+esc(d[id]||'')+'" '+(x||'')+'><small class="err" id="e_'+id+'"></small></div>';
+  h='<h2>Seus dados</h2><form id="cform" novalidate><div class="g2">'+fl('nome','Nome','autocomplete="given-name" autofocus')+fl('sobrenome','Sobrenome','autocomplete="family-name"')+'</div>'
+  +'<div class="fld" data-f="modo"><label for="c_modo">Entrega ou retirada</label><select id="c_modo" name="modo"><option value="">Selecione</option>'+['Entrega','Retirada'].map(x=>'<option'+(d.modo===x?' selected':'')+'>'+x+'</option>').join('')+'</select><small class="err" id="e_modo"></small></div>'
+  +(ent?fl('cep','CEP','inputmode="numeric" maxlength="9" autocomplete="postal-code"')+'<small class="hint" id="cepst" aria-live="polite">Digite o CEP para preencher o endereço. Você pode corrigir os campos.</small><div class="g2">'+fl('cidade','Cidade')+fl('bairro','Bairro')+'</div>'+fl('rua','Rua/Avenida','autocomplete="address-line1"')+'<div class="g2">'+fl('numero','Número','inputmode="numeric"')+fl('compl','Complemento (opcional)')+'</div>':'<p class="hint">Retirada: não é preciso informar endereço.</p>')
+  +'<div class="fld" data-f="pag"><label for="c_pag">Pagamento</label><select id="c_pag" name="pag"><option value="">Selecione</option>'+['Pix','Cartão','Dinheiro'].map(x=>'<option'+(d.pag===x?' selected':'')+'>'+x+'</option>').join('')+'</select><small class="err" id="e_pag"></small></div>'
+  +(d.pag==='Dinheiro'?fl('troco','Troco para quanto? (opcional)','inputmode="decimal"'):'')+'<div class="fld"><label for="c_obs">Observações (opcional)</label><textarea id="c_obs" name="obs" rows="2" placeholder="Ex.: é presente; entregar à tarde">'+esc(d.obs||'')+'</textarea></div>'
+  +'<p class="hint">O pagamento é combinado e confirmado com a loja pelo WhatsApp.</p><div class="acts"><button type="button" class="btn alt" data-act="back">Voltar</button><button class="btn" type="submit">Revisar pedido</button></div></form>'}
+ else{const m=mensagem(cfg,t,S.co,S.cupom);h='<h2>Revise seu pedido</h2><p class="hint">Confira os dados. Se algo estiver errado, volte e corrija antes de abrir o WhatsApp.</p><pre>'+esc(m)+'</pre><div class="acts"><button class="btn alt" data-act="back">Corrigir pedido</button><button class="btn alt" data-act="copiar">Copiar resumo</button><button class="btn" data-act="zap">Abrir WhatsApp</button></div><div class="acts"><button class="btn alt danger" data-act="limparsacola">Já enviei — limpar sacola</button></div>'}
+ openModal(h,'Sacola');if(S.step==='cart')$('#modal .x').focus()}
+function setQtd(id,d){const it=S.cart.find(i=>i.id===id);if(!it)return;it.qtd+=d;if(it.qtd<1)S.cart=S.cart.filter(i=>i.id!==id);if(it.qtd>99)it.qtd=99;LS.set('cart',S.cart);rLoja();rSacola()}
+async function viaCep(cep){const st=$('#cepst');st.textContent='Buscando endereço…';const ac=new AbortController(),to=setTimeout(()=>ac.abort(),6000);
+ try{const r=await fetch('https://viacep.com.br/ws/'+cep+'/json/',{signal:ac.signal});const j=await r.json();if(j.erro){st.textContent='CEP não encontrado. Preencha o endereço manualmente.';return}
+  [['cidade',j.localidade],['bairro',j.bairro],['rua',j.logradouro]].forEach(([k,v])=>{if(v&&$('#c_'+k)){S.co[k]=v;$('#c_'+k).value=v}});st.textContent='Endereço preenchido. Confira e corrija se precisar.';const n=$('#c_numero');if(n)n.focus()}
+ catch(e){st.textContent='Não foi possível consultar o CEP agora. Preencha o endereço manualmente.'}finally{clearTimeout(to)}}
+function revisar(){const er=validaPedido(S.co);document.querySelectorAll('#cform .err').forEach(x=>x.textContent='');document.querySelectorAll('#cform .fld').forEach(x=>x.classList.remove('bad'));
+ const ks=Object.keys(er);if(ks.length){ks.forEach(k=>{const e=$('#e_'+k);if(e)e.textContent=er[k];const f=$('#c_'+k);if(f){f.setAttribute('aria-invalid','true');f.parentNode.classList.add('bad')}});$('#c_'+ks[0]).focus();return toast('Corrija os campos destacados.','err')}
+ S.step='rev';rSacola()}
+function enviar(){const t=T(),er=validaPedido(S.co);if(!t.linhas.length||t.bloq.length||Object.keys(er).length){S.step='cart';rSacola();return toast('Revise a sacola e os dados antes de enviar.','err')}
+ const msg=mensagem(cat().config,t,S.co,S.cupom),ord=LS.get('orders',[]);ord.unshift({id:'MS'+Date.now().toString(36).toUpperCase(),data:new Date().toISOString(),itens:t.linhas.map(l=>({id:l.p.id,nome:l.p.nome,qtd:l.qtd})),total:t.total,modo:S.co.modo,status:'aguardando confirmação'});LS.set('orders',ord.slice(0,20));
+ window.open('https://wa.me/'+cat().config.whatsapp+'?text='+encodeURIComponent(msg),'_blank','noopener');toast('Abrimos o WhatsApp. Sua sacola foi mantida até você concluir o pedido.')}
+async function copiar(){try{await navigator.clipboard.writeText(mensagem(cat().config,T(),S.co,S.cupom));toast('Resumo copiado.')}catch(e){toast('Não foi possível copiar. Selecione o texto e copie manualmente.','err')}}
+function refazer(id){const o=LS.get('orders',[]).find(x=>x.id===id);if(!o)return;let n=0;o.itens.forEach(i=>{const p=cat().produtos.find(x=>x.id===i.id);if(p&&p.emEstoque&&p.precoConfirmado){const it=S.cart.find(c=>c.id===i.id);if(it)it.qtd=Math.min(99,it.qtd+i.qtd);else S.cart.push({id:i.id,qtd:i.qtd});n++}});LS.set('cart',S.cart);rLoja();rSacola();toast(n?'Itens adicionados à sacola.':'Nenhum item deste pedido está disponível agora.',n?'':'err')}
 
-        <div class="filtros-bloco">
-            <h2>Filtrar por categoria</h2>
-            <nav class="filtros" id="filtros-categoria" aria-label="Filtros por categoria">
-                <button type="button" class="ativo" onclick="filtrarCategoria('Todas', this)">Todas</button>
-                <button type="button" onclick="filtrarCategoria('Perfumaria', this)">Perfumaria</button>
-                <button type="button" onclick="filtrarCategoria('Skincare', this)">Skincare</button>
-                <button type="button" onclick="filtrarCategoria('Maquiagem', this)">Maquiagem</button>
-                <button type="button" onclick="filtrarCategoria('Corpo & Banho', this)">Corpo &amp; Banho</button>
-                <button type="button" onclick="filtrarCategoria('Lingerie', this)">Lingerie</button>
-            </nav>
-        </div>
+/* ===== 6. ADMIN ===== */
+function gate(){openModal('<h2>Acesso administrativo</h2><form id="gateform"><p class="hint"><b>Proteção básica:</b> a senha fica no código do site e não impede que alguém a descubra. Ela serve só para evitar alterações acidentais. Suas alterações ficam neste aparelho até você publicá-las.</p><div class="fld"><label for="gs">Senha</label><input id="gs" type="password" autocomplete="off" autofocus><small class="err" id="gerr"></small></div><button class="btn" type="submit" style="width:100%">Entrar</button></form>','Acesso administrativo')}
+function entrar(){S.adm=true;try{sessionStorage.setItem('ms1:adm','1')}catch(e){}closeModal();S.tab='prod';S.edit=null;atualizar()}
+function sair(){if(S.dirty&&!confirm('Há alterações não salvas neste formulário. Sair mesmo assim?'))return;S.dirty=false;S.adm=false;S.prev=false;try{sessionStorage.removeItem('ms1:adm')}catch(e){}history.replaceState(null,'',location.pathname);atualizar()}
+function barra(){const b=$('#prevbar');let h='';if(S.prev)h='👁 Pré-visualização das alterações locais — só você vê isto. <button class="mini" data-act="admback">Voltar ao painel</button><button class="mini" data-act="prevoff">Sair</button>';else if(S.adm&&naoPublicado())h='● Há alterações locais não publicadas. <button class="mini" data-act="admback">Abrir painel</button>';b.innerHTML=h;b.hidden=!h}
+function atualizar(){rFiltros();rLoja();adm();barra()}
+function adm(){const root=$('#adm');root.hidden=!S.adm||S.prev;if(root.hidden)return;const c=S.draft||S.pub,np=naoPublicado();
+ root.innerHTML='<div class="ahead"><div class="arow"><strong>Painel — '+esc(c.config.loja)+'</strong><span><button class="btn alt s" data-act="prevon">👁 Pré-visualizar</button> <button class="btn s" data-act="sair">Sair</button></span></div><span class="pill '+(np?'w':'g')+'">'+(np?'● Alterações locais não publicadas — exporte o catalogo.json na aba Backup':'✓ Igual ao catálogo publicado')+'</span><nav class="tabs" aria-label="Seções do painel">'+[['prod','Produtos'],['cup','Cupons'],['cfg','Configurações'],['bkp','Backup']].map(t=>'<button class="tab'+(S.tab===t[0]?' on':'')+'" data-act="tab" data-v="'+t[0]+'">'+t[1]+'</button>').join('')+'</nav></div><div class="abody wrap">'+({prod:tProd,cup:tCup,cfg:tCfg,bkp:tBkp})[S.tab](c)+'</div>'}
+function tProd(c){if(S.edit!==null)return formProd(c.produtos.find(p=>p.id===S.edit));
+ const q=norm(S.aq),l=c.produtos.filter(p=>!q||norm(p.nome+' '+p.marca).includes(q)),pend=c.produtos.filter(p=>!p.precoConfirmado).length;
+ return '<p class="hint">'+(pend?'<b>'+pend+' produto(s) com preço a confirmar</b> — na loja aparecem como “Consulte o preço” e não podem ser comprados até você confirmar.':'Todos os preços estão confirmados.')+'</p><div class="arow"><input id="ap" type="search" placeholder="Buscar produto" value="'+esc(S.aq)+'" aria-label="Buscar produto"><button class="btn s" data-act="novo">＋ Novo produto</button></div>'
+ +(l.map(p=>'<div class="row"><img src="'+esc(safeFoto(p.foto))+'" alt="" width="56" height="56" onerror="this.onerror=null;this.src=\''+SEMFOTO+'\'"><div><b>'+esc(p.nome)+'</b><br><small>'+esc(p.marca)+' · '+esc(p.categoria)+' · '+brl(p.precoCentavos)+'</small><br>'+(p.precoConfirmado?'':'<span class="pill w">Preço a confirmar</span> ')+(p.emEstoque?'':'<span class="pill w">Sem estoque</span>')+'</div><div class="acts"><button class="btn alt s" data-act="editar" data-id="'+p.id+'">Editar</button><button class="btn alt s" data-act="estoque" data-id="'+p.id+'">'+(p.emEstoque?'Sem estoque':'Reativar')+'</button><button class="btn alt s" data-act="dup" data-id="'+p.id+'">Duplicar</button><button class="btn alt s danger" data-act="del" data-id="'+p.id+'">Excluir</button></div></div>').join('')||'<p class="hint">Nenhum produto encontrado.</p>')}
+function formProd(p){const n=!p;p=p||{nome:'',marca:'',categoria:'',tags:[],precoCentavos:0,precoConfirmado:false,descricao:'',foto:SEMFOTO,emEstoque:true,destaque:false,novo:false,maisVendido:false};const c=S.draft||S.pub,dt=/^data:/.test(p.foto);
+ const F=(i,l,v,x)=>'<div class="fld"><label for="f_'+i+'">'+l+'</label><input id="f_'+i+'" value="'+esc(v)+'" '+(x||'')+'><small class="err" id="fe_'+i+'"></small></div>',K=(i,l,v)=>'<label class="chk"><input type="checkbox" id="f_'+i+'"'+(v?' checked':'')+'> '+l+'</label>',DL=(id,k)=>'<datalist id="'+id+'">'+[...new Set(c.produtos.map(x=>x[k]))].map(m=>'<option value="'+esc(m)+'">').join('')+'</datalist>';
+ S.fotoData=dt?p.foto:null;
+ return '<form id="pform" novalidate><h2>'+(n?'Novo produto':'Editar produto')+'</h2>'+F('nome','Nome do produto',p.nome,'autofocus')+F('marca','Marca',p.marca,'list="dm"')+DL('dm','marca')+F('categoria','Categoria',p.categoria,'list="dc"')+DL('dc','categoria')+F('tags','Tags (separadas por vírgula)',(p.tags||[]).join(', '))
+ +F('preco','Preço (R$)',p.precoCentavos?fromCents(p.precoCentavos):'','inputmode="decimal" placeholder="29,90"')+F('antigo','Preço anterior (R$, opcional — gera o desconto)',p.precoAntigoCentavos?fromCents(p.precoAntigoCentavos):'','inputmode="decimal"')+K('conf','Preço confirmado (só então vira preço de venda na loja)',p.precoConfirmado)
+ +'<div class="fld" style="margin-top:8px"><label for="f_desc">Descrição</label><textarea id="f_desc" rows="3">'+esc(p.descricao)+'</textarea></div>'
+ +'<div class="fld"><label for="f_file">Foto — enviar do celular ou computador</label><img id="fprev" class="prev" src="'+esc(safeFoto(p.foto))+'" alt="Pré-visualização da foto"><input type="file" id="f_file" accept="image/jpeg,image/png,image/webp"><label for="f_foto">ou caminho/URL (ex.: imagens/lily.jpg)</label><input id="f_foto" value="'+(dt?'':esc(p.foto))+'">'+(dt?'<small>Foto enviada deste aparelho (comprimida). <a download="'+esc(p.id||'foto')+'.jpg" href="'+esc(p.foto)+'">Baixar para colocar na pasta imagens/</a></small>':'')+'<small class="err" id="fe_foto"></small></div>'
+ +K('est','Em estoque',p.emEstoque)+'<br>'+K('dest','Destaque',p.destaque)+'<br>'+K('novo','Novidade',p.novo)+'<br>'+K('mv','Mais vendido',p.maisVendido)+'<div class="acts"><button class="btn" type="submit">Salvar produto</button><button class="btn alt" type="button" data-act="cancel">Cancelar</button></div></form>'}
+function salvarProd(){const g=i=>$('#f_'+i),v=i=>g(i).value.trim(),er={};const nome=v('nome'),marca=v('marca'),categoria=v('categoria');
+ if(nome.length<2)er.nome='Informe o nome do produto.';if(!marca)er.marca='Informe a marca.';if(!categoria)er.categoria='Informe a categoria.';
+ const preco=toCents(v('preco'));if(isNaN(preco))er.preco='Informe um preço válido, como 29,90.';const ant=v('antigo')?toCents(v('antigo')):null;if(v('antigo')&&(isNaN(ant)||ant<=preco))er.antigo='O preço anterior deve ser maior que o preço atual.';
+ const foto=S.fotoData||v('foto')||SEMFOTO;if(safeFoto(foto)!==foto)er.foto='Use imagens/arquivo.jpg, um link https:// ou envie uma foto.';
+ document.querySelectorAll('#pform .err').forEach(x=>x.textContent='');document.querySelectorAll('#pform input').forEach(x=>x.removeAttribute('aria-invalid'));
+ const ks=Object.keys(er);if(ks.length){ks.forEach(k=>{$('#fe_'+k).textContent=er[k];g(k).setAttribute('aria-invalid','true')});g(ks[0]).focus();return toast('Corrija os campos destacados.','err')}
+ ensureDraft();const l=S.draft.produtos,o=S.edit==='__novo'?null:l.find(p=>p.id===S.edit),antes=l.slice();
+ const np={id:o?o.id:idUnico(slug(nome),l),nome,marca,categoria,tags:v('tags').split(',').map(s=>s.trim()).filter(Boolean),precoCentavos:preco};if(ant)np.precoAntigoCentavos=ant;
+ Object.assign(np,{precoConfirmado:g('conf').checked,descricao:v('desc'),foto,emEstoque:g('est').checked,destaque:g('dest').checked,novo:g('novo').checked,maisVendido:g('mv').checked});
+ if(o)l[l.indexOf(o)]=np;else l.push(np);if(!salvarDraft()){S.draft.produtos=antes;return}
+ S.edit=null;S.dirty=false;toast('Produto salvo neste aparelho. Exporte o catálogo para publicar.');atualizar()}
+function comprimir(file){return new Promise((res,rej)=>{if(!/^image\/(jpeg|png|webp)$/.test(file.type))return rej(new Error('Use uma imagem JPG, PNG ou WebP.'));const img=new Image(),u=URL.createObjectURL(file);
+ img.onload=()=>{URL.revokeObjectURL(u);for(const [w,q] of [[800,.8],[700,.7],[560,.6]]){const r=Math.min(1,w/Math.max(img.width,img.height)),cv=document.createElement('canvas');cv.width=Math.round(img.width*r);cv.height=Math.round(img.height*r);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);const d=cv.toDataURL('image/jpeg',q);if(d.length<150000||w===560)return res(d)}};
+ img.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('Não foi possível ler esta imagem.'))};img.src=u})}
+function lerCup(){return[...document.querySelectorAll('#cform .cup')].map(f=>{const g=k=>f.querySelector('[data-k='+k+']'),t=g('tipo').value;return{codigo:g('codigo').value.trim().toUpperCase(),tipo:t,valor:t==='fixo'?(toCents(g('valor').value)||0):(parseInt(g('valor').value,10)||0),minimoCentavos:toCents0(g('min').value)||0,validade:g('validade').value,ativo:g('ativo').checked}})}
+function tCup(c){return '<form id="cform" novalidate><p class="hint">Cupons ficam visíveis no arquivo do catálogo. Servem como incentivo; a loja confirma o desconto no WhatsApp.</p>'+((c.cupons||[]).map((k,i)=>'<fieldset class="cup"><legend>Cupom '+(i+1)+'</legend><div class="g2"><div class="fld"><label>Código</label><input data-k="codigo" value="'+esc(k.codigo)+'"></div><div class="fld"><label>Tipo</label><select data-k="tipo"><option value="percentual"'+(k.tipo==='percentual'?' selected':'')+'>Percentual (%)</option><option value="fixo"'+(k.tipo==='fixo'?' selected':'')+'>Valor fixo (R$)</option></select></div><div class="fld"><label>Valor (% ou R$)</label><input data-k="valor" inputmode="decimal" value="'+(k.tipo==='fixo'?fromCents(k.valor):k.valor)+'"></div><div class="fld"><label>Compra mínima (R$)</label><input data-k="min" inputmode="decimal" value="'+fromCents(k.minimoCentavos||0)+'"></div></div><div class="fld"><label>Validade</label><input data-k="validade" type="date" value="'+esc(k.validade||'')+'"></div><label class="chk"><input type="checkbox" data-k="ativo"'+(k.ativo?' checked':'')+'> Ativo</label> <button type="button" class="btn alt s danger" data-act="rmcup" data-i="'+i+'">Remover</button></fieldset>').join('')||'<p class="hint">Nenhum cupom.</p>')+'<div class="acts"><button type="button" class="btn alt" data-act="addcup">＋ Novo cupom</button><button class="btn" type="submit">Salvar cupons</button></div></form>'}
+function tCfg(c){const g=c.config,b=g.beneficio,F=(i,l,v)=>'<div class="fld"><label for="g_'+i+'">'+l+'</label><input id="g_'+i+'" value="'+esc(v)+'"><small class="err" id="ge_'+i+'"></small></div>';
+ return '<form id="gform" novalidate>'+F('loja','Nome da loja',g.loja)+F('whatsapp','WhatsApp (DDI + DDD + número, só dígitos)',g.whatsapp)+F('banner','Texto principal da página inicial',g.banner)+'<fieldset class="cup"><legend>Benefício na sacola</legend><p class="hint">Desativado por padrão. Ative só se a loja realmente oferecer o benefício.</p><label class="chk"><input type="checkbox" id="g_bat"'+(b.ativo?' checked':'')+'> Mostrar barra de progresso</label>'+F('bmin','Valor mínimo (R$)',fromCents(b.minimoCentavos))+F('btxt','Texto (use {valor} para o que falta)',b.texto)+'</fieldset><button class="btn" type="submit">Salvar configurações</button></form>'}
+function salvarCfg(){const v=i=>$('#g_'+i).value.trim(),er={};if(!v('loja'))er.loja='Informe o nome da loja.';if(!/^\d{12,13}$/.test(v('whatsapp')))er.whatsapp='Use só dígitos, com 55 + DDD + número (12 ou 13 dígitos).';if(!v('banner'))er.banner='Informe o texto principal.';
+ document.querySelectorAll('#gform .err').forEach(x=>x.textContent='');const ks=Object.keys(er);if(ks.length){ks.forEach(k=>{$('#ge_'+k).textContent=er[k]});$('#g_'+ks[0]).focus();return toast('Corrija os campos destacados.','err')}
+ const m=toCents(v('bmin'));if(isNaN(m))return toast('Valor mínimo do benefício inválido.','err');ensureDraft();const antes=clone(S.draft.config);
+ S.draft.config={...S.draft.config,loja:v('loja'),whatsapp:v('whatsapp'),banner:v('banner'),beneficio:{ativo:$('#g_bat').checked,minimoCentavos:m,texto:v('btxt')||'Faltam {valor} para ganhar seu benefício!'}};
+ if(!salvarDraft()){S.draft.config=antes;return}S.dirty=false;toast('Configurações salvas neste aparelho.');atualizar()}
+function tBkp(c){const np=naoPublicado(),b=LS.get('backup',null);return '<p class="hint">'+(np?'<b>Você tem alterações locais não publicadas.</b> Clientes só veem mudanças depois que o catalogo.json for atualizado no GitHub.':'O catálogo local é igual ao publicado.')+'</p>'
+ +'<div class="acts"><button class="btn" data-act="exp">Exportar catalogo.json</button><button class="btn alt" data-act="expbkp">Backup completo</button></div>'
+ +'<h2 style="margin-top:18px">Importar</h2><input type="file" id="impf" accept="application/json,.json" aria-label="Importar catálogo ou backup"><div id="imperr" class="err" role="alert"></div><p class="hint">O arquivo é validado antes de entrar. O estado atual é guardado como backup para recuperação.</p>'
+ +'<div class="acts"><button class="btn alt" data-act="bkprestore"'+(b?'':' disabled')+'>Recuperar backup anterior'+(b?' ('+esc(b.em.slice(0,10))+')':'')+'</button><button class="btn alt" data-act="padrao">Restaurar catálogo padrão</button><button class="btn alt danger" data-act="descartar"'+(S.draft?'':' disabled')+'>Descartar alterações locais</button></div>'
+ +'<h2 style="margin-top:18px">Como publicar no GitHub Pages</h2><ol class="hint" style="padding-left:18px"><li>Toque em <b>Exportar catalogo.json</b>.</li><li>No repositório margarete-store, abra <b>Add file → Upload files</b> e envie o arquivo com o mesmo nome (substitui o atual). Fotos novas vão na pasta <b>imagens/</b>.</li><li>Faça o <b>Commit</b> e aguarde 1–2 minutos.</li><li>Recarregue a loja: o aviso “não publicado” some quando o catálogo publicado fica igual ao local.</li></ol>'}
+function baixar(nome,txt){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=nome;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+function exportar(bk){const c=S.draft||S.pub,v=validate(c);if(!v.ok)return toast('Corrija antes de exportar: '+v.erros[0],'err');baixar(bk?'backup-margarete-'+hoje()+'.json':'catalogo.json',JSON.stringify(bk?{tipo:'backup',geradoEm:hoje(),catalogo:c}:c,null,2));toast('Arquivo gerado. Agora envie ao GitHub para publicar.')}
+function guardarBackup(){return LS.set('backup',{em:new Date().toISOString(),catalogo:S.draft||S.pub})}
+function trocarDraft(novo,msg){const antes=S.draft;if(!guardarBackup())return;S.draft=novo;if(!salvarDraft()){S.draft=antes;return}toast(msg);atualizar()}
+async function importar(file){const er=$('#imperr');er.textContent='';try{const j=JSON.parse(await file.text()),c=j&&j.tipo==='backup'?j.catalogo:j,v=validate(c);
+ if(!v.ok){er.innerHTML='<b>Arquivo recusado:</b><ul style="margin-left:18px">'+v.erros.slice(0,8).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';return}
+ if(confirm('Importar substitui o rascunho local (um backup do estado atual será guardado). Continuar?'))trocarDraft(c,'Catálogo importado. Confira e pré-visualize antes de publicar.')}catch(e){er.textContent='Arquivo inválido: não é um JSON legível.'}}
 
-        <section id="destaques" aria-labelledby="titulo-destaques">
-            <div class="secao-titulo">
-                <h2 id="titulo-destaques">Destaques &amp; Promoções</h2>
-                <p>Ofertas selecionadas</p>
-            </div>
-            <div class="promocoes-faixa" id="promocoes-faixa"></div>
-        </section>
+/* ===== 7. EVENTOS ===== */
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;
+ switch(a){case'close':closeModal();break;case'fav':S.favs=S.favs.includes(id)?S.favs.filter(x=>x!==id):[...S.favs,id];LS.set('favs',S.favs);rLoja();if(!$('#modal').hidden&&b.closest('.box'))detalhes(id);break;
+ case'favs':S.f.fav=!S.f.fav;rFiltros();rLoja();break;case'cart':abrirSacola();break;case'det':detalhes(id);break;case'add':adicionar(id);break;case'consultar':consultar(id);break;
+ case'marca':S.f.marca=v;rFiltros();rLoja();break;case'limpar':S.f={q:'',marca:'',cat:'',ord:'',promo:false,fav:false,est:false};$('#q').value='';rFiltros();rLoja();break;case'share':compartilhar(id);break;
+ case'mais':setQtd(id,1);break;case'menos':setQtd(id,-1);break;case'rm':setQtd(id,-999);break;
+ case'cupom':{const k=(cat().cupons||[]).find(x=>norm(x.codigo)===norm($('#cup').value));if(!$('#cup').value.trim()){S.cupom=null}else if(!k){S.cupom=null;rSacola();toast('Cupom não encontrado.','err');break}else S.cupom=k;rSacola();break}
+ case'next':S.step='dados';rSacola();break;case'back':S.step=S.step==='rev'?'dados':'cart';rSacola();break;case'zap':enviar();break;case'copiar':copiar();break;
+ case'limparsacola':if(confirm('Limpar a sacola? Você já enviou o pedido pelo WhatsApp?')){S.cart=[];S.cupom=null;LS.set('cart',S.cart);rLoja();closeModal()}break;case'refazer':refazer(id);break;
+ case'hidewa':LS.set('wahide',true);rLoja();break;case'showwa':LS.set('wahide',false);rLoja();break;
+ case'sair':sair();break;case'prevon':S.prev=true;atualizar();scrollTo(0,0);break;case'prevoff':S.prev=false;atualizar();break;case'admback':S.prev=false;atualizar();break;
+ case'tab':if(S.dirty&&!confirm('Há alterações não salvas. Trocar de aba mesmo assim?'))break;S.dirty=false;S.edit=null;S.tab=v;adm();break;
+ case'novo':S.edit='__novo';adm();break;case'editar':S.edit=id;adm();break;
+ case'cancel':if(S.dirty&&!confirm('Descartar as alterações deste produto?'))break;S.dirty=false;S.edit=null;adm();break;
+ case'estoque':{ensureDraft();const p=S.draft.produtos.find(x=>x.id===id);p.emEstoque=!p.emEstoque;if(salvarDraft())atualizar();else p.emEstoque=!p.emEstoque;break}
+ case'dup':{ensureDraft();const p=S.draft.produtos.find(x=>x.id===id),n={...clone(p),nome:p.nome+' (cópia)',id:idUnico(p.id+'-copia',S.draft.produtos)};S.draft.produtos.splice(S.draft.produtos.indexOf(p)+1,0,n);if(salvarDraft()){toast('Produto duplicado.');atualizar()}else S.draft.produtos.pop();break}
+ case'del':{ensureDraft();const p=S.draft.produtos.find(x=>x.id===id);if(!confirm('Excluir “'+p.nome+'”? Você pode recuperar pelo backup antes de publicar.'))break;guardarBackup();const antes=S.draft.produtos.slice();S.draft.produtos=antes.filter(x=>x.id!==id);if(salvarDraft()){S.cart=S.cart.filter(x=>x.id!==id);S.favs=S.favs.filter(x=>x!==id);LS.set('cart',S.cart);LS.set('favs',S.favs);toast('Produto excluído.');atualizar()}else S.draft.produtos=antes;break}
+ case'addcup':{ensureDraft();S.draft.cupons=[...lerCup(),{codigo:'NOVO10',tipo:'percentual',valor:10,minimoCentavos:0,validade:'',ativo:false}];salvarDraft();S.dirty=false;adm();break}
+ case'rmcup':{if(!confirm('Remover este cupom?'))break;ensureDraft();const l=lerCup();l.splice(+b.dataset.i,1);S.draft.cupons=l;salvarDraft();S.dirty=false;adm();break}
+ case'exp':exportar(false);break;case'expbkp':exportar(true);break;
+ case'bkprestore':{const k=LS.get('backup',null);if(k&&confirm('Recuperar o backup de '+k.em.slice(0,10)+'? O estado atual será guardado no lugar.'))trocarDraft(k.catalogo,'Backup recuperado.');break}
+ case'padrao':if(confirm('Restaurar o catálogo padrão (versão embutida no site)? O estado atual será guardado como backup.'))trocarDraft(clone(FALLBACK),'Catálogo padrão restaurado.');break;
+ case'descartar':if(confirm('Descartar todas as alterações locais e voltar ao catálogo publicado?')){LS.del('draft');S.draft=null;toast('Alterações locais descartadas.');atualizar()}break}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='q'){S.f.q=t.value;rLoja()}
+ else if(t.closest('#cform')&&t.name&&!t.closest('#adm')){if(t.name==='cep'){const d=t.value.replace(/\D/g,'').slice(0,8);t.value=d.length>5?d.slice(0,5)+'-'+d.slice(5):d;S.co.cep=t.value;if(d.length===8)viaCep(d)}else S.co[t.name]=t.value}
+ else if(t.name==='obs')S.co.obs=t.value;
+ else if(t.id==='ap'){S.aq=t.value;adm();const i=$('#ap');i.focus();i.setSelectionRange(i.value.length,i.value.length)}
+ else if(t.id==='f_foto'){S.fotoData=null;$('#fprev').src=safeFoto(t.value.trim()||SEMFOTO);S.dirty=true}
+ else if(t.closest('#pform,#gform,#adm #cform'))S.dirty=true});
+document.addEventListener('change',async e=>{const t=e.target;
+ if(t.id==='fcat'){S.f.cat=t.value;rLoja()}else if(t.id==='ford'){S.f.ord=t.value;rLoja()}else if(t.dataset.tg){S.f[t.dataset.tg]=t.checked;rLoja()}
+ else if(t.name==='modo'||t.name==='pag'){S.co[t.name]=t.value;const n=t.id;rSacola();const f=$('#'+n);if(f)f.focus()}
+ else if(t.id==='f_file'&&t.files[0]){try{S.fotoData=await comprimir(t.files[0]);$('#fprev').src=S.fotoData;$('#f_foto').value='';S.dirty=true;toast('Foto comprimida e pronta ('+Math.round(S.fotoData.length/1024)+' KB).')}catch(x){toast(x.message,'err')}}
+ else if(t.id==='impf'&&t.files[0]){importar(t.files[0]);t.value=''}});
+document.addEventListener('submit',e=>{e.preventDefault();const id=e.target.id;
+ if(id==='cform'&&!e.target.closest('#adm'))revisar();
+ else if(id==='gateform'){if($('#gs').value==='1234')entrar();else{$('#gerr').textContent='Senha incorreta.';$('#gs').focus()}}
+ else if(id==='pform')salvarProd();else if(id==='gform')salvarCfg();
+ else if(id==='cform'){const l=lerCup();ensureDraft();const antes=S.draft.cupons,t=clone(S.draft);t.cupons=l;const v=validate(t);if(!v.ok)return toast(v.erros.find(x=>/^Cupom/.test(x))||v.erros[0],'err');S.draft.cupons=l;if(salvarDraft()){S.dirty=false;toast('Cupons salvos neste aparelho.');atualizar()}else S.draft.cupons=antes}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#modal').hidden)closeModal();else if(S.prev){S.prev=false;atualizar()}else if(S.adm&&!$('#adm').hidden&&S.edit===null)sair()}
+ if(e.key==='Tab'){const r=!$('#modal').hidden?$('#modal'):(S.adm&&!$('#adm').hidden?$('#adm'):null);if(!r)return;const f=[...r.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select,textarea')].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+document.addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+window.addEventListener('beforeunload',e=>{if(S.dirty){e.preventDefault();e.returnValue=''}});
+window.addEventListener('hashchange',rota);
+function rota(){const h=location.hash;if(h==='#admin'){S.adm?atualizar():gate()}else if(h.indexOf('#produto-')===0)detalhes(h.slice(9))}
 
-        <div class="secao-titulo">
-            <h2>Catálogo Completo</h2>
-            <p id="resultado-produtos"></p>
-        </div>
-        <section class="catalogo" id="vitrine" aria-live="polite"></section>
-    </main>
-
-    <div class="barra-carrinho">
-        <div><strong id="qtd-itens">0 itens</strong> &nbsp;|&nbsp; Total: <strong id="valor-total">R$ 0,00</strong></div>
-        <div class="acoes-barra">
-            <button type="button" class="btn-ver-carrinho" onclick="abrirCarrinho()">🛒 Ver Carrinho</button>
-            <button type="button" class="btn-whats" onclick="enviarWhatsApp()">Finalizar no WhatsApp</button>
-        </div>
-    </div>
-
-    <a class="whatsapp-flutuante" href="https://wa.me/5511976046841" target="_blank" rel="noopener noreferrer" aria-label="Dúvidas pelo WhatsApp" title="Dúvidas pelo WhatsApp">💬</a>
-
-    <div class="modal-fundo" id="modal-carrinho">
-        <div class="modal-conteudo">
-            <div class="modal-topo"><h2>Seu Pedido</h2><button type="button" class="btn-fechar" onclick="fecharCarrinho()" aria-label="Fechar carrinho">&times;</button></div>
-            <div class="progresso-brinde" id="progresso-brinde"></div>
-            <div class="lista-itens" id="lista-carrinho"></div>
-            <div class="modal-rodape">
-                <div style="display:flex;justify-content:space-between;font-size:1rem;"><span>Total:</span><strong id="total-modal">R$ 0,00</strong></div>
-                <div class="checkout-dados">
-                    <div class="campo-checkout">
-                        <label for="nome-cliente">Seu nome</label>
-                        <input type="text" id="nome-cliente" autocomplete="name" placeholder="Digite seu nome">
-                    </div>
-                    <div class="campo-checkout">
-                        <label for="forma-pagamento">Pagamento</label>
-                        <select id="forma-pagamento">
-                            <option value="">Selecione</option>
-                            <option value="Pix">Pix</option>
-                            <option value="Cartão">Cartão</option>
-                            <option value="Dinheiro">Dinheiro</option>
-                        </select>
-                    </div>
-                    <div class="campo-checkout">
-                        <label for="tipo-entrega">Entrega ou retirada</label>
-                        <select id="tipo-entrega">
-                            <option value="">Selecione</option>
-                            <option value="Entrega">Entrega</option>
-                            <option value="Retirada">Retirada</option>
-                        </select>
-                    </div>
-                    <div class="campo-checkout campo-endereco" id="campo-endereco" hidden>
-                        <label for="endereco-cliente">Endereço completo</label>
-                        <input type="text" id="endereco-cliente" autocomplete="street-address" placeholder="Rua, número, bairro ou referência">
-                    </div>
-                </div>
-                <button type="button" class="btn-whats" onclick="enviarWhatsApp()">Enviar Pedido no WhatsApp</button>
-                <button type="button" class="btn-limpar" onclick="limparCarrinho()">Limpar Carrinho</button>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal-fundo" id="modal-detalhes">
-        <div class="modal-conteudo" style="max-width:760px;">
-            <div class="modal-topo"><h2>Detalhes do Produto</h2><button type="button" class="btn-fechar" onclick="fecharDetalhes()" aria-label="Fechar detalhes">&times;</button></div>
-            <div class="detalhe-grid" id="conteudo-detalhes"></div>
-        </div>
-    </div>
-
-    <footer>
-        <h2>Margarete Store</h2>
-        <p>Pagamento: Pix • Cartão • Dinheiro</p>
-        <p>Entrega ou retirada a combinar pelo WhatsApp.</p>
-        <div class="acoes-footer">
-            <button type="button" class="btn-compartilhar" onclick="compartilharLoja()">🔗 Compartilhar Loja</button>
-            <button type="button" class="btn-admin" onclick="abrirLoginAdmin()">⚙️ Admin</button>
-        </div>
-    </footer>
-
-    <div class="modal-fundo" id="modal-admin">
-        <div class="modal-conteudo admin-modal">
-            <div class="modal-topo"><h2>Painel Administrativo</h2><button type="button" class="btn-fechar" onclick="fecharAdmin()" aria-label="Fechar painel">&times;</button></div>
-            <div class="admin-conteudo">
-                <form class="form-admin" id="form-admin" onsubmit="salvarProduto(event)">
-                    <input type="hidden" id="admin-indice" value="-1">
-                    <div class="campo-admin"><label for="admin-nome">Nome do produto</label><input type="text" id="admin-nome" required></div>
-                    <div class="campo-admin">
-                        <label for="admin-marca">Marca</label>
-                        <select id="admin-marca" required>
-                            <option value="O Boticário">O Boticário</option>
-                            <option value="Avon">Avon</option>
-                            <option value="Natura">Natura</option>
-                            <option value="Demillus">Demillus</option>
-                            <option value="Eudora">Eudora</option>
-                            <option value="Outras">Outras</option>
-                        </select>
-                    </div>
-                    <div class="campo-admin">
-                        <label for="admin-categoria">Categoria</label>
-                        <select id="admin-categoria" required>
-                            <option value="Perfumaria">Perfumaria</option>
-                            <option value="Skincare">Skincare</option>
-                            <option value="Maquiagem">Maquiagem</option>
-                            <option value="Corpo &amp; Banho">Corpo &amp; Banho</option>
-                            <option value="Lingerie">Lingerie</option>
-                        </select>
-                    </div>
-                    <div class="campo-admin"><label for="admin-avaliacao">Avaliação</label><input type="number" id="admin-avaliacao" min="1" max="5" step="0.1" value="4.9"></div>
-                    <div class="campo-admin"><label for="admin-preco">Preço atual</label><input type="number" id="admin-preco" min="0.01" step="0.01" required></div>
-                    <div class="campo-admin"><label for="admin-preco-antigo">Preço antigo (opcional)</label><input type="number" id="admin-preco-antigo" min="0.01" step="0.01"></div>
-                    <div class="campo-admin campo-descricao"><label for="admin-descricao">Descrição</label><textarea id="admin-descricao"></textarea></div>
-                    <div class="campo-admin campo-foto">
-                        <label for="admin-foto-arquivo">Subir foto do computador/celular</label><input type="file" id="admin-foto-arquivo" accept="image/*">
-                        <label for="admin-foto" style="margin-top:7px;">Ou caminho/URL da imagem</label><input type="text" id="admin-foto" placeholder="imagens/nome-do-produto.jpg">
-                    </div>
-                    <div class="campo-admin"><label for="admin-sem-estoque"><input type="checkbox" id="admin-sem-estoque" style="width:auto;margin-right:6px;">Sem estoque</label></div>
-                    <div class="acoes-admin campo-admin-acoes">
-                        <button type="submit" class="btn-salvar" id="btn-salvar-produto">Adicionar produto</button>
-                        <button type="button" class="btn-cancelar-admin" id="btn-cancelar-edicao" onclick="cancelarEdicao()" hidden>Cancelar edição</button>
-                    </div>
-                </form>
-                <div class="lista-admin" id="lista-admin"></div>
-            </div>
-            <div class="admin-rodape"><button type="button" class="btn-restaurar" onclick="restaurarProdutosPadrao()">Restaurar padrão</button></div>
-        </div>
-    </div>
-
-    <script>
-        const NOME_LOJA = "Margarete Store";
-        const SENHA_ADMIN = "1234";
-        const numeroWhatsApp = "5511976046841";
-        const CHAVE_PRODUTOS = "margareteStoreProdutos";
-        const CHAVE_CARRINHO = "margareteStoreCarrinho";
-        const CHAVE_FAVORITOS = "margareteStoreFavoritos";
-
-        const PRODUTOS_PADRAO = [
-            {nome:"Lily Eau de Parfum 75ml",marca:"O Boticário",categoria:"Perfumaria",preco:299.90,precoAntigo:349.90,foto:"imagens/lily.jpg",descricao:"Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.",avaliacao:4.9},
-            {nome:"Malbec Tradicional 100ml",marca:"O Boticário",categoria:"Perfumaria",preco:199.90,precoAntigo:229.90,foto:"imagens/malbec.jpg",descricao:"Perfume masculino clássico, intenso e marcante, com notas amadeiradas.",avaliacao:4.8},
-            {nome:"Creme Acetinado Lily",marca:"O Boticário",categoria:"Corpo & Banho",preco:124.90,foto:"imagens/creme-lily.jpg",descricao:"Creme hidratante acetinado que deixa a pele macia e perfumada por horas.",avaliacao:4.9},
-            {nome:"Renew Platinum Dia FPS 25",marca:"Avon",categoria:"Skincare",preco:79.90,precoAntigo:99.90,foto:"imagens/renew.jpg",descricao:"Creme facial diurno com FPS 25 para hidratação, renovação e proteção.",avaliacao:4.7},
-            {nome:"Batom Ultramatte Avon",marca:"Avon",categoria:"Maquiagem",preco:29.90,precoAntigo:39.90,foto:"imagens/batom-avon.jpg",descricao:"Batom ultramatte com alta cobertura e cor intensa para todos os momentos.",avaliacao:4.8},
-            {nome:"Floratta Red",marca:"O Boticário",categoria:"Perfumaria",preco:189.90,precoAntigo:219.90,foto:"https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=85",descricao:"Fragrância feminina envolvente, romântica e cheia de personalidade.",avaliacao:4.9},
-            {nome:"Egeo Dolce",marca:"O Boticário",categoria:"Perfumaria",preco:169.90,foto:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=85",descricao:"Perfumação doce e moderna com sensação de conforto e leveza.",avaliacao:4.8},
-            {nome:"Cuide-se Bem Deleite",marca:"O Boticário",categoria:"Corpo & Banho",preco:54.90,precoAntigo:69.90,foto:"https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=700&q=85",descricao:"Loção corporal cremosa com fragrância marcante e sensação acolhedora.",avaliacao:4.7},
-            {nome:"Boticollection Acqua Fresca",marca:"O Boticário",categoria:"Perfumaria",preco:129.90,foto:"https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=700&q=85",descricao:"Colônia fresca e vibrante inspirada em momentos leves e refrescantes.",avaliacao:4.6},
-            {nome:"Quasar Classic",marca:"O Boticário",categoria:"Perfumaria",preco:139.90,foto:"https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=85",descricao:"Perfume masculino clássico com notas frescas e amadeiradas.",avaliacao:4.7},
-            {nome:"Far Away Original",marca:"Avon",categoria:"Perfumaria",preco:99.90,precoAntigo:119.90,foto:"https://images.unsplash.com/photo-1610461888750-10bfc601b874?auto=format&fit=crop&w=700&q=85",descricao:"Perfume feminino clássico e sofisticado para acompanhar cada ocasião.",avaliacao:4.8},
-            {nome:"Pur Blanca",marca:"Avon",categoria:"Perfumaria",preco:89.90,foto:"https://images.unsplash.com/photo-1547887537-085be7c7c12f?auto=format&fit=crop&w=700&q=85",descricao:"Fragrância floral delicada com sensação de pureza e frescor.",avaliacao:4.7},
-            {nome:"Petit Attitude",marca:"Avon",categoria:"Perfumaria",preco:59.90,foto:"https://images.unsplash.com/photo-1585212803433-e765d578fbb3?auto=format&fit=crop&w=700&q=85",descricao:"Colônia suave e divertida ideal para o dia a dia das crianças.",avaliacao:4.6},
-            {nome:"Base Power Stay",marca:"Avon",categoria:"Maquiagem",preco:49.90,precoAntigo:69.90,foto:"https://images.unsplash.com/photo-1599733589046-10c005739ef9?auto=format&fit=crop&w=700&q=85",descricao:"Base de alta cobertura com acabamento uniforme e longa duração.",avaliacao:4.8},
-            {nome:"Máscara de Cílios Supershock",marca:"Avon",categoria:"Maquiagem",preco:39.90,foto:"https://images.unsplash.com/photo-1631214540242-3fc3fb1b6b9d?auto=format&fit=crop&w=700&q=85",descricao:"Máscara que proporciona volume, definição e cílios marcantes.",avaliacao:4.9},
-            {nome:"Tododia Ameixa e Flor de Cerejeira",marca:"Natura",categoria:"Corpo & Banho",preco:69.90,precoAntigo:79.90,foto:"imagens/tododia-ameixa-flor-cerejeira.jpg",descricao:"Creme hidratante nutritivo com fragrância floral e frutada.",avaliacao:4.8},
-            {nome:"Kaiak Clássico Masculino",marca:"Natura",categoria:"Perfumaria",preco:129.90,foto:"https://images.unsplash.com/photo-1616604847716-c92d7b7f8c1d?auto=format&fit=crop&w=700&q=85",descricao:"Desodorante colônia masculina fresca com personalidade aventura.",avaliacao:4.7},
-            {nome:"Essencial Exclusivo",marca:"Natura",categoria:"Perfumaria",preco:249.90,precoAntigo:279.90,foto:"https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=85",descricao:"Perfume masculino sofisticado, intenso e elegante.",avaliacao:4.9},
-            {nome:"Chronos Hidratante Facial",marca:"Natura",categoria:"Skincare",preco:119.90,foto:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=85",descricao:"Hidratação diária para manter a pele saudável, macia e protegida.",avaliacao:4.8},
-            {nome:"Ekos Castanha Polpa de Mãos",marca:"Natura",categoria:"Corpo & Banho",preco:39.90,foto:"https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=700&q=85",descricao:"Creme nutritivo que hidrata intensamente mãos e áreas ressecadas.",avaliacao:4.9},
-            {nome:"Siàge Máscara Capilar",marca:"Eudora",categoria:"Skincare",preco:74.90,precoAntigo:89.90,foto:"https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=700&q=85",descricao:"Máscara capilar de tratamento para fios mais fortes e brilhantes.",avaliacao:4.8},
-            {nome:"Eudora Velvet Cristal",marca:"Eudora",categoria:"Maquiagem",preco:59.90,foto:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=85",descricao:"Batom cremoso com acabamento sofisticado e cor elegante.",avaliacao:4.7},
-            {nome:"Club 6",marca:"Outras",categoria:"Perfumaria",preco:79.90,foto:"https://images.unsplash.com/photo-1616949755610-8c9bbc7eb1cc?auto=format&fit=crop&w=700&q=85",descricao:"Perfume moderno com presença marcante e estilo jovial.",avaliacao:4.6},
-            {nome:"Sutiã Ultraleve",marca:"Demillus",categoria:"Lingerie",preco:89.90,precoAntigo:109.90,foto:"https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=85",descricao:"Sutiã confortável com acabamento leve e suporte delicado.",avaliacao:4.8},
-            {nome:"Calcinha Clássica Renda",marca:"Demillus",categoria:"Lingerie",preco:49.90,foto:"https://images.unsplash.com/photo-1582142407894-ec85a1260a7a?auto=format&fit=crop&w=700&q=85",descricao:"Calcinha clássica com renda, conforto e detalhes elegantes.",avaliacao:4.7}
-        ];
-
-        function clonarPadrao() { return JSON.parse(JSON.stringify(PRODUTOS_PADRAO)); }
-
-        function carregarProdutos() {
-            let salvo = null;
-            try { salvo = JSON.parse(localStorage.getItem(CHAVE_PRODUTOS)); } catch (e) {}
-            if (!Array.isArray(salvo)) {
-                const padrao = clonarPadrao();
-                salvarLista(padrao);
-                return padrao;
-            }
-            const nomesPadrao = PRODUTOS_PADRAO.map(p => p.nome);
-            const nomesSalvos = salvo.map(p => p.nome);
-            const produtos = salvo.map(p => {
-                const padrao = PRODUTOS_PADRAO.find(item => item.nome === p.nome);
-                return {
-                    nome: p.nome,
-                    marca: p.marca || padrao?.marca || "Outras",
-                    categoria: p.categoria || padrao?.categoria || "Perfumaria",
-                    descricao: p.descricao || padrao?.descricao || "Produto selecionado pela Margarete Store.",
-                    preco: Number(p.preco),
-                    ...(Number.isFinite(Number(p.precoAntigo)) ? {precoAntigo:Number(p.precoAntigo)} :
-                        padrao?.precoAntigo ? {precoAntigo:padrao.precoAntigo} : {}),
-                    foto: p.foto || padrao?.foto || "imagens/sem-foto.svg",
-                    avaliacao: Number(p.avaliacao) || padrao?.avaliacao || 4.9,
-                    semEstoque: p.semEstoque === true
-                };
-            });
-            PRODUTOS_PADRAO.forEach(padrao => {
-                if (!nomesSalvos.includes(padrao.nome)) produtos.push(JSON.parse(JSON.stringify(padrao)));
-            });
-            nomesPadrao.forEach(nome => {
-                if (!nomesSalvos.includes(nome) && produtos.some(p => p.nome === nome)) return;
-            });
-            salvarLista(produtos);
-            return produtos;
-        }
-
-        function salvarLista(lista) {
-            try { localStorage.setItem(CHAVE_PRODUTOS, JSON.stringify(lista)); } catch (e) {}
-        }
-
-        let produtos = carregarProdutos();
-        let carrinho = carregarCarrinho();
-        let favoritos = carregarFavoritos();
-        let marcaSelecionada = "Todos";
-        let categoriaSelecionada = "Todas";
-        let modoEdicao = false;
-
-        function carregarCarrinho() {
-            try {
-                const salvo = JSON.parse(localStorage.getItem(CHAVE_CARRINHO) || "[]");
-                if (!Array.isArray(salvo)) return [];
-                return salvo.filter(i => Number.isInteger(i.indice) && i.indice >= 0 && i.indice < produtos.length && Number.isInteger(i.quantidade) && i.quantidade > 0);
-            } catch (e) { return []; }
-        }
-        function salvarCarrinho() { try { localStorage.setItem(CHAVE_CARRINHO, JSON.stringify(carrinho)); } catch (e) {} }
-        function carregarFavoritos() {
-            try {
-                const salvo = JSON.parse(localStorage.getItem(CHAVE_FAVORITOS) || "[]");
-                return Array.isArray(salvo) ? salvo : [];
-            } catch (e) { return []; }
-        }
-        function salvarFavoritos() { try { localStorage.setItem(CHAVE_FAVORITOS, JSON.stringify(favoritos)); } catch (e) {} }
-
-        function escapeHtml(texto) {
-            return String(texto).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;");
-        }
-        function formatarPreco(valor) { return "R$ " + Number(valor).toFixed(2).replace(".", ","); }
-
-        function fotoSegura(produto) {
-            return escapeHtml(produto.foto || "imagens/sem-foto.svg");
-        }
-
-        function mostrarProdutos(lista) {
-            const vitrine = document.getElementById("vitrine");
-            vitrine.innerHTML = "";
-            document.getElementById("resultado-produtos").innerText = `${lista.length} produto${lista.length === 1 ? "" : "s"}`;
-            if (!lista.length) {
-                vitrine.innerHTML = '<p class="sem-resultados">Nenhum produto encontrado com estes filtros.</p>';
-                return;
-            }
-            lista.forEach(produto => {
-                const indiceReal = produtos.indexOf(produto);
-                const promocao = produto.precoAntigo && produto.precoAntigo > produto.preco;
-                const favorito = favoritos.includes(indiceReal);
-                const nome = escapeHtml(produto.nome);
-                const marca = escapeHtml(produto.marca);
-                const foto = fotoSegura(produto);
-                vitrine.innerHTML += `
-                    <article class="card">
-                        <div class="card-imagem" onclick="abrirDetalhes(${indiceReal})">
-                            ${promocao ? '<span class="etiqueta">PROMOÇÃO</span>' : ""}
-                            ${produto.semEstoque ? '<span class="etiqueta sem-estoque">SEM ESTOQUE</span>' : ""}
-                            <img src="${foto}" alt="${nome}" onerror="this.onerror=null;this.src='imagens/sem-foto.svg';">
-                            <button type="button" class="favorito ${favorito ? "ativo" : ""}" onclick="event.stopPropagation();alternarFavorito(${indiceReal})" aria-label="Favoritar ${nome}">${favorito ? "❤️" : "🤍"}</button>
-                        </div>
-                        <div class="card-info">
-                            <div class="marca-avaliacao"><span class="marca">${marca}</span><span class="avaliacao">⭐ ${Number(produto.avaliacao || 4.9).toFixed(1)}</span></div>
-                            <h3 onclick="abrirDetalhes(${indiceReal})">${nome}</h3>
-                            <div class="precos-card">
-                                ${promocao ? `<span class="preco-antigo">${formatarPreco(produto.precoAntigo)}</span>` : ""}
-                                <span class="preco">${formatarPreco(produto.preco)}</span>
-                            </div>
-                            <button type="button" class="btn-add" ${produto.semEstoque ? "disabled" : ""} onclick="adicionar(${indiceReal})">${produto.semEstoque ? "Sem estoque" : "+ Adicionar ao pedido"}</button>
-                        </div>
-                    </article>`;
-            });
-        }
-
-        function mostrarPromocoes() {
-            const faixa = document.getElementById("promocoes-faixa");
-            const promocoes = produtos.filter(p => p.precoAntigo && p.precoAntigo > p.preco).slice(0, 10);
-            if (!promocoes.length) { faixa.innerHTML = '<p class="sem-resultados">Novas promoções em breve.</p>'; return; }
-            faixa.innerHTML = promocoes.map(produto => {
-                const indice = produtos.indexOf(produto);
-                return `<article class="promo-card" onclick="abrirDetalhes(${indice})">
-                    <img src="${fotoSegura(produto)}" alt="${escapeHtml(produto.nome)}" onerror="this.onerror=null;this.src='imagens/sem-foto.svg';">
-                    <div><strong>${escapeHtml(produto.nome)}</strong><span>${formatarPreco(produto.preco)}</span></div>
-                </article>`;
-            }).join("");
-        }
-
-        function aplicarFiltros() {
-            const termo = document.getElementById("campo-busca").value.trim().toLowerCase();
-            const ordenacao = document.getElementById("ordenar-produtos").value;
-            let lista = produtos.filter(produto => {
-                const nomeCorresponde = produto.nome.toLowerCase().includes(termo);
-                const marcaCorresponde = marcaSelecionada === "Todos" ||
-                    (marcaSelecionada === "Favoritos" && favoritos.includes(produtos.indexOf(produto))) ||
-                    (marcaSelecionada === "Outras" && !["O Boticário","Avon","Natura","Demillus","Eudora"].includes(produto.marca)) ||
-                    produto.marca === marcaSelecionada;
-                const categoriaCorresponde = categoriaSelecionada === "Todas" || produto.categoria === categoriaSelecionada;
-                return nomeCorresponde && marcaCorresponde && categoriaCorresponde;
-            });
-            if (ordenacao === "menor") lista.sort((a,b) => a.preco-b.preco);
-            if (ordenacao === "maior") lista.sort((a,b) => b.preco-a.preco);
-            mostrarProdutos(lista);
-        }
-
-        function filtrarMarca(marca, botao) {
-            marcaSelecionada = marca;
-            document.querySelectorAll("#filtros-marca button").forEach(b => b.classList.remove("ativo"));
-            botao.classList.add("ativo");
-            aplicarFiltros();
-        }
-        function filtrarCategoria(categoria, botao) {
-            categoriaSelecionada = categoria;
-            document.querySelectorAll("#filtros-categoria button").forEach(b => b.classList.remove("ativo"));
-            botao.classList.add("ativo");
-            aplicarFiltros();
-        }
-        function alternarFavorito(indice) {
-            favoritos = favoritos.includes(indice) ? favoritos.filter(i => i !== indice) : [...favoritos, indice];
-            salvarFavoritos();
-            aplicarFiltros();
-        }
-        function rolarPromocoes() { document.getElementById("destaques").scrollIntoView({behavior:"smooth",block:"start"}); }
-
-        function abrirDetalhes(indice) {
-            const produto = produtos[indice];
-            if (!produto) return;
-            const promocao = produto.precoAntigo && produto.precoAntigo > produto.preco;
-            document.getElementById("conteudo-detalhes").innerHTML = `
-                <img src="${fotoSegura(produto)}" alt="${escapeHtml(produto.nome)}" onerror="this.onerror=null;this.src='imagens/sem-foto.svg';">
-                <div class="detalhe-info">
-                    <span class="marca">${escapeHtml(produto.marca)} • ${escapeHtml(produto.categoria)}</span>
-                    <h3>${escapeHtml(produto.nome)}</h3>
-                    <span class="avaliacao">⭐ ${Number(produto.avaliacao || 4.9).toFixed(1)}</span>
-                    <p class="descricao">${escapeHtml(produto.descricao)}</p>
-                    <div class="precos-card">
-                        ${promocao ? `<span class="preco-antigo">${formatarPreco(produto.precoAntigo)}</span>` : ""}
-                        <span class="preco">${formatarPreco(produto.preco)}</span>
-                    </div>
-                    <button type="button" class="btn-add" ${produto.semEstoque ? "disabled" : ""} onclick="adicionar(${indice});fecharDetalhes();">${produto.semEstoque ? "Sem estoque" : "+ Adicionar ao Pedido"}</button>
-                </div>`;
-            document.getElementById("modal-detalhes").classList.add("aberto");
-        }
-        function fecharDetalhes() { document.getElementById("modal-detalhes").classList.remove("aberto"); }
-
-        function adicionar(indice) {
-            if (!produtos[indice] || produtos[indice].semEstoque) return;
-            const item = carrinho.find(i => i.indice === indice);
-            if (item) item.quantidade++; else carrinho.push({indice,quantidade:1});
-            atualizarBarra();
-        }
-        function alterarQuantidade(indice, alteracao) {
-            const item = carrinho.find(i => i.indice === indice);
-            if (!item) return;
-            item.quantidade += alteracao;
-            if (item.quantidade <= 0) carrinho = carrinho.filter(i => i.indice !== indice);
-            atualizarBarra();
-            renderizarCarrinho();
-        }
-        function removerItem(indice) {
-            carrinho = carrinho.filter(i => i.indice !== indice);
-            atualizarBarra();
-            renderizarCarrinho();
-        }
-        function limparCarrinho() { carrinho = []; atualizarBarra(); renderizarCarrinho(); }
-        function atualizarBarra() {
-            const quantidade = carrinho.reduce((s,i) => s+i.quantidade,0);
-            const total = carrinho.reduce((s,i) => s+(produtos[i.indice].preco*i.quantidade),0);
-            document.getElementById("qtd-itens").innerText = quantidade === 1 ? "1 item" : `${quantidade} itens`;
-            document.getElementById("valor-total").innerText = formatarPreco(total);
-            document.getElementById("total-modal").innerText = formatarPreco(total);
-            salvarCarrinho();
-            atualizarProgresso(total);
-        }
-        function atualizarProgresso(total) {
-            const limite = 150;
-            const progresso = document.getElementById("progresso-brinde");
-            if (total >= limite) {
-                progresso.innerHTML = `<div class="progresso-info"><span>🎁 Brinde especial desbloqueado!</span><strong>${formatarPreco(total)}</strong></div><div class="barra-progresso"><div style="width:100%"></div></div>`;
-            } else {
-                const falta = limite-total;
-                const percentual = Math.max(0, Math.min(100,(total/limite)*100));
-                progresso.innerHTML = `<div class="progresso-info"><span>Falta ${formatarPreco(falta)} para ganhar brinde especial</span><strong>${Math.round(percentual)}%</strong></div><div class="barra-progresso"><div style="width:${percentual}%"></div></div>`;
-            }
-        }
-        function renderizarCarrinho() {
-            const lista = document.getElementById("lista-carrinho");
-            if (!carrinho.length) {
-                lista.innerHTML = '<p style="text-align:center;color:var(--muted);padding:24px 0;">Seu carrinho está vazio.</p>';
-                atualizarProgresso(0);
-                return;
-            }
-            lista.innerHTML = carrinho.map(item => {
-                const produto = produtos[item.indice];
-                return `<div class="item-carrinho">
-                    <div class="item-info"><strong>${escapeHtml(produto.nome)}</strong><span>${formatarPreco(produto.preco*item.quantidade)}</span></div>
-                    <div class="controle-quantidade">
-                        <button type="button" onclick="alterarQuantidade(${item.indice},-1)" aria-label="Diminuir">−</button>
-                        <span class="quantidade">${item.quantidade}</span>
-                        <button type="button" onclick="alterarQuantidade(${item.indice},1)" aria-label="Aumentar">+</button>
-                        <button type="button" class="btn-remover" onclick="removerItem(${item.indice})">Remover</button>
-                    </div>
-                </div>`;
-            }).join("");
-        }
-        function abrirCarrinho() { renderizarCarrinho(); document.getElementById("modal-carrinho").classList.add("aberto"); }
-        function fecharCarrinho() { document.getElementById("modal-carrinho").classList.remove("aberto"); }
-
-        document.getElementById("campo-busca").addEventListener("input", aplicarFiltros);
-        document.getElementById("ordenar-produtos").addEventListener("change", aplicarFiltros);
-        document.getElementById("tipo-entrega").addEventListener("change", function() {
-            const campo = document.getElementById("campo-endereco");
-            const endereco = document.getElementById("endereco-cliente");
-            if (this.value === "Entrega") { campo.hidden = false; endereco.required = true; endereco.focus(); }
-            else { campo.hidden = true; endereco.required = false; endereco.value = ""; }
-        });
-        document.querySelectorAll(".modal-fundo").forEach(modal => modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("aberto"); }));
-        document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".modal-fundo.aberto").forEach(m => m.classList.remove("aberto")); });
-
-        function abrirLoginAdmin() {
-            const senha = prompt("Digite a senha administrativa:");
-            if (senha === null) return;
-            if (senha !== SENHA_ADMIN) { alert("Senha incorreta."); return; }
-            cancelarEdicao();
-            renderizarListaAdmin();
-            document.getElementById("modal-admin").classList.add("aberto");
-        }
-        function fecharAdmin() { document.getElementById("modal-admin").classList.remove("aberto"); }
-        function cancelarEdicao() {
-            modoEdicao = false;
-            document.getElementById("form-admin").reset();
-            document.getElementById("admin-indice").value = "-1";
-            document.getElementById("admin-avaliacao").value = "4.9";
-            document.getElementById("btn-salvar-produto").innerText = "Adicionar produto";
-            document.getElementById("btn-cancelar-edicao").hidden = true;
-        }
-        function renderizarListaAdmin() {
-            const lista = document.getElementById("lista-admin");
-            if (!produtos.length) { lista.innerHTML = '<p style="text-align:center;padding:20px;color:var(--muted)">Nenhum produto cadastrado.</p>'; return; }
-            lista.innerHTML = produtos.map((produto,indice) => `
-                <div class="item-admin">
-                    <img src="${fotoSegura(produto)}" alt="${escapeHtml(produto.nome)}" onerror="this.onerror=null;this.src='imagens/sem-foto.svg';">
-                    <div><strong>${escapeHtml(produto.nome)}</strong><span>${escapeHtml(produto.marca)} • ${escapeHtml(produto.categoria)} • ${formatarPreco(produto.preco)}${produto.semEstoque ? " • Sem estoque" : ""}</span></div>
-                    <div class="acoes-item-admin"><button type="button" class="editar-produto" onclick="editarProduto(${indice})">Editar</button><button type="button" class="excluir-produto" onclick="excluirProduto(${indice})">Excluir</button></div>
-                </div>`).join("");
-        }
-        function editarProduto(indice) {
-            const p = produtos[indice];
-            if (!p) return;
-            modoEdicao = true;
-            document.getElementById("admin-indice").value = String(indice);
-            document.getElementById("admin-nome").value = p.nome;
-            document.getElementById("admin-marca").value = ["O Boticário","Avon","Natura","Demillus","Eudora","Outras"].includes(p.marca) ? p.marca : "Outras";
-            document.getElementById("admin-categoria").value = p.categoria || "Perfumaria";
-            document.getElementById("admin-avaliacao").value = String(p.avaliacao || 4.9);
-            document.getElementById("admin-preco").value = String(p.preco);
-            document.getElementById("admin-preco-antigo").value = p.precoAntigo ? String(p.precoAntigo) : "";
-            document.getElementById("admin-descricao").value = p.descricao || "";
-            document.getElementById("admin-foto").value = p.foto.startsWith("data:image/") ? "" : p.foto;
-            document.getElementById("admin-foto-arquivo").value = "";
-            document.getElementById("admin-sem-estoque").checked = p.semEstoque === true;
-            document.getElementById("btn-salvar-produto").innerText = "Salvar alterações";
-            document.getElementById("btn-cancelar-edicao").hidden = false;
-        }
-        function lerArquivoComoBase64(arquivo) {
-            return new Promise((resolve,reject) => {
-                const leitor = new FileReader();
-                leitor.onload = () => resolve(String(leitor.result));
-                leitor.onerror = () => reject(new Error("Não foi possível ler a imagem."));
-                leitor.readAsDataURL(arquivo);
-            });
-        }
-        async function salvarProduto(evento) {
-            evento.preventDefault();
-            const indice = Number(document.getElementById("admin-indice").value);
-            const nome = document.getElementById("admin-nome").value.trim();
-            const marca = document.getElementById("admin-marca").value;
-            const categoria = document.getElementById("admin-categoria").value;
-            const avaliacao = Number(document.getElementById("admin-avaliacao").value) || 4.9;
-            const preco = Number(document.getElementById("admin-preco").value);
-            const antigoTexto = document.getElementById("admin-preco-antigo").value;
-            const precoAntigo = antigoTexto ? Number(antigoTexto) : null;
-            const descricao = document.getElementById("admin-descricao").value.trim();
-            const semEstoque = document.getElementById("admin-sem-estoque").checked;
-            const arquivo = document.getElementById("admin-foto-arquivo").files[0];
-            let foto = document.getElementById("admin-foto").value.trim();
-
-            if (!nome || !Number.isFinite(preco) || preco <= 0) { alert("Informe nome e preço válido."); return; }
-            if (precoAntigo !== null && (!Number.isFinite(precoAntigo) || precoAntigo <= preco)) { alert("O preço antigo deve ser maior que o preço atual."); return; }
-            try { if (arquivo) foto = await lerArquivoComoBase64(arquivo); } catch (e) { alert(e.message); return; }
-            if (!foto && !modoEdicao) foto = "imagens/sem-foto.svg";
-
-            if (modoEdicao) {
-                if (!produtos[indice]) return;
-                Object.assign(produtos[indice], {nome,marca,categoria,descricao,avaliacao,preco,semEstoque,foto:foto || produtos[indice].foto});
-                if (precoAntigo !== null) produtos[indice].precoAntigo = precoAntigo;
-                else delete produtos[indice].precoAntigo;
-            } else {
-                const novo = {nome,marca,categoria,descricao,avaliacao,preco,semEstoque,foto};
-                if (precoAntigo !== null) novo.precoAntigo = precoAntigo;
-                produtos.push(novo);
-            }
-            salvarLista(produtos);
-            carrinho = carrinho.filter(i => i.indice >= 0 && i.indice < produtos.length);
-            salvarCarrinho();
-            atualizarBarra();
-            aplicarFiltros();
-            mostrarPromocoes();
-            cancelarEdicao();
-            renderizarListaAdmin();
-        }
-        function excluirProduto(indice) {
-            if (!produtos[indice] || !confirm(`Excluir "${produtos[indice].nome}"?`)) return;
-            produtos.splice(indice,1);
-            carrinho = carrinho.filter(i => i.indice !== indice).map(i => ({indice:i.indice>indice?i.indice-1:i.indice,quantidade:i.quantidade}));
-            favoritos = favoritos.filter(i => i !== indice).map(i => i>indice?i-1:i);
-            salvarLista(produtos); salvarCarrinho(); salvarFavoritos();
-            atualizarBarra(); aplicarFiltros(); mostrarPromocoes(); renderizarCarrinho(); cancelarEdicao(); renderizarListaAdmin();
-        }
-        function restaurarProdutosPadrao() {
-            if (!confirm("Restaurar toda a lista padrão?")) return;
-            produtos = clonarPadrao();
-            carrinho = [];
-            salvarLista(produtos); salvarCarrinho();
-            cancelarEdicao(); renderizarListaAdmin(); atualizarBarra(); aplicarFiltros(); mostrarPromocoes();
-        }
-
-        async function compartilharLoja() {
-            const dados = {title:"Margarete Store",text:"Confira os produtos da Margarete Store",url:window.location.href.split("?")[0]};
-            if (navigator.share) {
-                try { await navigator.share(dados); return; } catch (e) { if (e.name === "AbortError") return; }
-            }
-            try { await navigator.clipboard.writeText(dados.url); alert("Link da loja copiado!"); }
-            catch (e) {
-                const temp = document.createElement("textarea");
-                temp.value = dados.url; document.body.appendChild(temp); temp.select(); document.execCommand("copy"); temp.remove();
-                alert("Link da loja copiado!");
-            }
-        }
-
-        function enviarWhatsApp() {
-            if (!carrinho.length) { alert("Adicione pelo menos um produto antes de enviar!"); return; }
-            const nome = document.getElementById("nome-cliente").value.trim();
-            const pagamento = document.getElementById("forma-pagamento").value;
-            const modalidade = document.getElementById("tipo-entrega").value;
-            const endereco = document.getElementById("endereco-cliente").value.trim();
-            if (!nome) { alert("Informe seu nome."); document.getElementById("nome-cliente").focus(); return; }
-            if (!pagamento) { alert("Selecione a forma de pagamento."); document.getElementById("forma-pagamento").focus(); return; }
-            if (!modalidade) { alert("Selecione Entrega ou Retirada."); document.getElementById("tipo-entrega").focus(); return; }
-            if (modalidade === "Entrega" && !endereco) { alert("Informe o endereço completo."); document.getElementById("endereco-cliente").focus(); return; }
-
-            let mensagem = `Olá! Gostaria de fazer um pedido na *${NOME_LOJA}*.\n\n`;
-            mensagem += `*PEDIDO*\n`;
-            let total = 0;
-            carrinho.forEach(item => {
-                const p = produtos[item.indice];
-                const subtotal = p.preco * item.quantidade;
-                mensagem += `• ${item.quantidade}x ${p.nome} (${p.marca}) - ${formatarPreco(subtotal)}\n`;
-                total += subtotal;
-            });
-            mensagem += `\n*TOTAL: ${formatarPreco(total)}*\n`;
-            mensagem += `\n*DADOS DO PEDIDO*\n`;
-            mensagem += `Nome: ${nome}\n`;
-            mensagem += `Pagamento: ${pagamento}\n`;
-            mensagem += `Modalidade: ${modalidade}\n`;
-            if (modalidade === "Entrega") mensagem += `Endereço: ${endereco}\n`;
-            window.open(`https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`,"_blank");
-        }
-
-        document.getElementById("titulo-loja").innerText = NOME_LOJA;
-        mostrarPromocoes();
-        aplicarFiltros();
-        atualizarBarra();
-    </script>
+/* ===== 8. INICIALIZAÇÃO ===== */
+(async()=>{S.pub=await carregarPublicado();const d=LS.get('draft',null);if(d&&Array.isArray(d.produtos)&&d.config)S.draft=d;else if(d)toast('O rascunho local estava corrompido e foi ignorado. A loja usa o catálogo publicado.','err');
+ try{S.adm=sessionStorage.getItem('ms1:adm')==='1'}catch(e){}
+ const ids=new Set(S.pub.produtos.map(p=>p.id));S.cart=S.cart.filter(i=>ids.has(i.id)&&Number.isInteger(i.qtd)&&i.qtd>0&&i.qtd<=99);S.favs=S.favs.filter(x=>ids.has(x));
+ if(S.draft&&naoPublicado()&&S.adm)toast('Você tem alterações locais ainda não publicadas.');atualizar();rota()})();
+</script>
 </body>
 </html>
