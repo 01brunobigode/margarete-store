@@ -316,7 +316,7 @@ document.addEventListener('change',async e=>{const t=e.target;
  else if(t.id==='impf'&&t.files[0]){importar(t.files[0]);t.value=''}});
 document.addEventListener('submit',e=>{e.preventDefault();const id=e.target.id;
  if(id==='cform'&&!e.target.closest('#adm'))revisar();
- else if(id==='gateform'){if($('#gs').value==='1234')entrar();else{$('#gerr').textContent='Senha incorreta.';$('#gs').focus()}}
+ else if(id==='gateform'){if($('#gs').value==='Cqtrnu27!')entrar();else{$('#gerr').textContent='Senha incorreta.';$('#gs').focus()}}
  else if(id==='pform')salvarProd();else if(id==='gform')salvarCfg();
  else if(id==='cform'){const l=lerCup();ensureDraft();const antes=S.draft.cupons,t=clone(S.draft);t.cupons=l;const v=validate(t);if(!v.ok)return toast(v.erros.find(x=>/^Cupom/.test(x))||v.erros[0],'err');S.draft.cupons=l;if(salvarDraft()){S.dirty=false;toast('Cupons salvos neste aparelho.');atualizar()}else S.draft.cupons=antes}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#modal').hidden)closeModal();else if(S.prev){S.prev=false;atualizar()}else if(S.adm&&!$('#adm').hidden&&S.edit===null)sair()}
