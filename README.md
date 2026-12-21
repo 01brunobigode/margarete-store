@@ -7,11 +7,9 @@ Endereço: **https://margaretestore.github.io/**
 ## Como mexer no dia a dia (sem programar)
 
 1. Abra a loja e toque em **Área da loja** no rodapé ou no menu (ou acrescente `#admin` no fim do endereço) e digite a senha. Na primeira vez em cada aparelho, o painel pede para **criar uma senha** (ela fica guardada só naquele aparelho, embaralhada, e não aparece no código do site). Esqueceu? Toque em *Esqueci a senha* e crie outra: as mudanças guardadas continuam.
-2. Tudo fica numa página só, separada por partes. Os botões do topo levam direto a cada parte:
-   - **🛍️ Produtos**: em cada produto dá para mudar o preço ali mesmo, marcar Disponível/Esgotado, colocar em promoção (10%, 15%, 20%, 30%), editar tudo ou apagar.
-   - **➕ Adicionar produto**: nome, marca, tipo, preço e foto (opcional).
-   - **💾 Atualizar o site**, **🏪 Dados da loja**, **🎟️ Cupons** e **🧰 Segurança e envio automático**.
-   - O botão verde **💾 Salvar e Atualizar Loja** fica sempre no topo e mostra quantas mudanças ainda não estão no site.
+2. O painel tem 5 partes (barra embaixo no celular, coluna à esquerda no computador): **Produtos** (preço, disponível/esgotado, editar, apagar), **Novo produto**, **Promoções**, **Loja e cupons** e **Ajustes** (envio automático, senha, cópia de segurança).
+   - Toda mudança entra na **lista de alterações** (botão escuro embaixo), como um carrinho: dá para revisar e desfazer cada item.
+   - Ao tocar em **Salvar e atualizar a loja**, tudo vai para o site de uma vez e a lista começa do zero.
 3. Para atualizar o site há dois jeitos:
    - **Envio automático (um toque):** em *Segurança e envio automático*, cole uma vez um token *fine-grained* do GitHub com acesso só a este repositório e permissão **Contents: Read and write**. O token fica guardado apenas naquele aparelho.
    - **Manual (2 passos):** toque em **Baixar arquivo da loja** e depois em **Abrir página de envio**; escolha o `catalogo.json` baixado e toque em **Commit changes**. Em 1 a 2 minutos a loja atualiza.
