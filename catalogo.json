@@ -36,6 +36,79 @@
   ],
   "produtos": [
     {
+      "id": "floratta-secrets",
+      "nome": "Floratta secrets",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-secrets-mxxhfwp8.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-rose",
+      "nome": "Floratta Rose",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-rose-mxxhfym7.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-blue",
+      "nome": "Floratta Blue",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-blue-mxxhg079.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-red-passion",
+      "nome": "Floratta red passion",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 19999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-red-passion-mxxhg23f.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false,
+      "precoAntigoCentavos": 22990
+    },
+    {
       "id": "lily-eau-de-parfum-75ml",
       "nome": "Lily Eau de Parfum 75ml",
       "marca": "O Boticário",
@@ -48,7 +121,7 @@
       "precoConfirmado": true,
       "descricao": "Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.",
       "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B89331/ff8a787b-0320-40d3-950f-c5422b054a94-lily-eau-de-parfum-75ml-b77524.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": true,
       "novo": false,
       "maisVendido": false,
@@ -71,7 +144,7 @@
       "precoConfirmado": true,
       "descricao": "Perfume masculino clássico, intenso e marcante, com notas amadeiradas.",
       "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B90513/4fddf123-6161-4721-901b-a7c791c749bc-bt-11-24-malbec-des-col-regular-rpck-2024-100ml-84387-0001-preview.jpg",
-      "emEstoque": false,
+      "emEstoque": true,
       "destaque": true,
       "novo": false,
       "maisVendido": false,
@@ -101,50 +174,6 @@
       "precoData": "2026-12-19"
     },
     {
-      "id": "renew-platinum-dia-fps-25",
-      "nome": "Renew Platinum Dia FPS 25 15g",
-      "marca": "Avon",
-      "categoria": "Skincare",
-      "tags": [
-        "skincare",
-        "avon"
-      ],
-      "precoCentavos": 2753,
-      "precoAntigoCentavos": 3990,
-      "precoConfirmado": true,
-      "descricao": "Creme facial diurno com FPS 25 para hidratação, renovação e proteção.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dwef5b9182/produtos/AVNBRA-169001.jpg",
-      "emEstoque": true,
-      "destaque": true,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.avon.com.br/p/creme-facial-renew-platinum-dia-15g/AVNBRA-169001",
-      "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
-    },
-    {
-      "id": "batom-ultramatte-avon",
-      "nome": "Batom Ultramatte Color True FPS 15",
-      "marca": "Avon",
-      "categoria": "Maquiagem",
-      "tags": [
-        "maquiagem",
-        "avon"
-      ],
-      "precoCentavos": 2659,
-      "precoAntigoCentavos": 3799,
-      "precoConfirmado": true,
-      "descricao": "Batom ultramatte com FPS 15, alta cobertura e cor intensa. Consulte as cores disponíveis.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dwd256ce99/produtos/173066.jpg",
-      "emEstoque": true,
-      "destaque": true,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.avon.com.br/p/batom-avon-ultramatte/AVNBRA-173069",
-      "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
-    },
-    {
       "id": "floratta-red",
       "nome": "Floratta Red Desodorante Colônia 75ml",
       "marca": "O Boticário",
@@ -153,7 +182,7 @@
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 17490,
+      "precoCentavos": 15999,
       "precoConfirmado": true,
       "descricao": "Fragrância feminina envolvente, romântica e cheia de personalidade.",
       "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B48303/857d5dd4-34f9-42fb-89d8-eb100de3d612-bt-48303-floratta-red-1.jpg",
@@ -163,7 +192,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/floratta-red-o-boticario-desodorante-colonia-75ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "precoAntigoCentavos": 17490
     },
     {
       "id": "egeo-dolce",
@@ -208,27 +238,6 @@
       "precoData": "2026-11-12"
     },
     {
-      "id": "boticollection-acqua-fresca",
-      "nome": "Boticollection Acqua Fresca 100ml",
-      "marca": "O Boticário",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "o boticario"
-      ],
-      "precoCentavos": 17990,
-      "precoConfirmado": true,
-      "descricao": "Colônia fresca e vibrante inspirada em momentos leves e refrescantes.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/products/B47905/01_acqua_fresca_des_colonia_boticollection_frasco_frente.jpg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.belezanaweb.com.br/boticollection-acqua-fresca-boticario-desodorante-colonia-feminino-100ml/",
-      "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-20"
-    },
-    {
       "id": "quasar-classic",
       "nome": "Quasar Classic Desodorante Colônia 100ml",
       "marca": "O Boticário",
@@ -248,67 +257,6 @@
       "precoFonte": "https://www.belezanaweb.com.br/quasar-classic-o-boticario-desodorante-colonia-masculino-100ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-20"
-    },
-    {
-      "id": "far-away-original",
-      "nome": "Far Away Original Deo Parfum 50ml",
-      "marca": "Avon",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "avon"
-      ],
-      "precoCentavos": 12490,
-      "precoConfirmado": true,
-      "descricao": "Perfume feminino clássico e sofisticado para acompanhar cada ocasião.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dwc9d0d720/produtos/AVNBRA-163483_1.jpg?sw=600&q=80",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.avon.com.br/p/far-away-original-deo-parfum-50-ml/AVNBRA-163483",
-      "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
-    },
-    {
-      "id": "pur-blanca",
-      "nome": "Pur Blanca Original Deo Colônia 75ml",
-      "marca": "Avon",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "avon"
-      ],
-      "precoCentavos": 4990,
-      "precoConfirmado": true,
-      "descricao": "Fragrância floral delicada com sensação de pureza e frescor.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dweb197987/produtos/AVNBRA-135889_1.jpg?sw=600&q=80",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoAntigoCentavos": 7990,
-      "precoFonte": "https://www.avon.com.br/p/pur-blanca-original-deo-colonia-75-ml/AVNBRA-135889",
-      "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
-    },
-    {
-      "id": "petit-attitude",
-      "nome": "Petit Attitude",
-      "marca": "Avon",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "avon"
-      ],
-      "precoCentavos": 5990,
-      "precoConfirmado": false,
-      "descricao": "Colônia suave e divertida ideal para o dia a dia das crianças.",
-      "foto": "imagens/sem-foto.svg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false
     },
     {
       "id": "base-power-stay",
@@ -332,50 +280,6 @@
       "precoData": "2026-10-03"
     },
     {
-      "id": "mascara-de-cilios-supershock",
-      "nome": "Máscara de Cílios Supershock Volume Max 10ml",
-      "marca": "Avon",
-      "categoria": "Maquiagem",
-      "tags": [
-        "maquiagem",
-        "avon"
-      ],
-      "precoCentavos": 2599,
-      "precoConfirmado": false,
-      "descricao": "Máscara que proporciona volume, definição e cílios marcantes.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dw9c5d6cac/produtos/AVNBRA-222050.jpg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoAntigoCentavos": 4299,
-      "precoFonte": "https://www.avon.com.br/p/avon-supershock-volume-max-mascara-para-cilios-10-ml/AVNBRA-222050",
-      "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-10-15"
-    },
-    {
-      "id": "tododia-ameixa-e-flor-de-cerejeira",
-      "nome": "Tododia Ameixa e Flor de Baunilha Creme Corporal 400ml",
-      "marca": "Natura",
-      "categoria": "Corpo & Banho",
-      "tags": [
-        "corpo & banho",
-        "natura"
-      ],
-      "precoCentavos": 4892,
-      "precoAntigoCentavos": 7890,
-      "precoConfirmado": true,
-      "descricao": "Creme hidratante nutritivo para o corpo, com fragrância de ameixa e flor de baunilha.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dw7b9f8978/NATBRA-99818_1.jpg?sw=600&q=80",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/creme-desodorante-nutritivo-para-o-corpo-tododia-ameixa-e-flor-de-baunilha-400-ml/NATBRA-99818",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-21"
-    },
-    {
       "id": "kaiak-classico-masculino",
       "nome": "Kaiak Clássico Masculino 100ml",
       "marca": "Natura",
@@ -395,28 +299,6 @@
       "precoFonte": "https://www.natura.com.br/p/desodorante-colonia-kaiak-masculino-100-ml/NATBRA-108400",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-20"
-    },
-    {
-      "id": "essencial-exclusivo",
-      "nome": "Essencial Exclusivo Deo Parfum Masculino 100ml",
-      "marca": "Natura",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "natura"
-      ],
-      "precoCentavos": 17354,
-      "precoAntigoCentavos": 27990,
-      "precoConfirmado": true,
-      "descricao": "Perfume masculino sofisticado, intenso e elegante.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dwa1693e28/Produtos/PRODUTO/NATBRA-76422_1.jpg?sw=600&q=80",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/desodorante-perfume-essencial-exclusivo-masculino-100-ml/NATBRA-76422",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-18"
     },
     {
       "id": "chronos-hidratante-facial",
@@ -440,27 +322,6 @@
       "precoData": "2026-12-21"
     },
     {
-      "id": "ekos-castanha-polpa-de-maos",
-      "nome": "Ekos Castanha Creme para as Mãos 75g",
-      "marca": "Natura",
-      "categoria": "Corpo & Banho",
-      "tags": [
-        "corpo & banho",
-        "natura"
-      ],
-      "precoCentavos": 5990,
-      "precoConfirmado": true,
-      "descricao": "Creme nutritivo que hidrata intensamente mãos e áreas ressecadas.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dw42250e2a/Produtos/NATBRA-70983_1.jpg?sw=600&q=80",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/creme-hidratante-para-as-maos-ekos-castanha-75-g/NATBRA-70983",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-16"
-    },
-    {
       "id": "siage-mascara-capilar",
       "nome": "Siàge Hair-Plastia Máscara Capilar 250g",
       "marca": "Eudora",
@@ -469,8 +330,7 @@
         "cabelos",
         "eudora"
       ],
-      "precoCentavos": 5990,
-      "precoAntigoCentavos": 7499,
+      "precoCentavos": 7499,
       "precoConfirmado": true,
       "descricao": "Máscara capilar de tratamento para fios mais fortes e brilhantes.",
       "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E01644/f5568b8c-dccf-4018-a956-436211af5ae6-eudora-siage-hairplastia-mascara-capilar-250g.png",
@@ -520,25 +380,6 @@
       "precoFonte": "https://www.belezanaweb.com.br/club-6-desodorante-colonia-95ml-v4",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
       "precoData": "2026-12-03"
-    },
-    {
-      "id": "sutia-ultraleve",
-      "nome": "Sutiã Ultraleve",
-      "marca": "DeMillus",
-      "categoria": "Lingerie",
-      "tags": [
-        "lingerie",
-        "demillus"
-      ],
-      "precoCentavos": 8990,
-      "precoAntigoCentavos": 10990,
-      "precoConfirmado": false,
-      "descricao": "Sutiã confortável com acabamento leve e suporte delicado.",
-      "foto": "imagens/sem-foto.svg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false
     },
     {
       "id": "calcinha-classica-renda",
