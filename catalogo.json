@@ -519,43 +519,6 @@
       "precoFonte": "https://www.belezanaweb.com.br/club-6-desodorante-colonia-95ml-v4",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
       "precoData": "2026-12-03"
-    },
-    {
-      "id": "sutia-ultraleve",
-      "nome": "Sutiã Ultraleve",
-      "marca": "DeMillus",
-      "categoria": "Lingerie",
-      "tags": [
-        "lingerie",
-        "demillus"
-      ],
-      "precoCentavos": 8990,
-      "precoAntigoCentavos": 10990,
-      "precoConfirmado": false,
-      "descricao": "Sutiã confortável com acabamento leve e suporte delicado.",
-      "foto": "imagens/sem-foto.svg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false
-    },
-    {
-      "id": "calcinha-classica-renda",
-      "nome": "Calcinha Clássica Renda",
-      "marca": "DeMillus",
-      "categoria": "Lingerie",
-      "tags": [
-        "lingerie",
-        "demillus"
-      ],
-      "precoCentavos": 4990,
-      "precoConfirmado": false,
-      "descricao": "Calcinha clássica com renda, conforto e detalhes elegantes.",
-      "foto": "imagens/sem-foto.svg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false
     }
   ]
 }
