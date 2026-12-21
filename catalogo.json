@@ -9,6 +9,11 @@
       "ativo": false,
       "minimoCentavos": 15000,
       "texto": "Faltam {valor} para ganhar seu benefício!"
+    },
+    "instagram": "margaretesilva553",
+    "retirada": {
+      "endereco": "Rua Tom Jobim, 36 — Parque Imperial, Barueri - SP",
+      "cep": "06462-095"
     }
   },
   "cupons": [
@@ -30,6 +35,135 @@
     }
   ],
   "produtos": [
+    {
+      "id": "kaiak-aventura",
+      "nome": "KAIAK AVENTURA",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 14999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/kaiak-aventura-mxxkcoxm.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "kaiak-urbe",
+      "nome": "KAIAK URBE",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 14999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/kaiak-urbe-mxxk0bxr.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": true,
+      "maisVendido": false,
+      "precoAntigoCentavos": 18999
+    },
+    {
+      "id": "kaiak-pulso",
+      "nome": "KAIAK PULSO",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 14999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/kaiak-pulso-mxxjw585.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": true,
+      "maisVendido": false,
+      "precoAntigoCentavos": 18999
+    },
+    {
+      "id": "floratta-secrets",
+      "nome": "Floratta secrets",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-secrets-mxxhfwp8.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-rose",
+      "nome": "Floratta Rose",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-rose-mxxhfym7.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-blue",
+      "nome": "Floratta Blue",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-blue-mxxhg079.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-red-passion",
+      "nome": "Floratta red passion",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 19999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-red-passion-mxxhg23f.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false,
+      "precoAntigoCentavos": 22990
+    },
     {
       "id": "hidratante-mamae-e-bebe-400-ml",
       "nome": "Hidratante Mamãe e Bebê 400 ml",
