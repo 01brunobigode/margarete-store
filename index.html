@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#7a1a3d">
+<meta name="theme-color" content="#D81B60">
 <title>Margarete Store | Cosméticos e Beleza</title>
-<meta name="description" content="Perfumaria, maquiagem, skincare e lingerie de O Boticário, Avon, Natura, Eudora e Demillus. Pronta entrega e pedido pelo WhatsApp.">
+<meta name="description" content="Perfumaria, maquiagem e cuidados de O Boticário, Avon, Natura e Eudora. Pronta entrega e pedido pelo WhatsApp.">
 <link rel="canonical" href="https://margaretestore.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Margarete Store | Cosméticos e Beleza">
@@ -13,48 +13,45 @@
 <meta property="og:url" content="https://margaretestore.github.io/">
 <meta property="og:image" content="https://margaretestore.github.io/imagens/lily.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237a1a3d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D81B60'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia' font-style='italic'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/loja.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/loja.css?v=5">
 </head>
 <body>
 <a class="skip" href="#grade">Ir para os produtos</a>
 <div id="prevbar" hidden></div>
+<div class="faixa" id="faixa"><div class="wrap faixa-in"><span>✨ Produtos originais à pronta entrega</span><span>📍 Retirada grátis em Barueri</span><span>💬 Pedido rápido pelo WhatsApp</span></div></div>
 <header>
  <div class="wrap top">
   <button class="ib" data-act="menu" aria-label="Abrir menu" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-  <a class="logo" href="#" data-act="marca" data-v="" aria-label="Página inicial"><span class="mono" aria-hidden="true">M</span><strong id="logo">Margarete Store</strong></a>
-  <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Buscar perfume, batom, creme…" aria-label="Buscar produtos" autocomplete="off"></label>
+  <a class="logo" href="#" data-act="marca" data-v="" aria-label="Margarete Store, página inicial"><span class="logo-a">Margarete</span><span class="logo-b">store</span></a>
+  <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="O que você procura hoje?" aria-label="Buscar produtos" autocomplete="off"></label>
   <nav class="acoes" aria-label="Atalhos">
    <button class="ib" data-act="favs" aria-label="Mostrar só favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><i id="nfav" hidden>0</i></button>
    <button class="ib" data-act="cart" aria-label="Abrir sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><i id="ncart" hidden>0</i></button>
   </nav>
  </div>
- <nav class="wrap marcas" id="marcas" aria-label="Marcas"></nav>
+ <nav class="wrap marcas" id="marcas" aria-label="Marcas e coleções"></nav>
 </header>
-<section class="hero" id="hero">
- <div class="wrap hgrid"><div class="htxt">
-  <p class="eyebrow">O Boticário · Avon · Natura · Eudora · DeMillus</p>
-  <h1 id="banner">Beleza e cuidado à pronta entrega</h1>
-  <p class="sub">Perfumaria, maquiagem, skincare e lingerie das marcas que você ama. Escolha aqui e finalize seu pedido direto pelo WhatsApp.</p>
- </div></div>
-</section>
+<section class="hero" id="hero" aria-label="Destaques"></section>
 <ul class="trust wrap">
- <li><b>Produtos originais</b><span>Das marcas que você conhece</span></li>
- <li><b>Pronta entrega</b><span>Entrega ou retirada em Barueri</span></li>
- <li><b>Pix, cartão ou dinheiro</b><span>Combinado no WhatsApp</span></li>
- <li><b>Atendimento humano</b><span>Tire dúvidas antes de comprar</span></li>
+ <li class="rv"><i aria-hidden="true">✓</i><span><b>Produtos originais</b>Das marcas que você conhece</span></li>
+ <li class="rv" style="--d:70ms"><i aria-hidden="true">📦</i><span><b>Pronta entrega</b>Entrega ou retirada em Barueri</span></li>
+ <li class="rv" style="--d:140ms"><i aria-hidden="true">💳</i><span><b>Pix, cartão ou dinheiro</b>Combinado no WhatsApp</span></li>
+ <li class="rv" style="--d:210ms"><i aria-hidden="true">💬</i><span><b>Atendimento de verdade</b>Tire dúvidas antes de comprar</span></li>
 </ul>
-<main class="wrap" id="produtos">
+<section class="wrap bloco" aria-labelledby="t-col"><div class="sec-titulo"><h2 id="t-col">Escolha por coleção</h2></div><div id="colecoes" class="colecoes"></div></section>
+<section class="wrap bloco" id="marcasgrid" aria-labelledby="t-marcas"><div class="sec-titulo"><h2 id="t-marcas">Nossas marcas</h2><p>Toque em uma marca para ver só os produtos dela</p></div><div id="mgrid" class="mgrid"></div></section>
+<main class="wrap bloco" id="produtos">
  <div class="sec-titulo"><h2 id="ptitulo">Nossos produtos</h2><p id="cont" aria-live="polite"></p></div>
  <div id="filtros"></div>
  <div id="grade" class="grade"></div>
 </main>
 <footer>
  <div class="wrap cols">
-  <div><p class="flogo">Margarete Store</p><p>Cosméticos, perfumaria e lingerie com atendimento próximo e pronta entrega.</p>
+  <div><p class="flogo"><span class="logo-a">Margarete</span> <span class="logo-b">store</span></p><p>Perfumaria, maquiagem e cuidados das marcas O Boticário, Avon, Natura e Eudora, com atendimento próximo e pronta entrega.</p>
    <p class="redes"><a data-wa href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp</a> <a data-insta href="https://www.instagram.com/margaretesilva553/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg> <span>@margaretesilva553</span></a></p></div>
   <div><h3>Como comprar</h3><ol><li>Adicione os produtos à sacola</li><li>Escolha entrega ou retirada</li><li>Envie o pedido pelo WhatsApp</li></ol><p>Pagamento: Pix, cartão ou dinheiro.</p></div>
   <div><h3>Retirada na loja</h3><div data-retirada><p class="end"><b>Rua Tom Jobim, 36 — Parque Imperial, Barueri - SP</b><br>CEP 06462-095</p></div><button data-act="showwa" id="bwa" hidden>Mostrar botão do WhatsApp</button></div>
@@ -76,6 +73,6 @@
  </div></aside></div>
 <div id="modal" hidden></div><div id="adm" hidden tabindex="-1"></div><div id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:20px">Ative o JavaScript para ver o catálogo da Margarete Store.</p></noscript>
-<script src="js/loja.js?v=4"></script>
+<script src="js/loja.js?v=5"></script>
 </body>
 </html>
