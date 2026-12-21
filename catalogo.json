@@ -9,6 +9,11 @@
       "ativo": false,
       "minimoCentavos": 15000,
       "texto": "Faltam {valor} para ganhar seu benefício!"
+    },
+    "instagram": "margaretesilva553",
+    "retirada": {
+      "endereco": "Rua Tom Jobim, 36 — Parque Imperial, Barueri - SP",
+      "cep": "06462-095"
     }
   },
   "cupons": [
@@ -518,7 +523,7 @@
     {
       "id": "sutia-ultraleve",
       "nome": "Sutiã Ultraleve",
-      "marca": "Demillus",
+      "marca": "DeMillus",
       "categoria": "Lingerie",
       "tags": [
         "lingerie",
@@ -537,7 +542,7 @@
     {
       "id": "calcinha-classica-renda",
       "nome": "Calcinha Clássica Renda",
-      "marca": "Demillus",
+      "marca": "DeMillus",
       "categoria": "Lingerie",
       "tags": [
         "lingerie",
