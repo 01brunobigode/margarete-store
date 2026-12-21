@@ -36,6 +36,42 @@
   ],
   "produtos": [
     {
+      "id": "body-splash-ameixa-e-praline",
+      "nome": "BODY SPLASH AMEIXA E PRALINÉ",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "eudora"
+      ],
+      "precoCentavos": 7499,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/body-splash-ameixa-e-praline-mxxqe8zm.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "body-splash-obsessao-por-baunilha",
+      "nome": "BODY SPLASH OBSESSÃO POR BAUNILHA",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "eudora"
+      ],
+      "precoCentavos": 7499,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/body-splash-obsessao-por-baunilha-mxxqeaik.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
       "id": "refil-eudora-instance-karite-350ml",
       "nome": "REFIL EUDORA INSTANCE KARITÉ 350ml",
       "marca": "Eudora",
