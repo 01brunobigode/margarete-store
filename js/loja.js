@@ -72,7 +72,7 @@ function mensagem(cfg,t,d,cupom,num){const L=['*Pedido'+(num?' #'+num:'')+' — 
  t.linhas.forEach(l=>L.push(l.qtd+'x '+l.p.nome+' ('+l.p.marca+') - '+brl(l.total)+(l.qtd>1?' ('+brl(l.p.precoCentavos)+' cada)':'')));
  L.push('','Subtotal: '+brl(t.sub));if(t.desc)L.push('Cupom '+cupom.codigo+': -'+brl(t.desc));L.push('*Total: '+brl(t.total)+'*','');
  L.push('*Cliente:* '+String(d.nome||'').trim()+' '+String(d.sobrenome||'').trim());
- if(d.modo==='Entrega')L.push('*Entrega em casa:* '+d.rua.trim()+', '+d.numero.trim()+(d.compl&&d.compl.trim()?' ('+d.compl.trim()+')':'')+' — '+d.bairro.trim()+', '+d.cidade.trim()+' — CEP '+d.cep);
+ if(d.modo==='Entrega')L.push('*Taxa de entrega:* a combinar');if(d.modo==='Entrega')L.push('*Entrega em casa:* '+d.rua.trim()+', '+d.numero.trim()+(d.compl&&d.compl.trim()?' ('+d.compl.trim()+')':'')+' — '+d.bairro.trim()+', '+d.cidade.trim()+' — CEP '+d.cep);
  else L.push('*Retirada na loja:* '+enderecoRetirada(cfg));
  L.push('*Pagamento:* '+d.pag+(d.pag==='Dinheiro'&&d.troco&&String(d.troco).trim()?' (troco para '+String(d.troco).trim()+')':''));
  if(d.obs&&d.obs.trim())L.push('*Observações:* '+d.obs.trim());L.push('','Pedido sujeito à confirmação de estoque e valores pela loja.');return L.join('\n')}
@@ -84,13 +84,13 @@ function mensagem(cfg,t,d,cupom,num){const L=['*Pedido'+(num?' #'+num:'')+' — 
 const TEMAS={
  '':{nome:'Margarete Store',p:'#D81B60',pd:'#AD1457',pl:'#FDEEF4',foto:'photo-1728727217834-b190862837a3',
   olho:'O Boticário · Avon · Natura · Eudora',sub:'Perfumaria, maquiagem e cuidados das marcas que você ama, com pronta entrega e pedido rápido pelo WhatsApp.'},
- boticario:{nome:'O Boticário',p:'#006B4E',pd:'#00523b',pl:'#E6F4EF',logo:'imagens/marcas/boticario.svg',foto:'photo-1787676889408-9358de660187',
+ boticario:{nome:'O Boticário',p:'#006B4E',pd:'#00523b',pl:'#E6F4EF',logo:'https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/47/logo.svg',foto:'photo-1787676889408-9358de660187',
   titulo:'Perfumes que contam histórias',sub:'Fragrâncias icônicas, cuidados para o corpo e presentes que encantam.'},
  avon:{nome:'Avon',p:'#C2004D',pd:'#9e003f',pl:'#FDE7F0',logo:'imagens/marcas/avon.svg',foto:'photo-1487412947147-5cebf100ffc2',
   titulo:'Cor, ousadia e preço bom',sub:'Maquiagem, skincare e perfumes para brilhar no dia a dia.'},
- natura:{nome:'Natura',p:'#C4500E',pd:'#a3420b',pl:'#FFF0E6',logo:'https://upload.wikimedia.org/wikipedia/commons/0/06/Natura-store-logo.png',foto:'photo-1767449417782-74cf02ab66c5',
+ natura:{nome:'Natura',p:'#C4500E',pd:'#a3420b',pl:'#FFF0E6',logo:'imagens/marcas/natura.svg',foto:'photo-1767449417782-74cf02ab66c5',
   titulo:'Beleza que vem da natureza',sub:'Hidratantes, perfumes e cuidados com ingredientes da biodiversidade brasileira.'},
- eudora:{nome:'Eudora',p:'#6B21A8',pd:'#4A154B',pl:'#F3EBF8',logo:'',foto:'photo-1766187428430-51943ba66bcd',
+ eudora:{nome:'Eudora',p:'#6B21A8',pd:'#4A154B',pl:'#F3EBF8',logo:'https://cdn.gbmedia.com.br/assets/image/upload/f_svg,fl_progressive,q_auto:eco/v1/blz/assets-store/0.0.662/images/store/46/logo.svg',foto:'photo-1766187428430-51943ba66bcd',
   titulo:'Sofisticação em cada detalhe',sub:'Perfumes marcantes, maquiagem e o tratamento capilar Siàge.'}};
 const MARCAS=['boticario','avon','natura','eudora'];
 const tema=k=>TEMAS[k]||TEMAS[''];
@@ -115,9 +115,12 @@ const naoPublicado=()=>!!S.draft&&JSON.stringify(S.draft)!==JSON.stringify(S.pub
 const hoje=()=>new Date().toISOString().slice(0,10);
 const ensureDraft=()=>{if(!S.draft)S.draft=clone(S.pub)};
 function salvarDraft(){S.draft.atualizadoEm=hoje();const n=JSON.stringify(S.draft).length;if(n>3e6)toast('Atenção: as fotos enviadas deste aparelho estão ocupando muito espaço. Toque em Salvar e Atualizar Loja logo.','err');return LS.set('draft',S.draft)}
-async function carregarPublicado(){try{const r=await fetch('catalogo.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!validate(j).ok)throw 0;return j}catch(e){return clone(FALLBACK)}}
+let RESERVA=false;
+async function carregarPublicado(){RESERVA=false;try{const r=await fetch('catalogo.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!validate(j).ok)throw 0;return j}catch(e){RESERVA=true;return clone(FALLBACK)}}
 let tt;function toast(m,t){const e=$('#toast');e.textContent=m;e.className='on '+(t||'');clearTimeout(tt);tt=setTimeout(()=>{e.className=''},t==='err'?7000:t==='ok'?3600:2800)}
 async function copiarTexto(txt,msg){try{await navigator.clipboard.writeText(txt);toast(msg||'Copiado!')}catch(e){const a=document.createElement('textarea');a.value=txt;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(x){}a.remove();toast(ok?(msg||'Copiado!'):'Não foi possível copiar. Selecione o texto e copie manualmente.',ok?'':'err')}}
+/* Troca o endereço da página sem quebrar quando o site é aberto dentro de outra página (ex.: prévia) */
+function trocaEndereco(u){try{history.replaceState(null,'',u)}catch(e){}}
 const waLink=(txt)=>'https://wa.me/'+cat().config.whatsapp+(txt?'?text='+encodeURIComponent(txt):'');
 
 /* ===== 4. JANELAS: MODAL, GAVETA DA SACOLA E MENU LATERAL ===== */
@@ -195,7 +198,7 @@ function rLoja(){const c=cat();document.title=c.config.loja+' | Cosméticos e Be
  $('#cont').textContent=l.length+(l.length===1?' produto':' produtos');$('#grade').innerHTML=l.length?l.map(card).join(''):'<div class="vazio"><p><b>Nenhum produto encontrado.</b></p><p class="hint">Tente outra busca ou limpe os filtros. Se não achar o que procura, chame a gente no WhatsApp.</p><div class="acts"><button class="btn alt" data-act="limpar">Limpar filtros</button><button class="btn wa" data-act="irwa">Perguntar no WhatsApp</button></div></div>';
  $('#nfav').textContent=S.favs.length;$('#nfav').hidden=!S.favs.length;document.querySelector('[data-act=favs]').classList.toggle('on',S.f.fav);rHub();revelar()}
 function rVitrine(){aplicarTema(TEMAS[S.f.marca]?S.f.marca:'');rMarcas();rHero();rColecoes();rMarcasGrid();rFiltros();rLoja();rContato()}
-function escolherMarca(k,rolar){S.f.marca=k;S.f.cat='';S.f.col='';fecharPainel('menu');if(location.hash!=='#admin')history.replaceState(null,'',k?'#marca-'+(TEMAS[k]?k:slug(k)):location.pathname);rVitrine();if(rolar)scrollTo({top:0,behavior:'smooth'})}
+function escolherMarca(k,rolar){S.f.marca=k;S.f.cat='';S.f.col='';fecharPainel('menu');if(location.hash!=='#admin')trocaEndereco(k?'#marca-'+(TEMAS[k]?k:slug(k)):location.pathname);rVitrine();if(rolar)scrollTo({top:0,behavior:'smooth'})}
 function escolherColecao(k){S.f.col=S.f.col===k?'':k;rMarcas();rFiltros();rLoja();$('#produtos').scrollIntoView({behavior:'smooth'})}
 /* Animação de entrada: os elementos aparecem suavemente ao rolar a página */
 let obs=null;function revelar(){const els=document.querySelectorAll('.rv:not(.vis)');if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('vis'));return}
@@ -240,7 +243,7 @@ function rGaveta(){const t=T(),cfg=cat().config,s=S.step;let corpo='',pe='';
   pe=totaisHTML(t)+'<button class="btn grande" data-act="next"'+(t.bloq.length?' disabled':'')+'>Continuar →</button><button class="lnk cont" data-act="fechagv">Continuar comprando</button>'}
  else if(s==='entrega'){const ent=S.co.modo==='Entrega',ret=S.co.modo==='Retirada';
   corpo='<form id="coform" novalidate><p class="pergunta">Como você quer receber?</p><div class="opcs" data-f="modo">'+opcao('modo','Retirada','Retirar na loja','Sem custo · Barueri - SP',ICO.loja)+opcao('modo','Entrega','Receber em casa','Taxa combinada no WhatsApp',ICO.moto)+'</div><small class="err" id="e_modo"></small>'
-  +(ret?'<div class="caixa-ret"><p class="hint">Endereço para retirada:</p>'+retiradaHTML(cfg)+'<p class="hint">Combine o melhor horário pelo WhatsApp depois de enviar o pedido.</p></div>':'')
+  +(ent?'<p class="hint aviso-frete">🛵 <b>Taxa de entrega:</b> depende do bairro e é combinada com a loja no WhatsApp, antes de você pagar.</p>':'')+(ret?'<div class="caixa-ret"><p class="hint">Endereço para retirada:</p>'+retiradaHTML(cfg)+'<p class="hint">Combine o melhor horário pelo WhatsApp depois de enviar o pedido.</p></div>':'')
   +(ent?'<div class="caixa-ent">'+campo('cep','CEP','inputmode="numeric" maxlength="9" autocomplete="postal-code"','00000-000')+'<small class="hint" id="cepst" aria-live="polite">Digite o CEP que a gente preenche o resto.</small><div class="g2">'+campo('cidade','Cidade','autocomplete="address-level2"')+campo('bairro','Bairro')+'</div>'+campo('rua','Rua ou avenida','autocomplete="address-line1"')+'<div class="g2">'+campo('numero','Número','inputmode="numeric"')+campo('compl','Complemento (opcional)','','Apto, bloco…')+'</div></div>':'')+'</form>';
   pe=totaisHTML(t,true)+'<div class="pe2"><button class="btn alt" data-act="back">← Voltar</button><button class="btn grande" data-act="next">Continuar →</button></div>'}
  else if(s==='dados'){const d=S.co;
@@ -251,8 +254,8 @@ function rGaveta(){const t=T(),cfg=cat().config,s=S.step;let corpo='',pe='';
   +'<label class="chk lembrar"><input type="checkbox" id="c_lembrar"'+(S.lembrar?' checked':'')+'> Lembrar meus dados neste aparelho para a próxima compra</label><p class="hint">O pagamento é combinado e confirmado com a loja pelo WhatsApp.</p></form>';
   pe=totaisHTML(t,true)+'<div class="pe2"><button class="btn alt" data-act="back">← Voltar</button><button class="btn grande" data-act="next">Ver resumo →</button></div>'}
  else{if(!S.num)S.num=numeroPedido(LS.get('orders',[]).map(o=>o.id));const m=mensagem(cfg,t,S.co,S.cupom,S.num);
-  corpo='<p class="pergunta">Pedido <b>#'+esc(S.num)+'</b> pronto!</p><p class="hint">Confira abaixo. Ao tocar no botão verde, o WhatsApp abre com tudo escrito. É só tocar em enviar.</p><pre id="resumo">'+esc(m)+'</pre>'
-  +(S.enviado?'<div class="caixa-ok"><p><b>Enviou a mensagem no WhatsApp?</b> Então está tudo certo! A loja vai confirmar seu pedido por lá.</p><button class="btn alt" data-act="limparsacola">Sim, já enviei. Esvaziar a sacola</button></div>':'');
+  corpo='<p class="pergunta">Pedido <b>#'+esc(S.num)+'</b> pronto!</p><ol class="passos zap"><li class="'+(S.enviado?'ok':'on')+'">Toque no botão verde <b>Enviar pedido pelo WhatsApp</b>.</li><li>No WhatsApp, toque na setinha de <b>enviar</b>. Só abrir o WhatsApp não envia o pedido.</li><li>Volte aqui e confirme que enviou.</li></ol>'+(S.co.modo==='Entrega'?'<p class="hint">🛵 A taxa de entrega é combinada com a loja no WhatsApp.</p>':'')+'<p class="hint">Confira o pedido:</p><pre id="resumo">'+esc(m)+'</pre>'
+  +(S.enviado?'<div class="caixa-ok"><p><b>Já tocou em enviar lá no WhatsApp?</b> Então está tudo certo! A loja vai confirmar seu pedido por lá.</p><button class="btn alt" data-act="limparsacola">✓ Sim, já enviei. Esvaziar a sacola</button><p class="hint">Não enviou? Toque de novo no botão verde.</p></div>':'');
   pe='<button class="btn wa grande" data-act="zap">'+ICO.wa+' Enviar pedido pelo WhatsApp</button><div class="pe2"><button class="btn alt" data-act="back">← Corrigir</button><button class="btn alt" data-act="copiar">'+ICO.copia+' Copiar resumo</button></div>'}
  $('#gvc').innerHTML=cab+'<div class="gv-corpo">'+corpo+'</div>'+(pe?'<div class="gv-pe">'+pe+'</div>':'')}
 function totaisHTML(t,curto){return '<div class="tots">'+(curto?'':'<div class="tot"><span>Subtotal</span><span>'+brl(t.sub)+'</span></div>'+(t.desc?'<div class="tot"><span>Desconto ('+esc(S.cupom.codigo)+')</span><span>-'+brl(t.desc)+'</span></div>':''))+'<div class="tot g"><span>Total'+(curto?' ('+t.itens+(t.itens===1?' item':' itens')+')':'')+'</span><span>'+brl(t.total)+'</span></div></div>'}
@@ -278,17 +281,30 @@ function enviar(){const t=T(),er=validaPedido(S.co);if(!t.linhas.length||t.bloq.
 function refazer(id){const o=LS.get('orders',[]).find(x=>x.id===id);if(!o)return;let n=0;o.itens.forEach(i=>{const p=cat().produtos.find(x=>x.id===i.id);if(p&&p.emEstoque&&p.precoConfirmado){const it=S.cart.find(c=>c.id===i.id);if(it)it.qtd=Math.min(99,it.qtd+i.qtd);else S.cart.push({id:i.id,qtd:i.qtd});n++}});S.num=null;LS.set('cart',S.cart);rLoja();S.step='itens';rGaveta();toast(n?'Itens adicionados à sacola.':'Nenhum item deste pedido está disponível agora.',n?'':'err')}
 
 /* ===== 7. PAINEL DA LOJA (tudo numa página só, separado por partes) ===== */
-const SENHA='Cqtrnu27!';
+/* A senha do painel não fica no código: cada aparelho cria a sua, guardada só como código embaralhado (PBKDF2).
+   Quem muda o site de verdade é o GitHub (envio automático ou manual), que tem a sua própria senha. */
+const b64b=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+async function hashSenha(senha,sal){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(senha),'PBKDF2',false,['deriveBits']);return b64b(await crypto.subtle.deriveBits({name:'PBKDF2',salt:new TextEncoder().encode(sal),iterations:150000,hash:'SHA-256'},k,256))}
+async function conferirSenha(senha){const g=LS.get('senha',null);return !!(g&&g.h&&await hashSenha(senha,g.s)===g.h)}
+async function criarSenha(senha){const sal=b64b(crypto.getRandomValues(new Uint8Array(16)));return LS.set('senha',{s:sal,h:await hashSenha(senha,sal)})}
 const CATEGORIAS=['Perfumaria','Maquiagem','Skincare','Corpo & Banho','Cabelos'];
-function gate(){openModal('<h2>🔒 Área da loja</h2><form id="gateform"><p class="hint">Digite a senha da loja para entrar. Suas mudanças ficam guardadas neste aparelho até você tocar em <b>Salvar e Atualizar Loja</b>.</p><div class="fld"><label for="gs">Senha</label><input id="gs" type="password" autocomplete="current-password" autofocus><small class="err" id="gerr"></small></div><label class="chk"><input type="checkbox" id="glembrar" checked> Lembrar neste aparelho</label><button class="btn grande" type="submit">Entrar</button></form>','Área da loja')}
+function gate(){const tem=!!LS.get('senha',null);
+ openModal(tem?'<h2>🔒 Área da loja</h2><form id="gateform"><p class="hint">Digite a senha deste aparelho para entrar. Suas mudanças ficam guardadas aqui até você tocar em <b>Salvar e Atualizar Loja</b>.</p><div class="fld"><label for="gs">Senha</label><input id="gs" type="password" autocomplete="current-password" autofocus><small class="err" id="gerr"></small></div><label class="chk"><input type="checkbox" id="glembrar" checked> Lembrar neste aparelho</label><button class="btn grande" type="submit">Entrar</button><button type="button" class="lnk cont" data-act="esqueci">Esqueci a senha</button></form>'
+ :'<h2>🔒 Criar a senha da loja</h2><form id="gateform" data-novo="1"><p class="hint">É a primeira vez neste aparelho. Crie uma senha (pelo menos 6 letras ou números). Ela fica guardada só aqui e não aparece no site.</p><div class="fld"><label for="gs">Nova senha</label><input id="gs" type="password" autocomplete="new-password" autofocus></div><div class="fld"><label for="gs2">Repita a senha</label><input id="gs2" type="password" autocomplete="new-password"><small class="err" id="gerr"></small></div><label class="chk"><input type="checkbox" id="glembrar" checked> Lembrar neste aparelho</label><button class="btn grande" type="submit">Criar senha e entrar</button></form>','Área da loja')}
+function esqueci(){openModal('<h2>Esqueceu a senha?</h2><p>Sem problema. Você cria uma senha nova para este aparelho. <b>Os produtos e as mudanças guardadas continuam aqui</b>, nada é apagado.</p><div class="acts"><button class="btn" data-act="novasenha">Criar senha nova</button><button class="btn alt" data-act="fmodal">Voltar</button></div>','Esqueci a senha')}
+async function enviarGate(){const f=$('#gateform'),a=$('#gs').value,er=$('#gerr');er.textContent='';
+ if(f.dataset.novo){if(a.length<6){er.textContent='Use pelo menos 6 letras ou números.';return $('#gs').focus()}if(a!==$('#gs2').value){er.textContent='As duas senhas estão diferentes. Digite de novo.';return $('#gs2').focus()}
+  if(!(await criarSenha(a))){er.textContent='Não consegui guardar a senha neste aparelho.';return}toast('✅ Senha criada! Guarde-a bem.','ok');return entrar($('#glembrar').checked)}
+ if(await conferirSenha(a))entrar($('#glembrar').checked);else{er.textContent='Senha incorreta. Tente de novo.';$('#gs').focus()}}
 function entrar(lembrar){S.adm=true;try{sessionStorage.setItem('ms1:adm','1')}catch(e){}if(lembrar)LS.set('adm',1);closeModal();atualizar();$('#adm').scrollTop=0}
-function sair(){if(S.dirty&&!confirm('Você começou a cadastrar um produto e não salvou. Sair mesmo assim?'))return;S.dirty=false;S.adm=false;S.prev=false;try{sessionStorage.removeItem('ms1:adm')}catch(e){}LS.del('adm');history.replaceState(null,'',location.pathname);atualizar()}
-function barra(){const b=$('#prevbar');let h='';if(S.prev)h='👁 Você está vendo a loja como a cliente vai ver (com suas mudanças). <button class="mini" data-act="admback">Voltar ao painel</button>';else if(S.adm&&naoPublicado()&&$('#adm').hidden)h='● Há mudanças que ainda não estão no site. <button class="mini" data-act="admback">Abrir painel</button>';b.innerHTML=h;b.hidden=!h}
+function sair(){if(S.dirty&&!confirm('Você começou a cadastrar um produto e não salvou. Sair mesmo assim?'))return;S.dirty=false;S.adm=false;S.prev=false;try{sessionStorage.removeItem('ms1:adm')}catch(e){}LS.del('adm');trocaEndereco(location.pathname);atualizar()}
+function barra(){const b=$('#prevbar');let h='';if(RESERVA&&!S.adm)h='Não conseguimos carregar a lista mais nova agora. Preços e estoque são confirmados no WhatsApp.';if(S.prev)h='👁 Você está vendo a loja como a cliente vai ver (com suas mudanças). <button class="mini" data-act="admback">Voltar ao painel</button>';else if(S.adm&&naoPublicado()&&$('#adm').hidden)h='● Há mudanças que ainda não estão no site. <button class="mini" data-act="admback">Abrir painel</button>';b.innerHTML=h;b.hidden=!h}
 function atualizar(){rVitrine();adm();barra()}
 const enviadoRecente=()=>{const e=LS.get('enviado',null);const atual=JSON.stringify(S.draft||S.pub);return !!(e&&Date.now()-e.em<15*60e3&&e.h===atual)};
 function contaMudancas(){if(!S.draft)return 0;const a=new Map(S.pub.produtos.map(p=>[p.id,JSON.stringify(p)])),b=S.draft.produtos;let n=0;b.forEach(p=>{if(a.get(p.id)!==JSON.stringify(p))n++});S.pub.produtos.forEach(p=>{if(!b.some(x=>x.id===p.id))n++});
  if(JSON.stringify(S.pub.config)!==JSON.stringify(S.draft.config))n++;if(JSON.stringify(S.pub.cupons)!==JSON.stringify(S.draft.cupons))n++;return n||1}
-function statusHTML(){if(enviadoRecente())return '<div class="status ok">⏳ <span><b>Enviado!</b> O site está atualizando. Em 1 a 2 minutos as clientes já veem as mudanças.</span></div>';
+function statusHTML(){if(RESERVA)return '<div class="status w">⚠️ <span><b>Não consegui ler a lista que está no site agora</b> (internet fraca ou site fora do ar). Você está vendo a cópia guardada no próprio site, que pode estar velha. Feche e abra de novo daqui a pouco antes de mudar preços.</span></div>'+statusNormal()}
+function statusNormal(){if(enviadoRecente())return '<div class="status ok">⏳ <span><b>Enviado!</b> O site está atualizando. Em 1 a 2 minutos as clientes já veem as mudanças.</span></div>';
  if(naoPublicado()){const n=contaMudancas();return '<div class="status w">🟡 <span><b>'+n+(n===1?' mudança ainda não está':' mudanças ainda não estão')+' no site.</b> Quando terminar, toque em <b>Salvar e Atualizar Loja</b>.</span></div>'}
  return '<div class="status ok">🟢 <span><b>Tudo certo!</b> O site está igual ao que você vê aqui.</span></div>'}
 const SECOES=[['sec-prod','🛍️','Produtos'],['sec-novo','➕','Adicionar produto'],['sec-pub','💾','Atualizar o site'],['sec-loja','🏪','Dados da loja'],['sec-cup','🎟️','Cupons'],['sec-mais','🧰','Segurança']];
@@ -448,6 +464,9 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
  case'mais':setQtd(id,1);break;case'menos':setQtd(id,-1);break;case'rm':setQtd(id,-999);break;
  case'cupom':{const k=(cat().cupons||[]).find(x=>norm(x.codigo)===norm($('#cup').value));if(!$('#cup').value.trim()){S.cupom=null}else if(!k){S.cupom=null;rGaveta();toast('Cupom não encontrado.','err');break}else S.cupom=k;S.num=null;rGaveta();break}
  case'next':avancar();break;case'back':voltar();break;case'zap':enviar();break;case'copiar':copiarTexto(mensagem(cat().config,T(),S.co,S.cupom,S.num),'Resumo copiado! Cole no WhatsApp quando quiser.');break;
+ case'esqueci':esqueci();break;
+ case'novasenha':LS.del('senha');gate();break;
+ case'fmodal':closeModal();if(!S.adm)gate();break;
  case'limparsacola':S.cart=[];S.cupom=null;S.num=null;S.enviado=false;LS.set('cart',S.cart);rLoja();fecharPainel('gaveta');toast('Obrigada pela compra! 💖','ok');break;case'refazer':refazer(id);break;
  case'hidewa':LS.set('wahide',true);rLoja();break;case'showwa':LS.set('wahide',false);rLoja();break;
  /* painel */
@@ -483,7 +502,7 @@ document.addEventListener('change',async e=>{const t=e.target;
  else if(t.id==='impf'&&t.files[0]){importar(t.files[0]);t.value=''}});
 document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,id=f.id;
  if(id==='coform')avancar();
- else if(id==='gateform'){if($('#gs').value===SENHA)entrar($('#glembrar').checked);else{$('#gerr').textContent='Senha incorreta. Tente de novo.';$('#gs').focus()}}
+ else if(id==='gateform'){enviarGate()}
  else if(f.classList.contains('pform-i'))salvarPrecoInline(f);else if(id==='novoform')salvarNovo();else if(id==='promoform')salvarPromo(f);else if(id==='tkform')testarChave();
  else if(id==='pform')salvarProd();else if(id==='gform')salvarCfg();
  else if(id==='cupform'){const l=lerCup();ensureDraft();const antes=S.draft.cupons,t=clone(S.draft);t.cupons=l;const v=validate(t);if(!v.ok)return toast(v.erros.find(x=>/^Cupom/.test(x))||v.erros[0],'err');S.draft.cupons=l;if(salvarDraft()){S.dirty=false;toast('✅ Prontinho! Cupons salvos!','ok');atualizar()}else S.draft.cupons=antes}});
