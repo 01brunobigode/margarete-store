@@ -3,334 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#9c1d4b">
+<meta name="theme-color" content="#7a1a3d">
 <title>Margarete Store | Cosméticos e Beleza</title>
 <meta name="description" content="Perfumaria, maquiagem, skincare e lingerie de O Boticário, Avon, Natura, Eudora e Demillus. Pronta entrega e pedido pelo WhatsApp.">
-<link rel="canonical" href="https://01brunobigode.github.io/margarete-store/">
+<link rel="canonical" href="https://margaretestore.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Margarete Store | Cosméticos e Beleza">
 <meta property="og:description" content="Beleza e cuidado à pronta entrega, com pedido rápido pelo WhatsApp.">
-<meta property="og:url" content="https://01brunobigode.github.io/margarete-store/">
-<meta property="og:image" content="https://01brunobigode.github.io/margarete-store/imagens/lily.jpg">
+<meta property="og:url" content="https://margaretestore.github.io/">
+<meta property="og:image" content="https://margaretestore.github.io/imagens/lily.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239c1d4b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
-<style>
-/* ===== BASE ===== */
-:root{--p:#9c1d4b;--pd:#721535;--bg:#faf8f9;--t:#27232a;--m:#665f68;--l:#ebe5e8;--ok:#1f7a45;--er:#c62828}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:var(--bg)}body.lock{overflow:hidden}
-button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:none!important}
-:focus-visible{outline:3px solid #e8a0bb;outline-offset:2px}
-.wrap{max-width:1180px;margin:auto;padding:0 14px}.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:999}
-#prevbar{background:#27232a;color:#fff;padding:8px 14px;font-size:.82rem;text-align:center}
-.mini{min-height:36px;margin-left:6px;border:1px solid #fff6;background:#fff2;color:#fff;border-radius:18px;padding:4px 12px}
-/* ===== LOJA ===== */
-header{background:linear-gradient(135deg,#b3265c,#7d173e);color:#fff;position:sticky;top:0;z-index:30}
-.top{display:flex;align-items:center;gap:8px;padding:10px 14px}.logo{font-size:1.15rem;white-space:nowrap;letter-spacing:-.3px}
-#q{flex:1;min-width:0;min-height:44px;border:0;border-radius:22px;padding:0 16px;color:var(--t);font-size:16px}
-.ib{min-width:44px;min-height:44px;border:0;border-radius:22px;background:#ffffff26;color:#fff;padding:0 11px;white-space:nowrap}.ib i{font-style:normal;font-weight:700;margin-left:3px}
-.hero{background:linear-gradient(120deg,#4a0f27,#9c1d4b);color:#fff;padding:34px 0}.hero h1{font-size:clamp(1.6rem,5vw,2.7rem);line-height:1.12;max-width:560px}.hero p{margin-top:8px;max-width:480px;opacity:.92}
-.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));list-style:none;background:#fff;border-bottom:1px solid var(--l);font-size:.78rem;font-weight:600;text-align:center}.trust li{padding:12px 6px}
-main{padding-top:16px;padding-bottom:90px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px}.chip{flex:none;min-height:44px;border:1px solid var(--l);background:#fff;border-radius:22px;padding:0 16px;font-weight:600}.chip.on{background:var(--p);border-color:var(--p);color:#fff}
-.fbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}.fbar select{min-height:44px;border:1px solid var(--l);border-radius:10px;background:#fff;padding:0 10px;flex:1;min-width:150px}
-.chk{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:.88rem}.chk input{width:20px;height:20px;accent-color:var(--p)}
-#cont{color:var(--m);font-size:.85rem;margin:4px 0 10px}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
-.card{position:relative;background:#fff;border:1px solid var(--l);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card .img{position:relative;display:block;width:100%;aspect-ratio:1;border:0;background:#f2edf0;padding:0}.card .img img{width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;left:8px;top:8px;background:var(--p);color:#fff;border-radius:12px;padding:3px 9px;font-size:.72rem;font-weight:700}.tag.off{left:0;right:0;top:auto;bottom:0;border-radius:0;background:#27232acc;text-align:center}
-.nofoto::after{content:"Foto em breve";position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:.74rem;color:var(--pd);font-weight:600}
-.fav{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#fffe;font-size:1.25rem;color:var(--p)}
-.info{display:flex;flex-direction:column;gap:3px;padding:10px;flex:1}.info small{color:var(--p);font-weight:700;font-size:.72rem}.info h3{font-size:.9rem;line-height:1.3;min-height:2.6em}
-.preco{font-size:1.1rem;font-weight:800;color:var(--ok)}.preco s{font-size:.76rem;color:#8a838c;font-weight:400;margin-right:6px}.preco.consulta{font-size:.88rem;color:var(--m);font-weight:600}
-.btn{min-height:46px;border:0;border-radius:10px;background:var(--p);color:#fff;font-weight:700;padding:0 16px}.btn:hover{background:var(--pd)}.btn:disabled{background:#b9b3ba;cursor:not-allowed}
-.btn.alt{background:#fff;color:var(--p);border:1px solid var(--p)}.btn.s{min-height:44px;padding:0 12px}.btn.danger{color:var(--er);border-color:var(--er)}.info .btn{margin-top:auto}
-.lnk{background:none;border:0;color:var(--er);min-height:44px;padding:0 6px;text-decoration:underline}
-footer{background:#fff;border-top:1px solid var(--l);padding:22px 14px;text-align:center;color:var(--m);font-size:.82rem}footer a,footer button{color:var(--p);background:none;border:0;min-height:44px;padding:0 10px;text-decoration:underline}
-#waw{position:fixed;right:12px;bottom:14px;z-index:20;display:flex;gap:4px;align-items:center}#waw a{min-width:56px;height:56px;border-radius:28px;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 6px 18px #0003}#waw button{width:44px;height:44px;border-radius:50%;border:1px solid var(--l);background:#fff}
-/* ===== MODAL / TOAST ===== */
-#modal{position:fixed;inset:0;z-index:50;background:#1c1418ad;display:flex;align-items:flex-end;justify-content:center}
-.box{position:relative;background:#fff;width:100%;max-width:560px;max-height:94vh;max-height:94dvh;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px 22px}
-@media(min-width:700px){#modal{align-items:center}.box{border-radius:18px}}
-.x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;border-radius:50%;background:#f4f1f3;font-size:1.5rem}
-.box h2{font-size:1.15rem;margin:0 44px 10px 0}.hint{color:var(--m);font-size:.84rem;margin:6px 0}
-.li{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;border-bottom:1px solid var(--l);padding:8px 0}.li img{width:52px;height:52px;object-fit:cover;border-radius:8px}.li .lnk{grid-column:2/4;justify-self:end;min-height:36px}
-.qty{display:flex;align-items:center;gap:6px}.qty button{width:44px;height:44px;border:1px solid var(--l);background:#fff;border-radius:10px;font-size:1.2rem}
-.tot{display:flex;justify-content:space-between;padding:3px 0}.tot.g{font-size:1.15rem;font-weight:800;border-top:1px solid var(--l);margin-top:6px;padding-top:8px}
-.prog{height:8px;background:#eee8eb;border-radius:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--p)}.ben{font-size:.82rem;font-weight:600;margin:8px 0 4px}.ben.ok{color:var(--ok)}
-.blk{color:var(--er);font-size:.84rem;margin:8px 0 0 18px}
-.fld{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}.fld label{font-size:.82rem;font-weight:600}
-.fld input,.fld select,.fld textarea{min-height:46px;border:1px solid #cfc7cc;border-radius:10px;padding:9px 12px;background:#fff;font-size:16px;width:100%}
-.fld.bad input,.fld.bad select,.fld input[aria-invalid=true]{border-color:var(--er);box-shadow:0 0 0 2px #c6282822}.err{color:var(--er);font-size:.8rem;min-height:0}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}pre{white-space:pre-wrap;background:#f7f3f5;border:1px solid var(--l);border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,monospace;margin:8px 0}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.acts .btn{flex:1 1 140px}
-#toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);max-width:92vw;background:#27232a;color:#fff;padding:12px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:90;font-size:.88rem}#toast.on{opacity:1;transform:translate(-50%,0)}#toast.err{background:var(--er)}
-/* ===== ADMIN ===== */
-#adm{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:60}
-.ahead{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--l);padding:10px 14px;z-index:2}.arow{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:8px}.arow input{flex:1;min-width:140px;min-height:44px;border:1px solid #cfc7cc;border-radius:10px;padding:0 12px;font-size:16px}
-.tabs{display:flex;gap:6px;overflow-x:auto;margin-top:8px}.tab{flex:1 0 auto;min-height:44px;border:1px solid var(--l);background:#fff;border-radius:10px;padding:0 14px;font-weight:700}.tab.on{background:var(--p);border-color:var(--p);color:#fff}
-.abody{padding-top:14px;padding-bottom:60px;max-width:760px}
-.pill{display:inline-block;border-radius:12px;padding:2px 10px;font-size:.76rem;font-weight:700}.pill.w{background:#fff3cd;color:#6b4e00}.pill.g{background:#e3f4ea;color:var(--ok)}
-.row{display:grid;grid-template-columns:56px 1fr;gap:10px;background:#fff;border:1px solid var(--l);border-radius:12px;padding:10px;margin-bottom:8px}.row img{width:56px;height:56px;object-fit:cover;border-radius:8px}.row .acts{grid-column:1/-1;margin:0}.row .acts .btn{flex:1 1 90px;font-size:.8rem}
-.prev{width:120px;height:120px;object-fit:cover;border-radius:10px;border:1px solid var(--l)}fieldset.cup{border:1px solid var(--l);border-radius:12px;padding:10px 12px;margin-bottom:12px;background:#fff}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237a1a3d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/loja.css?v=2">
 </head>
 <body>
 <a class="skip" href="#grade">Ir para os produtos</a>
 <div id="prevbar" hidden></div>
-<header><div class="wrap top"><strong class="logo" id="logo">Margarete Store</strong><input id="q" type="search" placeholder="O que você procura hoje?" aria-label="Buscar produtos"><button class="ib" data-act="favs" aria-label="Mostrar só favoritos">♡<i id="nfav">0</i></button><button class="ib" data-act="cart" aria-label="Abrir sacola">🛍<i id="ncart">0</i></button></div></header>
-<section class="hero"><div class="wrap"><h1 id="banner">Beleza e cuidado à pronta entrega</h1><p>Perfumaria, maquiagem e skincare das marcas que você ama, com pedido direto pelo WhatsApp.</p></div></section>
-<ul class="trust"><li>✓ Produtos originais</li><li>⚡ Pronta entrega</li><li>💳 Pix, cartão ou dinheiro</li><li>💬 Atendimento no WhatsApp</li></ul>
-<main class="wrap"><div id="filtros"></div><p id="cont" aria-live="polite"></p><div id="grade" class="grade"></div></main>
-<footer><p>Pagamento: Pix · Cartão · Dinheiro. Pedidos confirmados pela loja no WhatsApp.</p><a id="fwa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a><button data-act="showwa" id="bwa" hidden>Mostrar botão do WhatsApp</button><a href="#admin">⚙ Admin</a></footer>
-<div id="waw"><a id="wa" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">💬</a><button data-act="hidewa" aria-label="Ocultar botão do WhatsApp">×</button></div>
+<header>
+ <div class="wrap top">
+  <a class="logo" href="#" aria-label="Página inicial"><span class="mono" aria-hidden="true">M</span><strong id="logo">Margarete Store</strong></a>
+  <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Buscar perfume, batom, creme…" aria-label="Buscar produtos" autocomplete="off"></label>
+  <nav class="acoes" aria-label="Atalhos">
+   <button class="ib" data-act="favs" aria-label="Mostrar só favoritos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><i id="nfav" hidden>0</i></button>
+   <button class="ib" data-act="cart" aria-label="Abrir sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><i id="ncart" hidden>0</i></button>
+  </nav>
+ </div>
+</header>
+<section class="hero">
+ <div class="wrap">
+  <p class="eyebrow">O Boticário · Natura · Avon · Eudora · Demillus</p>
+  <h1 id="banner">Beleza e cuidado à pronta entrega</h1>
+  <p class="sub">Perfumaria, maquiagem, skincare e lingerie das marcas que você ama. Escolha aqui e finalize seu pedido direto pelo WhatsApp.</p>
+  <div class="cta"><a class="btn claro" href="#produtos">Ver produtos</a><button class="btn wa" data-act="irwa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Falar no WhatsApp</button></div>
+ </div>
+</section>
+<ul class="trust wrap">
+ <li><b>Produtos originais</b><span>Das marcas que você conhece</span></li>
+ <li><b>Pronta entrega</b><span>Entrega ou retirada</span></li>
+ <li><b>Pix, cartão ou dinheiro</b><span>Combinado no WhatsApp</span></li>
+ <li><b>Atendimento humano</b><span>Tire dúvidas antes de comprar</span></li>
+</ul>
+<main class="wrap" id="produtos">
+ <div class="sec-titulo"><h2>Nossos produtos</h2><p id="cont" aria-live="polite"></p></div>
+ <div id="filtros"></div>
+ <div id="grade" class="grade"></div>
+</main>
+<footer>
+ <div class="wrap cols">
+  <div><p class="flogo">Margarete Store</p><p>Cosméticos, perfumaria e lingerie com atendimento próximo e pronta entrega.</p></div>
+  <div><h3>Como comprar</h3><ol><li>Adicione os produtos à sacola</li><li>Preencha seus dados</li><li>Envie o pedido pelo WhatsApp</li></ol></div>
+  <div><h3>Atendimento</h3><p><a id="fwa" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a></p><p>Pagamento: Pix, cartão ou dinheiro.</p><button data-act="showwa" id="bwa" hidden>Mostrar botão do WhatsApp</button></div>
+ </div>
+ <div class="wrap base"><span>© Margarete Store. Pedidos confirmados pela loja no WhatsApp.</span><a class="adm-lnk" href="#admin">Área da loja</a></div>
+</footer>
+<div id="waw"><a id="wa" href="#" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><button data-act="hidewa" aria-label="Ocultar botão do WhatsApp">×</button></div>
 <div id="modal" hidden></div><div id="adm" hidden></div><div id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:20px">Ative o JavaScript para ver o catálogo da Margarete Store.</p></noscript>
-<script>
-'use strict';
-/* ===== 1. CORE (funções puras — testadas em Node) ===== */
-/*CORE-START*/
-const SEMFOTO='imagens/sem-foto.svg';
-const norm=s=>String(s==null?'':s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
-const brl=c=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(c/100);
-const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const clone=o=>JSON.parse(JSON.stringify(o));
-const fromCents=c=>(c/100).toFixed(2).replace('.',',');
-const toCents=v=>{let s=String(v).trim().replace(/[R$\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');const n=Math.round(parseFloat(s)*100);return Number.isFinite(n)&&n>0?n:NaN};
-const toCents0=v=>String(v).trim()===''?0:(/^0+([.,]0+)?$/.test(String(v).trim())?0:toCents(v));
-const safeFoto=u=>/^(imagens\/[\w\-./]+|https:\/\/[^\s"'<>]+|data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+)$/.test(u||'')&&!/\.\./.test(u)?u:SEMFOTO;
-const emPromo=p=>!!p.precoConfirmado&&p.precoAntigoCentavos>p.precoCentavos;
-const desconto=p=>Math.round((1-p.precoCentavos/p.precoAntigoCentavos)*100);
-const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'produto';
-const idUnico=(b,l)=>{let id=b,i=2;while(l.some(p=>p.id===id))id=b+'-'+i++;return id};
-function validate(c){const e=[];if(!c||typeof c!=='object'||Array.isArray(c))return{ok:false,erros:['O arquivo não é um catálogo válido.']};
- if(!Number.isInteger(c.versao))e.push('Campo "versao" ausente ou inválido.');
- if(!Array.isArray(c.produtos)||!c.produtos.length)e.push('Lista de produtos ausente ou vazia.');
- const ids=new Set();(Array.isArray(c.produtos)?c.produtos:[]).forEach((p,i)=>{const r='Produto '+(i+1)+': ';
-  if(!p||typeof p!=='object'){e.push(r+'inválido.');return}
-  if(!/^[a-z0-9-]{2,60}$/.test(p.id||''))e.push(r+'id inválido.');else if(ids.has(p.id))e.push(r+'id duplicado ('+p.id+').');ids.add(p.id);
-  if(!String(p.nome||'').trim())e.push(r+'nome vazio.');if(!p.marca)e.push(r+'marca vazia.');if(!p.categoria)e.push(r+'categoria vazia.');
-  if(!Number.isInteger(p.precoCentavos)||p.precoCentavos<=0)e.push(r+'preço deve ser um número inteiro de centavos maior que zero.');
-  if(p.precoAntigoCentavos!=null&&(!Number.isInteger(p.precoAntigoCentavos)||p.precoAntigoCentavos<=p.precoCentavos))e.push(r+'preço anterior deve ser maior que o atual.');
-  if(typeof p.emEstoque!=='boolean')e.push(r+'"emEstoque" deve ser true ou false.')});
- (Array.isArray(c.cupons)?c.cupons:[]).forEach((k,i)=>{if(!k||!/^[A-Z0-9]{3,20}$/.test(k.codigo||'')||!['percentual','fixo'].includes(k.tipo)||!(k.valor>0)||(k.tipo==='percentual'&&k.valor>100))e.push('Cupom '+(i+1)+' inválido (código A–Z/0–9, tipo e valor).')});
- if(!c.config||!/^\d{12,13}$/.test(String(c.config.whatsapp||'')))e.push('WhatsApp inválido em "config".');
- else if(!c.config.beneficio||!Number.isInteger(c.config.beneficio.minimoCentavos))e.push('Benefício ausente em "config".');
- return{ok:!e.length,erros:e}}
-function aplicaCupom(k,sub,hoje){hoje=hoje||new Date().toISOString().slice(0,10);
- if(!k||!k.ativo)return{ok:false,msg:'Cupom inválido ou inativo.'};if(k.validade&&hoje>k.validade)return{ok:false,msg:'Este cupom venceu.'};
- if(sub<(k.minimoCentavos||0))return{ok:false,msg:'Este cupom exige compra mínima de '+brl(k.minimoCentavos)+'.'};
- const d=k.tipo==='percentual'?Math.round(sub*k.valor/100):k.valor;return{ok:true,desconto:Math.min(d,sub)}}
-function totais(cart,prods,cupom){const m=new Map(prods.map(p=>[p.id,p])),linhas=[],bloq=[];let sub=0;
- for(const it of cart){const p=m.get(it.id);if(!p)continue;
-  if(!p.emEstoque)bloq.push(p.nome+' está sem estoque. Remova para continuar.');
-  if(!p.precoConfirmado)bloq.push(p.nome+' está com preço a confirmar. Remova para continuar.');
-  linhas.push({p,qtd:it.qtd,total:p.precoCentavos*it.qtd});sub+=p.precoCentavos*it.qtd}
- let desc=0,cupomMsg='';if(cupom&&linhas.length){const r=aplicaCupom(cupom,sub);if(r.ok)desc=r.desconto;else cupomMsg=r.msg}
- return{linhas,sub,desc,total:sub-desc,bloq,cupomMsg}}
-function validaPedido(d){const e={},ok=v=>String(v||'').trim().length>=2;
- if(!ok(d.nome))e.nome='Informe seu nome (mínimo 2 letras).';if(!ok(d.sobrenome))e.sobrenome='Informe seu sobrenome (mínimo 2 letras).';
- if(!['Entrega','Retirada'].includes(d.modo))e.modo='Escolha entrega ou retirada.';
- if(d.modo==='Entrega'){if(String(d.cep||'').replace(/\D/g,'').length!==8)e.cep='O CEP deve ter 8 números.';if(!ok(d.cidade))e.cidade='Informe a cidade.';if(!ok(d.bairro))e.bairro='Informe o bairro.';if(!ok(d.rua))e.rua='Informe a rua ou avenida.';if(!String(d.numero||'').trim())e.numero='Informe o número (ou S/N).'}
- if(!['Pix','Cartão','Dinheiro'].includes(d.pag))e.pag='Escolha a forma de pagamento.';return e}
-function mensagem(cfg,t,d,cupom){const L=['Olá! Gostaria de realizar um pedido na '+cfg.loja+'.','','PRODUTOS:'];
- t.linhas.forEach(l=>L.push(l.qtd+'x '+l.p.nome+' — '+l.p.marca+' — '+brl(l.p.precoCentavos)));L.push('','Subtotal: '+brl(t.sub));
- if(t.desc)L.push('Cupom '+cupom.codigo+': -'+brl(t.desc));L.push('Total: '+brl(t.total),'','CLIENTE:','Nome: '+d.nome.trim()+' '+d.sobrenome.trim(),'','ENTREGA/RETIRADA:');
- if(d.modo==='Entrega')L.push('Entrega — '+d.rua.trim()+', '+d.numero.trim()+(d.compl&&d.compl.trim()?' ('+d.compl.trim()+')':''),d.bairro.trim()+' — '+d.cidade.trim()+' — CEP '+d.cep);else L.push('Retirada');
- L.push('','PAGAMENTO:',d.pag+(d.pag==='Dinheiro'&&d.troco&&d.troco.trim()?' (troco para '+d.troco.trim()+')':''));
- if(d.obs&&d.obs.trim())L.push('','OBSERVAÇÕES:',d.obs.trim());L.push('','Pedido sujeito à confirmação de estoque e valores pela loja.');return L.join('\n')}
-/*CORE-END*/
-
-/* ===== 2. ESTADO E ARMAZENAMENTO ===== */
-const FALLBACK={"versao":1,"atualizadoEm":"2026-12-19","config":{"loja":"Margarete Store","whatsapp":"5511976046841","banner":"Beleza e cuidado à pronta entrega","beneficio":{"ativo":false,"minimoCentavos":15000,"texto":"Faltam {valor} para ganhar seu benefício!"}},"cupons":[{"codigo":"PRIMEIRA10","tipo":"percentual","valor":10,"minimoCentavos":0,"validade":"2027-12-31","ativo":false},{"codigo":"MARGARETE5","tipo":"fixo","valor":500,"minimoCentavos":5000,"validade":"2027-12-31","ativo":false}],"produtos":[{"id":"lily-eau-de-parfum-75ml","nome":"Lily Eau de Parfum 75ml","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":29990,"precoAntigoCentavos":34990,"precoConfirmado":true,"descricao":"Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.","foto":"imagens/lily.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"malbec-tradicional-100ml","nome":"Malbec Tradicional 100ml","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":19990,"precoAntigoCentavos":22990,"precoConfirmado":true,"descricao":"Perfume masculino clássico, intenso e marcante, com notas amadeiradas.","foto":"imagens/malbec.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"creme-acetinado-lily","nome":"Creme Acetinado Lily","marca":"O Boticário","categoria":"Corpo & Banho","tags":["corpo & banho","o boticario"],"precoCentavos":12490,"precoConfirmado":true,"descricao":"Creme hidratante acetinado que deixa a pele macia e perfumada por horas.","foto":"imagens/creme-lily.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"renew-platinum-dia-fps-25","nome":"Renew Platinum Dia FPS 25","marca":"Avon","categoria":"Skincare","tags":["skincare","avon"],"precoCentavos":7990,"precoAntigoCentavos":9990,"precoConfirmado":true,"descricao":"Creme facial diurno com FPS 25 para hidratação, renovação e proteção.","foto":"imagens/renew.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"batom-ultramatte-avon","nome":"Batom Ultramatte Avon","marca":"Avon","categoria":"Maquiagem","tags":["maquiagem","avon"],"precoCentavos":2990,"precoAntigoCentavos":3990,"precoConfirmado":true,"descricao":"Batom ultramatte com alta cobertura e cor intensa para todos os momentos.","foto":"imagens/batom-avon.jpg","emEstoque":true,"destaque":true,"novo":false,"maisVendido":false},{"id":"floratta-red","nome":"Floratta Red","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":18990,"precoAntigoCentavos":21990,"precoConfirmado":false,"descricao":"Fragrância feminina envolvente, romântica e cheia de personalidade.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"egeo-dolce","nome":"Egeo Dolce","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":16990,"precoConfirmado":false,"descricao":"Perfumação doce e moderna com sensação de conforto e leveza.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"cuide-se-bem-deleite","nome":"Cuide-se Bem Deleite","marca":"O Boticário","categoria":"Corpo & Banho","tags":["corpo & banho","o boticario"],"precoCentavos":5490,"precoAntigoCentavos":6990,"precoConfirmado":false,"descricao":"Loção corporal cremosa com fragrância marcante e sensação acolhedora.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"boticollection-acqua-fresca","nome":"Boticollection Acqua Fresca","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":12990,"precoConfirmado":false,"descricao":"Colônia fresca e vibrante inspirada em momentos leves e refrescantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"quasar-classic","nome":"Quasar Classic","marca":"O Boticário","categoria":"Perfumaria","tags":["perfumaria","o boticario"],"precoCentavos":13990,"precoConfirmado":false,"descricao":"Perfume masculino clássico com notas frescas e amadeiradas.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"far-away-original","nome":"Far Away Original","marca":"Avon","categoria":"Perfumaria","tags":["perfumaria","avon"],"precoCentavos":9990,"precoAntigoCentavos":11990,"precoConfirmado":false,"descricao":"Perfume feminino clássico e sofisticado para acompanhar cada ocasião.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"pur-blanca","nome":"Pur Blanca","marca":"Avon","categoria":"Perfumaria","tags":["perfumaria","avon"],"precoCentavos":8990,"precoConfirmado":false,"descricao":"Fragrância floral delicada com sensação de pureza e frescor.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"petit-attitude","nome":"Petit Attitude","marca":"Avon","categoria":"Perfumaria","tags":["perfumaria","avon"],"precoCentavos":5990,"precoConfirmado":false,"descricao":"Colônia suave e divertida ideal para o dia a dia das crianças.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"base-power-stay","nome":"Base Power Stay","marca":"Avon","categoria":"Maquiagem","tags":["maquiagem","avon"],"precoCentavos":4990,"precoAntigoCentavos":6990,"precoConfirmado":false,"descricao":"Base de alta cobertura com acabamento uniforme e longa duração.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"mascara-de-cilios-supershock","nome":"Máscara de Cílios Supershock","marca":"Avon","categoria":"Maquiagem","tags":["maquiagem","avon"],"precoCentavos":3990,"precoConfirmado":false,"descricao":"Máscara que proporciona volume, definição e cílios marcantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"tododia-ameixa-e-flor-de-cerejeira","nome":"Tododia Ameixa e Flor de Cerejeira","marca":"Natura","categoria":"Corpo & Banho","tags":["corpo & banho","natura"],"precoCentavos":6990,"precoAntigoCentavos":7990,"precoConfirmado":false,"descricao":"Creme hidratante nutritivo com fragrância floral e frutada.","foto":"imagens/tododia-ameixa-flor-cerejeira.jpg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"kaiak-classico-masculino","nome":"Kaiak Clássico Masculino","marca":"Natura","categoria":"Perfumaria","tags":["perfumaria","natura"],"precoCentavos":12990,"precoConfirmado":false,"descricao":"Desodorante colônia masculina fresca com personalidade aventura.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"essencial-exclusivo","nome":"Essencial Exclusivo","marca":"Natura","categoria":"Perfumaria","tags":["perfumaria","natura"],"precoCentavos":24990,"precoAntigoCentavos":27990,"precoConfirmado":false,"descricao":"Perfume masculino sofisticado, intenso e elegante.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"chronos-hidratante-facial","nome":"Chronos Hidratante Facial","marca":"Natura","categoria":"Skincare","tags":["skincare","natura"],"precoCentavos":11990,"precoConfirmado":false,"descricao":"Hidratação diária para manter a pele saudável, macia e protegida.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"ekos-castanha-polpa-de-maos","nome":"Ekos Castanha Polpa de Mãos","marca":"Natura","categoria":"Corpo & Banho","tags":["corpo & banho","natura"],"precoCentavos":3990,"precoConfirmado":false,"descricao":"Creme nutritivo que hidrata intensamente mãos e áreas ressecadas.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"siage-mascara-capilar","nome":"Siàge Máscara Capilar","marca":"Eudora","categoria":"Cabelos","tags":["cabelos","eudora"],"precoCentavos":7490,"precoAntigoCentavos":8990,"precoConfirmado":false,"descricao":"Máscara capilar de tratamento para fios mais fortes e brilhantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"eudora-velvet-cristal","nome":"Eudora Velvet Cristal","marca":"Eudora","categoria":"Maquiagem","tags":["maquiagem","eudora"],"precoCentavos":5990,"precoConfirmado":false,"descricao":"Batom cremoso com acabamento sofisticado e cor elegante.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"club-6","nome":"Club 6","marca":"Outras","categoria":"Perfumaria","tags":["perfumaria","outras"],"precoCentavos":7990,"precoConfirmado":false,"descricao":"Perfume moderno com presença marcante e estilo jovial.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"sutia-ultraleve","nome":"Sutiã Ultraleve","marca":"Demillus","categoria":"Lingerie","tags":["lingerie","demillus"],"precoCentavos":8990,"precoAntigoCentavos":10990,"precoConfirmado":false,"descricao":"Sutiã confortável com acabamento leve e suporte delicado.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false},{"id":"calcinha-classica-renda","nome":"Calcinha Clássica Renda","marca":"Demillus","categoria":"Lingerie","tags":["lingerie","demillus"],"precoCentavos":4990,"precoConfirmado":false,"descricao":"Calcinha clássica com renda, conforto e detalhes elegantes.","foto":"imagens/sem-foto.svg","emEstoque":true,"destaque":false,"novo":false,"maisVendido":false}]};
-const LS={get(k,d){try{const v=localStorage.getItem('ms1:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
- set(k,v){try{localStorage.setItem('ms1:'+k,JSON.stringify(v));return true}catch(e){toast('Não foi possível salvar neste aparelho (armazenamento cheio ou bloqueado). Os dados anteriores foram mantidos. Exporte o catálogo para não perder o trabalho.','err');return false}},
- del(k){try{localStorage.removeItem('ms1:'+k)}catch(e){}}};
-const S={pub:null,draft:null,prev:false,adm:false,f:{q:'',marca:'',cat:'',ord:'',promo:false,fav:false,est:false},cart:LS.get('cart',[]),favs:LS.get('favs',[]),cupom:null,co:{modo:'',pag:''},step:'cart',tab:'prod',edit:null,dirty:false,aq:'',fotoData:null};
-const $=s=>document.querySelector(s);
-const cat=()=>S.prev&&S.draft?S.draft:S.pub;
-const naoPublicado=()=>!!S.draft&&JSON.stringify(S.draft)!==JSON.stringify(S.pub);
-const hoje=()=>new Date().toISOString().slice(0,10);
-const ensureDraft=()=>{if(!S.draft)S.draft=clone(S.pub)};
-function salvarDraft(){S.draft.atualizadoEm=hoje();const n=JSON.stringify(S.draft).length;if(n>3e6)toast('Atenção: o rascunho tem '+(n/1e6).toFixed(1)+' MB e pode estourar o limite do navegador. Prefira fotos na pasta imagens/.','err');return LS.set('draft',S.draft)}
-async function carregarPublicado(){try{const r=await fetch('catalogo.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!validate(j).ok)throw 0;return j}catch(e){return clone(FALLBACK)}}
-let tt;function toast(m,t){const e=$('#toast');e.textContent=m;e.className='on '+(t||'');clearTimeout(tt);tt=setTimeout(()=>{e.className=''},t==='err'?7000:2800)}
-
-/* ===== 3. MODAL ===== */
-let lastFocus;
-function openModal(html,label){if($('#modal').hidden)lastFocus=document.activeElement;const m=$('#modal');m.innerHTML='<div class="box" role="dialog" aria-modal="true" aria-label="'+esc(label)+'"><button class="x" data-act="close" aria-label="Fechar">×</button>'+html+'</div>';m.hidden=false;document.body.classList.add('lock');const f=m.querySelector('[autofocus]')||m.querySelector('.x');f.focus()}
-function closeModal(){const m=$('#modal');m.hidden=true;m.innerHTML='';document.body.classList.remove('lock');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
-
-/* ===== 4. VITRINE ===== */
-function filtrados(){const c=cat(),f=S.f,q=norm(f.q);
- const l=c.produtos.filter(p=>(!q||norm([p.nome,p.marca,p.categoria].concat(p.tags||[]).join(' ')).includes(q))&&(!f.marca||p.marca===f.marca)&&(!f.cat||p.categoria===f.cat)&&(!f.promo||emPromo(p))&&(!f.fav||S.favs.includes(p.id))&&(!f.est||p.emEstoque));
- if(f.ord==='menor')l.sort((a,b)=>a.precoCentavos-b.precoCentavos);if(f.ord==='maior')l.sort((a,b)=>b.precoCentavos-a.precoCentavos);
- if(f.ord==='desc')l.sort((a,b)=>(emPromo(b)?desconto(b):0)-(emPromo(a)?desconto(a):0));return l}
-const imgTag=(p,w)=>'<img src="'+esc(safeFoto(p.foto))+'" alt="'+esc(p.nome)+'" loading="lazy" width="'+w+'" height="'+w+'" onerror="this.onerror=null;this.src=\''+SEMFOTO+'\';this.parentNode.classList.add(\'nofoto\')">';
-const precoHTML=p=>p.precoConfirmado?'<p class="preco">'+(emPromo(p)?'<s>'+brl(p.precoAntigoCentavos)+'</s>':'')+brl(p.precoCentavos)+'</p>':'<p class="preco consulta">Consulte o preço</p>';
-const botao=p=>!p.emEstoque?'<button class="btn" disabled>Indisponível</button>':!p.precoConfirmado?'<button class="btn alt" data-act="consultar" data-id="'+p.id+'">Consultar no WhatsApp</button>':'<button class="btn" data-act="add" data-id="'+p.id+'">Adicionar à sacola</button>';
-function card(p){const f=S.favs.includes(p.id),sf=safeFoto(p.foto)===SEMFOTO;
- return '<article class="card"><button class="img'+(sf?' nofoto':'')+'" data-act="det" data-id="'+p.id+'" aria-label="Ver detalhes de '+esc(p.nome)+'">'+imgTag(p,300)+(emPromo(p)?'<span class="tag">-'+desconto(p)+'%</span>':p.novo?'<span class="tag">Novidade</span>':p.destaque?'<span class="tag">Destaque</span>':'')+(!p.emEstoque?'<span class="tag off">Sem estoque</span>':'')+'</button>'
- +'<button class="fav" data-act="fav" data-id="'+p.id+'" aria-pressed="'+f+'" aria-label="Favoritar '+esc(p.nome)+'">'+(f?'♥':'♡')+'</button>'
- +'<div class="info"><small>'+esc(p.marca)+'</small><h3>'+esc(p.nome)+'</h3>'+precoHTML(p)+botao(p)+'</div></article>'}
-function rFiltros(){const c=cat(),f=S.f,ms=[...new Set(c.produtos.map(p=>p.marca))].sort(),cs=[...new Set(c.produtos.map(p=>p.categoria))].sort();
- $('#filtros').innerHTML='<div class="chips" role="group" aria-label="Marcas"><button class="chip'+(!f.marca?' on':'')+'" data-act="marca" data-v="">Todas</button>'+ms.map(m=>'<button class="chip'+(f.marca===m?' on':'')+'" data-act="marca" data-v="'+esc(m)+'">'+esc(m)+'</button>').join('')+'</div>'
- +'<div class="fbar"><select id="fcat" aria-label="Categoria"><option value="">Todas as categorias</option>'+cs.map(x=>'<option'+(f.cat===x?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select><select id="ford" aria-label="Ordenar">'+[['','Ordenar: padrão'],['menor','Menor preço'],['maior','Maior preço'],['desc','Maior desconto']].map(o=>'<option value="'+o[0]+'"'+(f.ord===o[0]?' selected':'')+'>'+o[1]+'</option>').join('')+'</select></div>'
- +'<div class="fbar">'+[['promo','Em promoção'],['fav','Favoritos'],['est','Só em estoque']].map(o=>'<label class="chk"><input type="checkbox" data-tg="'+o[0]+'"'+(f[o[0]]?' checked':'')+'> '+o[1]+'</label>').join('')+'<button class="btn alt s" data-act="limpar">Limpar filtros</button></div>'}
-function rLoja(){const c=cat();document.title=c.config.loja+' | Cosméticos e Beleza';$('#logo').textContent=c.config.loja;$('#banner').textContent=c.config.banner;
- const w='https://wa.me/'+c.config.whatsapp;$('#wa').href=w;$('#fwa').href=w;const h=LS.get('wahide',false);$('#waw').hidden=h;$('#bwa').hidden=!h;
- const l=filtrados();$('#cont').textContent=l.length+(l.length===1?' produto':' produtos');$('#grade').innerHTML=l.length?l.map(card).join(''):'<p class="hint">Nenhum produto encontrado com estes filtros.</p>';
- $('#nfav').textContent=S.favs.length;$('#ncart').textContent=S.cart.reduce((s,i)=>s+i.qtd,0)}
-function detalhes(id){const p=cat().produtos.find(x=>x.id===id);if(!p)return;
- openModal('<h2>'+esc(p.nome)+'</h2><div class="img'+(safeFoto(p.foto)===SEMFOTO?' nofoto':'')+'" style="position:relative;aspect-ratio:1;max-height:340px;margin-bottom:10px">'+imgTag(p,340).replace('<img','<img style="width:100%;height:100%;object-fit:contain;background:#f2edf0;border-radius:12px"')+'</div><p class="hint">'+esc(p.marca)+' · '+esc(p.categoria)+'</p>'+precoHTML(p)+(emPromo(p)?'<p class="hint">Economia de '+brl(p.precoAntigoCentavos-p.precoCentavos)+' ('+desconto(p)+'% de desconto)</p>':'')+(!p.precoConfirmado?'<p class="hint">Valor sujeito a confirmação pela loja.</p>':'')+'<p class="hint">'+(p.emEstoque?'Disponível':'Sem estoque no momento')+'</p><p>'+esc(p.descricao)+'</p><div class="acts">'+botao(p)+'<button class="btn alt" data-act="fav" data-id="'+p.id+'">'+(S.favs.includes(p.id)?'♥ Favoritado':'♡ Favoritar')+'</button><button class="btn alt" data-act="share" data-id="'+p.id+'">Compartilhar</button></div>',p.nome)}
-function adicionar(id){const p=cat().produtos.find(x=>x.id===id);if(!p)return;if(!p.emEstoque)return toast('Produto sem estoque.','err');if(!p.precoConfirmado)return toast('Preço a confirmar: consulte pelo WhatsApp.','err');
- const it=S.cart.find(i=>i.id===id);if(it){if(it.qtd>=99)return toast('Quantidade máxima atingida.','err');it.qtd++}else S.cart.push({id,qtd:1});LS.set('cart',S.cart);rLoja();toast('Adicionado à sacola.')}
-function consultar(id){const p=cat().produtos.find(x=>x.id===id);if(p)window.open('https://wa.me/'+cat().config.whatsapp+'?text='+encodeURIComponent('Olá! Gostaria de saber o preço e a disponibilidade de: '+p.nome+' ('+p.marca+').'),'_blank','noopener')}
-async function compartilhar(id){const p=cat().produtos.find(x=>x.id===id),u=location.href.split('#')[0]+'#produto-'+id;try{if(navigator.share){await navigator.share({title:p.nome,text:p.nome+' — '+cat().config.loja,url:u});return}await navigator.clipboard.writeText(u);toast('Link copiado.')}catch(e){if(e&&e.name!=='AbortError')toast('Não foi possível compartilhar. Copie o link da barra do navegador.','err')}}
-
-/* ===== 5. SACOLA E CHECKOUT ===== */
-const T=()=>totais(S.cart,cat().produtos,S.cupom);
-function abrirSacola(step){S.step=step||'cart';rSacola()}
-function rSacola(){const t=T(),cfg=cat().config;let h;
- if(S.step==='cart'){const b=cfg.beneficio,ord=LS.get('orders',[]).slice(0,5);
-  h='<h2>Sua sacola</h2>'+(t.linhas.length?t.linhas.map(l=>'<div class="li">'+imgTag(l.p,52)+'<div><b>'+esc(l.p.nome)+'</b><br><small>'+brl(l.p.precoCentavos)+' · '+esc(l.p.marca)+'</small>'+(!l.p.emEstoque?'<br><span class="pill w">Sem estoque</span>':'')+(!l.p.precoConfirmado?'<br><span class="pill w">Preço a confirmar</span>':'')+'</div><div class="qty"><button data-act="menos" data-id="'+l.p.id+'" aria-label="Diminuir quantidade">−</button><b>'+l.qtd+'</b><button data-act="mais" data-id="'+l.p.id+'" aria-label="Aumentar quantidade">+</button></div><button class="lnk" data-act="rm" data-id="'+l.p.id+'">Remover</button></div>').join(''):'<p class="hint">Sua sacola está vazia.</p>')
-  +(b.ativo&&t.linhas.length?(t.sub>=b.minimoCentavos?'<p class="ben ok">Você atingiu o valor do benefício!</p>':'<p class="ben">'+esc(b.texto.replace('{valor}',brl(b.minimoCentavos-t.sub)))+'</p><div class="prog"><i style="width:'+Math.round(t.sub*100/b.minimoCentavos)+'%"></i></div>'):'')
-  +(t.linhas.length?'<div class="fld" style="margin-top:12px"><label for="cup">Cupom de desconto</label><div style="display:flex;gap:8px"><input id="cup" value="'+esc(S.cupom?S.cupom.codigo:'')+'" autocapitalize="characters"><button class="btn alt" data-act="cupom">Aplicar</button></div><small class="err">'+esc(t.cupomMsg)+'</small></div>'
-  +'<div class="tot"><span>Subtotal</span><span>'+brl(t.sub)+'</span></div>'+(t.desc?'<div class="tot"><span>Desconto ('+esc(S.cupom.codigo)+')</span><span>-'+brl(t.desc)+'</span></div>':'')+'<div class="tot g"><span>Total</span><span>'+brl(t.total)+'</span></div>'
-  +(t.bloq.length?'<ul class="blk">'+t.bloq.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+'<div class="acts"><button class="btn" data-act="next"'+(t.bloq.length?' disabled':'')+'>Continuar</button></div>':'')
-  +(ord.length?'<h2 style="margin-top:18px">Meus pedidos neste aparelho</h2><p class="hint">O histórico é local e não acompanha você em outros aparelhos.</p>'+ord.map(o=>'<div class="tot"><span>'+esc(o.id)+' · '+new Date(o.data).toLocaleDateString('pt-BR')+' · '+brl(o.total)+' · '+esc(o.status)+'</span><button class="lnk" style="color:var(--p)" data-act="refazer" data-id="'+esc(o.id)+'">Refazer</button></div>').join(''):'')}
- else if(S.step==='dados'){const d=S.co,ent=d.modo==='Entrega',fl=(id,l,x)=>'<div class="fld" data-f="'+id+'"><label for="c_'+id+'">'+l+'</label><input id="c_'+id+'" name="'+id+'" value="'+esc(d[id]||'')+'" '+(x||'')+'><small class="err" id="e_'+id+'"></small></div>';
-  h='<h2>Seus dados</h2><form id="cform" novalidate><div class="g2">'+fl('nome','Nome','autocomplete="given-name" autofocus')+fl('sobrenome','Sobrenome','autocomplete="family-name"')+'</div>'
-  +'<div class="fld" data-f="modo"><label for="c_modo">Entrega ou retirada</label><select id="c_modo" name="modo"><option value="">Selecione</option>'+['Entrega','Retirada'].map(x=>'<option'+(d.modo===x?' selected':'')+'>'+x+'</option>').join('')+'</select><small class="err" id="e_modo"></small></div>'
-  +(ent?fl('cep','CEP','inputmode="numeric" maxlength="9" autocomplete="postal-code"')+'<small class="hint" id="cepst" aria-live="polite">Digite o CEP para preencher o endereço. Você pode corrigir os campos.</small><div class="g2">'+fl('cidade','Cidade')+fl('bairro','Bairro')+'</div>'+fl('rua','Rua/Avenida','autocomplete="address-line1"')+'<div class="g2">'+fl('numero','Número','inputmode="numeric"')+fl('compl','Complemento (opcional)')+'</div>':'<p class="hint">Retirada: não é preciso informar endereço.</p>')
-  +'<div class="fld" data-f="pag"><label for="c_pag">Pagamento</label><select id="c_pag" name="pag"><option value="">Selecione</option>'+['Pix','Cartão','Dinheiro'].map(x=>'<option'+(d.pag===x?' selected':'')+'>'+x+'</option>').join('')+'</select><small class="err" id="e_pag"></small></div>'
-  +(d.pag==='Dinheiro'?fl('troco','Troco para quanto? (opcional)','inputmode="decimal"'):'')+'<div class="fld"><label for="c_obs">Observações (opcional)</label><textarea id="c_obs" name="obs" rows="2" placeholder="Ex.: é presente; entregar à tarde">'+esc(d.obs||'')+'</textarea></div>'
-  +'<p class="hint">O pagamento é combinado e confirmado com a loja pelo WhatsApp.</p><div class="acts"><button type="button" class="btn alt" data-act="back">Voltar</button><button class="btn" type="submit">Revisar pedido</button></div></form>'}
- else{const m=mensagem(cfg,t,S.co,S.cupom);h='<h2>Revise seu pedido</h2><p class="hint">Confira os dados. Se algo estiver errado, volte e corrija antes de abrir o WhatsApp.</p><pre>'+esc(m)+'</pre><div class="acts"><button class="btn alt" data-act="back">Corrigir pedido</button><button class="btn alt" data-act="copiar">Copiar resumo</button><button class="btn" data-act="zap">Abrir WhatsApp</button></div><div class="acts"><button class="btn alt danger" data-act="limparsacola">Já enviei — limpar sacola</button></div>'}
- openModal(h,'Sacola');if(S.step==='cart')$('#modal .x').focus()}
-function setQtd(id,d){const it=S.cart.find(i=>i.id===id);if(!it)return;it.qtd+=d;if(it.qtd<1)S.cart=S.cart.filter(i=>i.id!==id);if(it.qtd>99)it.qtd=99;LS.set('cart',S.cart);rLoja();rSacola()}
-async function viaCep(cep){const st=$('#cepst');st.textContent='Buscando endereço…';const ac=new AbortController(),to=setTimeout(()=>ac.abort(),6000);
- try{const r=await fetch('https://viacep.com.br/ws/'+cep+'/json/',{signal:ac.signal});const j=await r.json();if(j.erro){st.textContent='CEP não encontrado. Preencha o endereço manualmente.';return}
-  [['cidade',j.localidade],['bairro',j.bairro],['rua',j.logradouro]].forEach(([k,v])=>{if(v&&$('#c_'+k)){S.co[k]=v;$('#c_'+k).value=v}});st.textContent='Endereço preenchido. Confira e corrija se precisar.';const n=$('#c_numero');if(n)n.focus()}
- catch(e){st.textContent='Não foi possível consultar o CEP agora. Preencha o endereço manualmente.'}finally{clearTimeout(to)}}
-function revisar(){const er=validaPedido(S.co);document.querySelectorAll('#cform .err').forEach(x=>x.textContent='');document.querySelectorAll('#cform .fld').forEach(x=>x.classList.remove('bad'));
- const ks=Object.keys(er);if(ks.length){ks.forEach(k=>{const e=$('#e_'+k);if(e)e.textContent=er[k];const f=$('#c_'+k);if(f){f.setAttribute('aria-invalid','true');f.parentNode.classList.add('bad')}});$('#c_'+ks[0]).focus();return toast('Corrija os campos destacados.','err')}
- S.step='rev';rSacola()}
-function enviar(){const t=T(),er=validaPedido(S.co);if(!t.linhas.length||t.bloq.length||Object.keys(er).length){S.step='cart';rSacola();return toast('Revise a sacola e os dados antes de enviar.','err')}
- const msg=mensagem(cat().config,t,S.co,S.cupom),ord=LS.get('orders',[]);ord.unshift({id:'MS'+Date.now().toString(36).toUpperCase(),data:new Date().toISOString(),itens:t.linhas.map(l=>({id:l.p.id,nome:l.p.nome,qtd:l.qtd})),total:t.total,modo:S.co.modo,status:'aguardando confirmação'});LS.set('orders',ord.slice(0,20));
- window.open('https://wa.me/'+cat().config.whatsapp+'?text='+encodeURIComponent(msg),'_blank','noopener');toast('Abrimos o WhatsApp. Sua sacola foi mantida até você concluir o pedido.')}
-async function copiar(){try{await navigator.clipboard.writeText(mensagem(cat().config,T(),S.co,S.cupom));toast('Resumo copiado.')}catch(e){toast('Não foi possível copiar. Selecione o texto e copie manualmente.','err')}}
-function refazer(id){const o=LS.get('orders',[]).find(x=>x.id===id);if(!o)return;let n=0;o.itens.forEach(i=>{const p=cat().produtos.find(x=>x.id===i.id);if(p&&p.emEstoque&&p.precoConfirmado){const it=S.cart.find(c=>c.id===i.id);if(it)it.qtd=Math.min(99,it.qtd+i.qtd);else S.cart.push({id:i.id,qtd:i.qtd});n++}});LS.set('cart',S.cart);rLoja();rSacola();toast(n?'Itens adicionados à sacola.':'Nenhum item deste pedido está disponível agora.',n?'':'err')}
-
-/* ===== 6. ADMIN ===== */
-function gate(){openModal('<h2>Acesso administrativo</h2><form id="gateform"><p class="hint"><b>Proteção básica:</b> a senha fica no código do site e não impede que alguém a descubra. Ela serve só para evitar alterações acidentais. Suas alterações ficam neste aparelho até você publicá-las.</p><div class="fld"><label for="gs">Senha</label><input id="gs" type="password" autocomplete="off" autofocus><small class="err" id="gerr"></small></div><button class="btn" type="submit" style="width:100%">Entrar</button></form>','Acesso administrativo')}
-function entrar(){S.adm=true;try{sessionStorage.setItem('ms1:adm','1')}catch(e){}closeModal();S.tab='prod';S.edit=null;atualizar()}
-function sair(){if(S.dirty&&!confirm('Há alterações não salvas neste formulário. Sair mesmo assim?'))return;S.dirty=false;S.adm=false;S.prev=false;try{sessionStorage.removeItem('ms1:adm')}catch(e){}history.replaceState(null,'',location.pathname);atualizar()}
-function barra(){const b=$('#prevbar');let h='';if(S.prev)h='👁 Pré-visualização das alterações locais — só você vê isto. <button class="mini" data-act="admback">Voltar ao painel</button><button class="mini" data-act="prevoff">Sair</button>';else if(S.adm&&naoPublicado())h='● Há alterações locais não publicadas. <button class="mini" data-act="admback">Abrir painel</button>';b.innerHTML=h;b.hidden=!h}
-function atualizar(){rFiltros();rLoja();adm();barra()}
-function adm(){const root=$('#adm');root.hidden=!S.adm||S.prev;if(root.hidden)return;const c=S.draft||S.pub,np=naoPublicado();
- root.innerHTML='<div class="ahead"><div class="arow"><strong>Painel — '+esc(c.config.loja)+'</strong><span><button class="btn alt s" data-act="prevon">👁 Pré-visualizar</button> <button class="btn s" data-act="sair">Sair</button></span></div><span class="pill '+(np?'w':'g')+'">'+(np?'● Alterações locais não publicadas — exporte o catalogo.json na aba Backup':'✓ Igual ao catálogo publicado')+'</span><nav class="tabs" aria-label="Seções do painel">'+[['prod','Produtos'],['cup','Cupons'],['cfg','Configurações'],['bkp','Backup']].map(t=>'<button class="tab'+(S.tab===t[0]?' on':'')+'" data-act="tab" data-v="'+t[0]+'">'+t[1]+'</button>').join('')+'</nav></div><div class="abody wrap">'+({prod:tProd,cup:tCup,cfg:tCfg,bkp:tBkp})[S.tab](c)+'</div>'}
-function tProd(c){if(S.edit!==null)return formProd(c.produtos.find(p=>p.id===S.edit));
- const q=norm(S.aq),l=c.produtos.filter(p=>!q||norm(p.nome+' '+p.marca).includes(q)),pend=c.produtos.filter(p=>!p.precoConfirmado).length;
- return '<p class="hint">'+(pend?'<b>'+pend+' produto(s) com preço a confirmar</b> — na loja aparecem como “Consulte o preço” e não podem ser comprados até você confirmar.':'Todos os preços estão confirmados.')+'</p><div class="arow"><input id="ap" type="search" placeholder="Buscar produto" value="'+esc(S.aq)+'" aria-label="Buscar produto"><button class="btn s" data-act="novo">＋ Novo produto</button></div>'
- +(l.map(p=>'<div class="row"><img src="'+esc(safeFoto(p.foto))+'" alt="" width="56" height="56" onerror="this.onerror=null;this.src=\''+SEMFOTO+'\'"><div><b>'+esc(p.nome)+'</b><br><small>'+esc(p.marca)+' · '+esc(p.categoria)+' · '+brl(p.precoCentavos)+'</small><br>'+(p.precoConfirmado?'':'<span class="pill w">Preço a confirmar</span> ')+(p.emEstoque?'':'<span class="pill w">Sem estoque</span>')+'</div><div class="acts"><button class="btn alt s" data-act="editar" data-id="'+p.id+'">Editar</button><button class="btn alt s" data-act="estoque" data-id="'+p.id+'">'+(p.emEstoque?'Sem estoque':'Reativar')+'</button><button class="btn alt s" data-act="dup" data-id="'+p.id+'">Duplicar</button><button class="btn alt s danger" data-act="del" data-id="'+p.id+'">Excluir</button></div></div>').join('')||'<p class="hint">Nenhum produto encontrado.</p>')}
-function formProd(p){const n=!p;p=p||{nome:'',marca:'',categoria:'',tags:[],precoCentavos:0,precoConfirmado:false,descricao:'',foto:SEMFOTO,emEstoque:true,destaque:false,novo:false,maisVendido:false};const c=S.draft||S.pub,dt=/^data:/.test(p.foto);
- const F=(i,l,v,x)=>'<div class="fld"><label for="f_'+i+'">'+l+'</label><input id="f_'+i+'" value="'+esc(v)+'" '+(x||'')+'><small class="err" id="fe_'+i+'"></small></div>',K=(i,l,v)=>'<label class="chk"><input type="checkbox" id="f_'+i+'"'+(v?' checked':'')+'> '+l+'</label>',DL=(id,k)=>'<datalist id="'+id+'">'+[...new Set(c.produtos.map(x=>x[k]))].map(m=>'<option value="'+esc(m)+'">').join('')+'</datalist>';
- S.fotoData=dt?p.foto:null;
- return '<form id="pform" novalidate><h2>'+(n?'Novo produto':'Editar produto')+'</h2>'+F('nome','Nome do produto',p.nome,'autofocus')+F('marca','Marca',p.marca,'list="dm"')+DL('dm','marca')+F('categoria','Categoria',p.categoria,'list="dc"')+DL('dc','categoria')+F('tags','Tags (separadas por vírgula)',(p.tags||[]).join(', '))
- +F('preco','Preço (R$)',p.precoCentavos?fromCents(p.precoCentavos):'','inputmode="decimal" placeholder="29,90"')+F('antigo','Preço anterior (R$, opcional — gera o desconto)',p.precoAntigoCentavos?fromCents(p.precoAntigoCentavos):'','inputmode="decimal"')+K('conf','Preço confirmado (só então vira preço de venda na loja)',p.precoConfirmado)
- +'<div class="fld" style="margin-top:8px"><label for="f_desc">Descrição</label><textarea id="f_desc" rows="3">'+esc(p.descricao)+'</textarea></div>'
- +'<div class="fld"><label for="f_file">Foto — enviar do celular ou computador</label><img id="fprev" class="prev" src="'+esc(safeFoto(p.foto))+'" alt="Pré-visualização da foto"><input type="file" id="f_file" accept="image/jpeg,image/png,image/webp"><label for="f_foto">ou caminho/URL (ex.: imagens/lily.jpg)</label><input id="f_foto" value="'+(dt?'':esc(p.foto))+'">'+(dt?'<small>Foto enviada deste aparelho (comprimida). <a download="'+esc(p.id||'foto')+'.jpg" href="'+esc(p.foto)+'">Baixar para colocar na pasta imagens/</a></small>':'')+'<small class="err" id="fe_foto"></small></div>'
- +K('est','Em estoque',p.emEstoque)+'<br>'+K('dest','Destaque',p.destaque)+'<br>'+K('novo','Novidade',p.novo)+'<br>'+K('mv','Mais vendido',p.maisVendido)+'<div class="acts"><button class="btn" type="submit">Salvar produto</button><button class="btn alt" type="button" data-act="cancel">Cancelar</button></div></form>'}
-function salvarProd(){const g=i=>$('#f_'+i),v=i=>g(i).value.trim(),er={};const nome=v('nome'),marca=v('marca'),categoria=v('categoria');
- if(nome.length<2)er.nome='Informe o nome do produto.';if(!marca)er.marca='Informe a marca.';if(!categoria)er.categoria='Informe a categoria.';
- const preco=toCents(v('preco'));if(isNaN(preco))er.preco='Informe um preço válido, como 29,90.';const ant=v('antigo')?toCents(v('antigo')):null;if(v('antigo')&&(isNaN(ant)||ant<=preco))er.antigo='O preço anterior deve ser maior que o preço atual.';
- const foto=S.fotoData||v('foto')||SEMFOTO;if(safeFoto(foto)!==foto)er.foto='Use imagens/arquivo.jpg, um link https:// ou envie uma foto.';
- document.querySelectorAll('#pform .err').forEach(x=>x.textContent='');document.querySelectorAll('#pform input').forEach(x=>x.removeAttribute('aria-invalid'));
- const ks=Object.keys(er);if(ks.length){ks.forEach(k=>{$('#fe_'+k).textContent=er[k];g(k).setAttribute('aria-invalid','true')});g(ks[0]).focus();return toast('Corrija os campos destacados.','err')}
- ensureDraft();const l=S.draft.produtos,o=S.edit==='__novo'?null:l.find(p=>p.id===S.edit),antes=l.slice();
- const np={id:o?o.id:idUnico(slug(nome),l),nome,marca,categoria,tags:v('tags').split(',').map(s=>s.trim()).filter(Boolean),precoCentavos:preco};if(ant)np.precoAntigoCentavos=ant;
- Object.assign(np,{precoConfirmado:g('conf').checked,descricao:v('desc'),foto,emEstoque:g('est').checked,destaque:g('dest').checked,novo:g('novo').checked,maisVendido:g('mv').checked});
- if(o)l[l.indexOf(o)]=np;else l.push(np);if(!salvarDraft()){S.draft.produtos=antes;return}
- S.edit=null;S.dirty=false;toast('Produto salvo neste aparelho. Exporte o catálogo para publicar.');atualizar()}
-function comprimir(file){return new Promise((res,rej)=>{if(!/^image\/(jpeg|png|webp)$/.test(file.type))return rej(new Error('Use uma imagem JPG, PNG ou WebP.'));const img=new Image(),u=URL.createObjectURL(file);
- img.onload=()=>{URL.revokeObjectURL(u);for(const [w,q] of [[800,.8],[700,.7],[560,.6]]){const r=Math.min(1,w/Math.max(img.width,img.height)),cv=document.createElement('canvas');cv.width=Math.round(img.width*r);cv.height=Math.round(img.height*r);const x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cv.width,cv.height);x.drawImage(img,0,0,cv.width,cv.height);const d=cv.toDataURL('image/jpeg',q);if(d.length<150000||w===560)return res(d)}};
- img.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('Não foi possível ler esta imagem.'))};img.src=u})}
-function lerCup(){return[...document.querySelectorAll('#cform .cup')].map(f=>{const g=k=>f.querySelector('[data-k='+k+']'),t=g('tipo').value;return{codigo:g('codigo').value.trim().toUpperCase(),tipo:t,valor:t==='fixo'?(toCents(g('valor').value)||0):(parseInt(g('valor').value,10)||0),minimoCentavos:toCents0(g('min').value)||0,validade:g('validade').value,ativo:g('ativo').checked}})}
-function tCup(c){return '<form id="cform" novalidate><p class="hint">Cupons ficam visíveis no arquivo do catálogo. Servem como incentivo; a loja confirma o desconto no WhatsApp.</p>'+((c.cupons||[]).map((k,i)=>'<fieldset class="cup"><legend>Cupom '+(i+1)+'</legend><div class="g2"><div class="fld"><label>Código</label><input data-k="codigo" value="'+esc(k.codigo)+'"></div><div class="fld"><label>Tipo</label><select data-k="tipo"><option value="percentual"'+(k.tipo==='percentual'?' selected':'')+'>Percentual (%)</option><option value="fixo"'+(k.tipo==='fixo'?' selected':'')+'>Valor fixo (R$)</option></select></div><div class="fld"><label>Valor (% ou R$)</label><input data-k="valor" inputmode="decimal" value="'+(k.tipo==='fixo'?fromCents(k.valor):k.valor)+'"></div><div class="fld"><label>Compra mínima (R$)</label><input data-k="min" inputmode="decimal" value="'+fromCents(k.minimoCentavos||0)+'"></div></div><div class="fld"><label>Validade</label><input data-k="validade" type="date" value="'+esc(k.validade||'')+'"></div><label class="chk"><input type="checkbox" data-k="ativo"'+(k.ativo?' checked':'')+'> Ativo</label> <button type="button" class="btn alt s danger" data-act="rmcup" data-i="'+i+'">Remover</button></fieldset>').join('')||'<p class="hint">Nenhum cupom.</p>')+'<div class="acts"><button type="button" class="btn alt" data-act="addcup">＋ Novo cupom</button><button class="btn" type="submit">Salvar cupons</button></div></form>'}
-function tCfg(c){const g=c.config,b=g.beneficio,F=(i,l,v)=>'<div class="fld"><label for="g_'+i+'">'+l+'</label><input id="g_'+i+'" value="'+esc(v)+'"><small class="err" id="ge_'+i+'"></small></div>';
- return '<form id="gform" novalidate>'+F('loja','Nome da loja',g.loja)+F('whatsapp','WhatsApp (DDI + DDD + número, só dígitos)',g.whatsapp)+F('banner','Texto principal da página inicial',g.banner)+'<fieldset class="cup"><legend>Benefício na sacola</legend><p class="hint">Desativado por padrão. Ative só se a loja realmente oferecer o benefício.</p><label class="chk"><input type="checkbox" id="g_bat"'+(b.ativo?' checked':'')+'> Mostrar barra de progresso</label>'+F('bmin','Valor mínimo (R$)',fromCents(b.minimoCentavos))+F('btxt','Texto (use {valor} para o que falta)',b.texto)+'</fieldset><button class="btn" type="submit">Salvar configurações</button></form>'}
-function salvarCfg(){const v=i=>$('#g_'+i).value.trim(),er={};if(!v('loja'))er.loja='Informe o nome da loja.';if(!/^\d{12,13}$/.test(v('whatsapp')))er.whatsapp='Use só dígitos, com 55 + DDD + número (12 ou 13 dígitos).';if(!v('banner'))er.banner='Informe o texto principal.';
- document.querySelectorAll('#gform .err').forEach(x=>x.textContent='');const ks=Object.keys(er);if(ks.length){ks.forEach(k=>{$('#ge_'+k).textContent=er[k]});$('#g_'+ks[0]).focus();return toast('Corrija os campos destacados.','err')}
- const m=toCents(v('bmin'));if(isNaN(m))return toast('Valor mínimo do benefício inválido.','err');ensureDraft();const antes=clone(S.draft.config);
- S.draft.config={...S.draft.config,loja:v('loja'),whatsapp:v('whatsapp'),banner:v('banner'),beneficio:{ativo:$('#g_bat').checked,minimoCentavos:m,texto:v('btxt')||'Faltam {valor} para ganhar seu benefício!'}};
- if(!salvarDraft()){S.draft.config=antes;return}S.dirty=false;toast('Configurações salvas neste aparelho.');atualizar()}
-function tBkp(c){const np=naoPublicado(),b=LS.get('backup',null);return '<p class="hint">'+(np?'<b>Você tem alterações locais não publicadas.</b> Clientes só veem mudanças depois que o catalogo.json for atualizado no GitHub.':'O catálogo local é igual ao publicado.')+'</p>'
- +'<div class="acts"><button class="btn" data-act="exp">Exportar catalogo.json</button><button class="btn alt" data-act="expbkp">Backup completo</button></div>'
- +'<h2 style="margin-top:18px">Importar</h2><input type="file" id="impf" accept="application/json,.json" aria-label="Importar catálogo ou backup"><div id="imperr" class="err" role="alert"></div><p class="hint">O arquivo é validado antes de entrar. O estado atual é guardado como backup para recuperação.</p>'
- +'<div class="acts"><button class="btn alt" data-act="bkprestore"'+(b?'':' disabled')+'>Recuperar backup anterior'+(b?' ('+esc(b.em.slice(0,10))+')':'')+'</button><button class="btn alt" data-act="padrao">Restaurar catálogo padrão</button><button class="btn alt danger" data-act="descartar"'+(S.draft?'':' disabled')+'>Descartar alterações locais</button></div>'
- +'<h2 style="margin-top:18px">Como publicar no GitHub Pages</h2><ol class="hint" style="padding-left:18px"><li>Toque em <b>Exportar catalogo.json</b>.</li><li>No repositório margarete-store, abra <b>Add file → Upload files</b> e envie o arquivo com o mesmo nome (substitui o atual). Fotos novas vão na pasta <b>imagens/</b>.</li><li>Faça o <b>Commit</b> e aguarde 1–2 minutos.</li><li>Recarregue a loja: o aviso “não publicado” some quando o catálogo publicado fica igual ao local.</li></ol>'}
-function baixar(nome,txt){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=nome;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
-function exportar(bk){const c=S.draft||S.pub,v=validate(c);if(!v.ok)return toast('Corrija antes de exportar: '+v.erros[0],'err');baixar(bk?'backup-margarete-'+hoje()+'.json':'catalogo.json',JSON.stringify(bk?{tipo:'backup',geradoEm:hoje(),catalogo:c}:c,null,2));toast('Arquivo gerado. Agora envie ao GitHub para publicar.')}
-function guardarBackup(){return LS.set('backup',{em:new Date().toISOString(),catalogo:S.draft||S.pub})}
-function trocarDraft(novo,msg){const antes=S.draft;if(!guardarBackup())return;S.draft=novo;if(!salvarDraft()){S.draft=antes;return}toast(msg);atualizar()}
-async function importar(file){const er=$('#imperr');er.textContent='';try{const j=JSON.parse(await file.text()),c=j&&j.tipo==='backup'?j.catalogo:j,v=validate(c);
- if(!v.ok){er.innerHTML='<b>Arquivo recusado:</b><ul style="margin-left:18px">'+v.erros.slice(0,8).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';return}
- if(confirm('Importar substitui o rascunho local (um backup do estado atual será guardado). Continuar?'))trocarDraft(c,'Catálogo importado. Confira e pré-visualize antes de publicar.')}catch(e){er.textContent='Arquivo inválido: não é um JSON legível.'}}
-
-/* ===== 7. EVENTOS ===== */
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;
- switch(a){case'close':closeModal();break;case'fav':S.favs=S.favs.includes(id)?S.favs.filter(x=>x!==id):[...S.favs,id];LS.set('favs',S.favs);rLoja();if(!$('#modal').hidden&&b.closest('.box'))detalhes(id);break;
- case'favs':S.f.fav=!S.f.fav;rFiltros();rLoja();break;case'cart':abrirSacola();break;case'det':detalhes(id);break;case'add':adicionar(id);break;case'consultar':consultar(id);break;
- case'marca':S.f.marca=v;rFiltros();rLoja();break;case'limpar':S.f={q:'',marca:'',cat:'',ord:'',promo:false,fav:false,est:false};$('#q').value='';rFiltros();rLoja();break;case'share':compartilhar(id);break;
- case'mais':setQtd(id,1);break;case'menos':setQtd(id,-1);break;case'rm':setQtd(id,-999);break;
- case'cupom':{const k=(cat().cupons||[]).find(x=>norm(x.codigo)===norm($('#cup').value));if(!$('#cup').value.trim()){S.cupom=null}else if(!k){S.cupom=null;rSacola();toast('Cupom não encontrado.','err');break}else S.cupom=k;rSacola();break}
- case'next':S.step='dados';rSacola();break;case'back':S.step=S.step==='rev'?'dados':'cart';rSacola();break;case'zap':enviar();break;case'copiar':copiar();break;
- case'limparsacola':if(confirm('Limpar a sacola? Você já enviou o pedido pelo WhatsApp?')){S.cart=[];S.cupom=null;LS.set('cart',S.cart);rLoja();closeModal()}break;case'refazer':refazer(id);break;
- case'hidewa':LS.set('wahide',true);rLoja();break;case'showwa':LS.set('wahide',false);rLoja();break;
- case'sair':sair();break;case'prevon':S.prev=true;atualizar();scrollTo(0,0);break;case'prevoff':S.prev=false;atualizar();break;case'admback':S.prev=false;atualizar();break;
- case'tab':if(S.dirty&&!confirm('Há alterações não salvas. Trocar de aba mesmo assim?'))break;S.dirty=false;S.edit=null;S.tab=v;adm();break;
- case'novo':S.edit='__novo';adm();break;case'editar':S.edit=id;adm();break;
- case'cancel':if(S.dirty&&!confirm('Descartar as alterações deste produto?'))break;S.dirty=false;S.edit=null;adm();break;
- case'estoque':{ensureDraft();const p=S.draft.produtos.find(x=>x.id===id);p.emEstoque=!p.emEstoque;if(salvarDraft())atualizar();else p.emEstoque=!p.emEstoque;break}
- case'dup':{ensureDraft();const p=S.draft.produtos.find(x=>x.id===id),n={...clone(p),nome:p.nome+' (cópia)',id:idUnico(p.id+'-copia',S.draft.produtos)};S.draft.produtos.splice(S.draft.produtos.indexOf(p)+1,0,n);if(salvarDraft()){toast('Produto duplicado.');atualizar()}else S.draft.produtos.pop();break}
- case'del':{ensureDraft();const p=S.draft.produtos.find(x=>x.id===id);if(!confirm('Excluir “'+p.nome+'”? Você pode recuperar pelo backup antes de publicar.'))break;guardarBackup();const antes=S.draft.produtos.slice();S.draft.produtos=antes.filter(x=>x.id!==id);if(salvarDraft()){S.cart=S.cart.filter(x=>x.id!==id);S.favs=S.favs.filter(x=>x!==id);LS.set('cart',S.cart);LS.set('favs',S.favs);toast('Produto excluído.');atualizar()}else S.draft.produtos=antes;break}
- case'addcup':{ensureDraft();S.draft.cupons=[...lerCup(),{codigo:'NOVO10',tipo:'percentual',valor:10,minimoCentavos:0,validade:'',ativo:false}];salvarDraft();S.dirty=false;adm();break}
- case'rmcup':{if(!confirm('Remover este cupom?'))break;ensureDraft();const l=lerCup();l.splice(+b.dataset.i,1);S.draft.cupons=l;salvarDraft();S.dirty=false;adm();break}
- case'exp':exportar(false);break;case'expbkp':exportar(true);break;
- case'bkprestore':{const k=LS.get('backup',null);if(k&&confirm('Recuperar o backup de '+k.em.slice(0,10)+'? O estado atual será guardado no lugar.'))trocarDraft(k.catalogo,'Backup recuperado.');break}
- case'padrao':if(confirm('Restaurar o catálogo padrão (versão embutida no site)? O estado atual será guardado como backup.'))trocarDraft(clone(FALLBACK),'Catálogo padrão restaurado.');break;
- case'descartar':if(confirm('Descartar todas as alterações locais e voltar ao catálogo publicado?')){LS.del('draft');S.draft=null;toast('Alterações locais descartadas.');atualizar()}break}});
-document.addEventListener('input',e=>{const t=e.target;
- if(t.id==='q'){S.f.q=t.value;rLoja()}
- else if(t.closest('#cform')&&t.name&&!t.closest('#adm')){if(t.name==='cep'){const d=t.value.replace(/\D/g,'').slice(0,8);t.value=d.length>5?d.slice(0,5)+'-'+d.slice(5):d;S.co.cep=t.value;if(d.length===8)viaCep(d)}else S.co[t.name]=t.value}
- else if(t.name==='obs')S.co.obs=t.value;
- else if(t.id==='ap'){S.aq=t.value;adm();const i=$('#ap');i.focus();i.setSelectionRange(i.value.length,i.value.length)}
- else if(t.id==='f_foto'){S.fotoData=null;$('#fprev').src=safeFoto(t.value.trim()||SEMFOTO);S.dirty=true}
- else if(t.closest('#pform,#gform,#adm #cform'))S.dirty=true});
-document.addEventListener('change',async e=>{const t=e.target;
- if(t.id==='fcat'){S.f.cat=t.value;rLoja()}else if(t.id==='ford'){S.f.ord=t.value;rLoja()}else if(t.dataset.tg){S.f[t.dataset.tg]=t.checked;rLoja()}
- else if(t.name==='modo'||t.name==='pag'){S.co[t.name]=t.value;const n=t.id;rSacola();const f=$('#'+n);if(f)f.focus()}
- else if(t.id==='f_file'&&t.files[0]){try{S.fotoData=await comprimir(t.files[0]);$('#fprev').src=S.fotoData;$('#f_foto').value='';S.dirty=true;toast('Foto comprimida e pronta ('+Math.round(S.fotoData.length/1024)+' KB).')}catch(x){toast(x.message,'err')}}
- else if(t.id==='impf'&&t.files[0]){importar(t.files[0]);t.value=''}});
-document.addEventListener('submit',e=>{e.preventDefault();const id=e.target.id;
- if(id==='cform'&&!e.target.closest('#adm'))revisar();
- else if(id==='gateform'){if($('#gs').value==='Cqtrnu27!')entrar();else{$('#gerr').textContent='Senha incorreta.';$('#gs').focus()}}
- else if(id==='pform')salvarProd();else if(id==='gform')salvarCfg();
- else if(id==='cform'){const l=lerCup();ensureDraft();const antes=S.draft.cupons,t=clone(S.draft);t.cupons=l;const v=validate(t);if(!v.ok)return toast(v.erros.find(x=>/^Cupom/.test(x))||v.erros[0],'err');S.draft.cupons=l;if(salvarDraft()){S.dirty=false;toast('Cupons salvos neste aparelho.');atualizar()}else S.draft.cupons=antes}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#modal').hidden)closeModal();else if(S.prev){S.prev=false;atualizar()}else if(S.adm&&!$('#adm').hidden&&S.edit===null)sair()}
- if(e.key==='Tab'){const r=!$('#modal').hidden?$('#modal'):(S.adm&&!$('#adm').hidden?$('#adm'):null);if(!r)return;const f=[...r.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select,textarea')].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
-document.addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
-window.addEventListener('beforeunload',e=>{if(S.dirty){e.preventDefault();e.returnValue=''}});
-window.addEventListener('hashchange',rota);
-function rota(){const h=location.hash;if(h==='#admin'){S.adm?atualizar():gate()}else if(h.indexOf('#produto-')===0)detalhes(h.slice(9))}
-
-/* ===== 8. INICIALIZAÇÃO ===== */
-(async()=>{S.pub=await carregarPublicado();const d=LS.get('draft',null);if(d&&Array.isArray(d.produtos)&&d.config)S.draft=d;else if(d)toast('O rascunho local estava corrompido e foi ignorado. A loja usa o catálogo publicado.','err');
- try{S.adm=sessionStorage.getItem('ms1:adm')==='1'}catch(e){}
- const ids=new Set(S.pub.produtos.map(p=>p.id));S.cart=S.cart.filter(i=>ids.has(i.id)&&Number.isInteger(i.qtd)&&i.qtd>0&&i.qtd<=99);S.favs=S.favs.filter(x=>ids.has(x));
- if(S.draft&&naoPublicado()&&S.adm)toast('Você tem alterações locais ainda não publicadas.');atualizar();rota()})();
-</script>
+<script src="js/loja.js?v=2"></script>
 </body>
 </html>
