@@ -37,7 +37,7 @@
   "produtos": [
     {
       "id": "kaiak-aventura",
-      "nome": "KAIAK AVENTURA",
+      "nome": "Kaiak Aventura",
       "marca": "Natura",
       "categoria": "Perfumaria",
       "tags": [
@@ -55,7 +55,7 @@
     },
     {
       "id": "kaiak-urbe",
-      "nome": "KAIAK URBE",
+      "nome": "Kaiak Urbe",
       "marca": "Natura",
       "categoria": "Perfumaria",
       "tags": [
@@ -74,7 +74,7 @@
     },
     {
       "id": "kaiak-pulso",
-      "nome": "KAIAK PULSO",
+      "nome": "Kaiak Pulso",
       "marca": "Natura",
       "categoria": "Perfumaria",
       "tags": [
@@ -93,7 +93,7 @@
     },
     {
       "id": "floratta-secrets",
-      "nome": "Floratta secrets",
+      "nome": "Floratta Secrets",
       "marca": "O Boticário",
       "categoria": "Perfumaria",
       "tags": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "floratta-red-passion",
-      "nome": "Floratta red passion",
+      "nome": "Floratta Red Passion",
       "marca": "O Boticário",
       "categoria": "Perfumaria",
       "tags": [
