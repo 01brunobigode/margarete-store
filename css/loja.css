@@ -482,3 +482,4 @@ fieldset.cup{border:1px solid var(--l);border-radius:14px;padding:12px 14px;marg
 #nvok:not(:empty){margin-top:14px;animation:entra .4s ease both}
 .caixa-ok h3{font-size:1.2rem;margin-bottom:4px}
 @media(max-width:900px){.mtx{font-size:.76rem;padding:10px 6px 14px}}
+@media(min-width:821px) and (max-width:1340px){.sl-in{padding-left:78px;padding-right:78px}}
