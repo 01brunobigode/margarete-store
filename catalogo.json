@@ -37,7 +37,7 @@
   "produtos": [
     {
       "id": "kaiak-aventura",
-      "nome": "KAIAK AVENTURA",
+      "nome": "Kaiak Aventura",
       "marca": "Natura",
       "categoria": "Perfumaria",
       "tags": [
@@ -55,7 +55,7 @@
     },
     {
       "id": "kaiak-urbe",
-      "nome": "KAIAK URBE",
+      "nome": "Kaiak Urbe",
       "marca": "Natura",
       "categoria": "Perfumaria",
       "tags": [
@@ -74,7 +74,7 @@
     },
     {
       "id": "kaiak-pulso",
-      "nome": "KAIAK PULSO",
+      "nome": "Kaiak Pulso",
       "marca": "Natura",
       "categoria": "Perfumaria",
       "tags": [
@@ -93,7 +93,7 @@
     },
     {
       "id": "floratta-secrets",
-      "nome": "Floratta secrets",
+      "nome": "Floratta Secrets",
       "marca": "O Boticário",
       "categoria": "Perfumaria",
       "tags": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "floratta-red-passion",
-      "nome": "Floratta red passion",
+      "nome": "Floratta Red Passion",
       "marca": "O Boticário",
       "categoria": "Perfumaria",
       "tags": [
@@ -194,14 +194,15 @@
       "precoCentavos": 32990,
       "precoConfirmado": true,
       "descricao": "Fragrância elegante e feminina com flores brancas, perfeita para momentos especiais.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B89331/ff8a787b-0320-40d3-950f-c5422b054a94-lily-eau-de-parfum-75ml-b77524.jpg",
+      "foto": "imagens/produtos/lily-eau-de-parfum-75ml.jpg",
       "emEstoque": true,
       "destaque": true,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/lily-o-boticario-eau-de-parfum-feminino75ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B89331/ff8a787b-0320-40d3-950f-c5422b054a94-lily-eau-de-parfum-75ml-b77524.jpg"
     },
     {
       "id": "malbec-tradicional-100ml",
@@ -216,14 +217,15 @@
       "precoAntigoCentavos": 21990,
       "precoConfirmado": true,
       "descricao": "Perfume masculino clássico, intenso e marcante, com notas amadeiradas.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B90513/4fddf123-6161-4721-901b-a7c791c749bc-bt-11-24-malbec-des-col-regular-rpck-2024-100ml-84387-0001-preview.jpg",
+      "foto": "imagens/produtos/malbec-tradicional-100ml.jpg",
       "emEstoque": true,
       "destaque": true,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/malbec-desodorante-colonia-100ml-v7",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B90513/4fddf123-6161-4721-901b-a7c791c749bc-bt-11-24-malbec-des-col-regular-rpck-2024-100ml-84387-0001-preview.jpg"
     },
     {
       "id": "creme-acetinado-lily",
@@ -237,14 +239,15 @@
       "precoCentavos": 14990,
       "precoConfirmado": true,
       "descricao": "Creme hidratante acetinado que deixa a pele macia e perfumada por horas.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B88203/33ef7761-c88e-49d8-8029-4d3cb6f68f4c-lily-cr-acet-cpo-v8-b48060-frontal.jpg",
+      "foto": "imagens/produtos/creme-acetinado-lily.jpg",
       "emEstoque": true,
       "destaque": true,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/creme-acetinado-hidratante-desodorante-corporal-lily-250g-v9",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-19"
+      "precoData": "2026-12-19",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B88203/33ef7761-c88e-49d8-8029-4d3cb6f68f4c-lily-cr-acet-cpo-v8-b48060-frontal.jpg"
     },
     {
       "id": "floratta-red",
@@ -258,14 +261,15 @@
       "precoCentavos": 17490,
       "precoConfirmado": true,
       "descricao": "Fragrância feminina envolvente, romântica e cheia de personalidade.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B48303/857d5dd4-34f9-42fb-89d8-eb100de3d612-bt-48303-floratta-red-1.jpg",
+      "foto": "imagens/produtos/floratta-red.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/floratta-red-o-boticario-desodorante-colonia-75ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B48303/857d5dd4-34f9-42fb-89d8-eb100de3d612-bt-48303-floratta-red-1.jpg"
     },
     {
       "id": "egeo-dolce",
@@ -279,14 +283,15 @@
       "precoCentavos": 16490,
       "precoConfirmado": true,
       "descricao": "Perfumação doce e moderna com sensação de conforto e leveza.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/products/B82688/Egeo-Des-Col-Dolce-C-Car-90Ml-B82688_.jpg",
+      "foto": "imagens/produtos/egeo-dolce.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/egeo-dolce-boticario-desodorante-colonia-feminino-90ml",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-08"
+      "precoData": "2026-12-08",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/products/B82688/Egeo-Des-Col-Dolce-C-Car-90Ml-B82688_.jpg"
     },
     {
       "id": "cuide-se-bem-deleite",
@@ -321,14 +326,15 @@
       "precoCentavos": 17990,
       "precoConfirmado": true,
       "descricao": "Colônia fresca e vibrante inspirada em momentos leves e refrescantes.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/products/B47905/01_acqua_fresca_des_colonia_boticollection_frasco_frente.jpg",
+      "foto": "imagens/produtos/boticollection-acqua-fresca.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/boticollection-acqua-fresca-boticario-desodorante-colonia-feminino-100ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-20"
+      "precoData": "2026-12-20",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/products/B47905/01_acqua_fresca_des_colonia_boticollection_frasco_frente.jpg"
     },
     {
       "id": "quasar-classic",
@@ -342,14 +348,15 @@
       "precoCentavos": 18990,
       "precoConfirmado": true,
       "descricao": "Perfume masculino clássico com notas frescas e amadeiradas.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B51243/5a9f04af-88a5-4c5d-9f7b-7fdb4d7d839d-bot-51243-quasar-classic-colonia-frontal-01.jpg",
+      "foto": "imagens/produtos/quasar-classic.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/quasar-classic-o-boticario-desodorante-colonia-masculino-100ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-20"
+      "precoData": "2026-12-20",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B51243/5a9f04af-88a5-4c5d-9f7b-7fdb4d7d839d-bot-51243-quasar-classic-colonia-frontal-01.jpg"
     },
     {
       "id": "far-away-original",
@@ -363,14 +370,15 @@
       "precoCentavos": 12490,
       "precoConfirmado": true,
       "descricao": "Perfume feminino clássico e sofisticado para acompanhar cada ocasião.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dwc9d0d720/produtos/AVNBRA-163483_1.jpg?sw=600&q=80",
+      "foto": "imagens/produtos/far-away-original.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.avon.com.br/p/far-away-original-deo-parfum-50-ml/AVNBRA-163483",
       "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dwc9d0d720/produtos/AVNBRA-163483_1.jpg?sw=600&q=80"
     },
     {
       "id": "pur-blanca",
@@ -384,7 +392,7 @@
       "precoCentavos": 4990,
       "precoConfirmado": true,
       "descricao": "Fragrância floral delicada com sensação de pureza e frescor.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dweb197987/produtos/AVNBRA-135889_1.jpg?sw=600&q=80",
+      "foto": "imagens/produtos/pur-blanca.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
@@ -392,7 +400,8 @@
       "precoAntigoCentavos": 7990,
       "precoFonte": "https://www.avon.com.br/p/pur-blanca-original-deo-colonia-75-ml/AVNBRA-135889",
       "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dweb197987/produtos/AVNBRA-135889_1.jpg?sw=600&q=80"
     },
     {
       "id": "petit-attitude",
@@ -424,14 +433,15 @@
       "precoCentavos": 7890,
       "precoConfirmado": true,
       "descricao": "Creme hidratante nutritivo para o corpo, com fragrância de ameixa e flor de baunilha.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dw7b9f8978/NATBRA-99818_1.jpg?sw=600&q=80",
+      "foto": "imagens/produtos/tododia-ameixa-e-flor-de-cerejeira.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/p/creme-desodorante-nutritivo-para-o-corpo-tododia-ameixa-e-flor-de-baunilha-400-ml/NATBRA-99818",
       "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-21"
+      "precoData": "2026-12-21",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dw7b9f8978/NATBRA-99818_1.jpg?sw=600&q=80"
     },
     {
       "id": "kaiak-classico-masculino",
@@ -445,14 +455,15 @@
       "precoCentavos": 18990,
       "precoConfirmado": true,
       "descricao": "Desodorante colônia masculina fresca com personalidade aventura.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dwd36d0c3f/Produtos/NATBRA-108400_1.jpg?sw=600&q=80",
+      "foto": "imagens/produtos/kaiak-classico-masculino.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/p/desodorante-colonia-kaiak-masculino-100-ml/NATBRA-108400",
       "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-20"
+      "precoData": "2026-12-20",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dwd36d0c3f/Produtos/NATBRA-108400_1.jpg?sw=600&q=80"
     },
     {
       "id": "siage-mascara-capilar",
@@ -467,14 +478,15 @@
       "precoAntigoCentavos": 7499,
       "precoConfirmado": true,
       "descricao": "Máscara capilar de tratamento para fios mais fortes e brilhantes.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E01644/f5568b8c-dccf-4018-a956-436211af5ae6-eudora-siage-hairplastia-mascara-capilar-250g.png",
+      "foto": "imagens/produtos/siage-mascara-capilar.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/eudora-siage-hairplastia-mascara-capilar-250g",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
-      "precoData": "2026-12-18"
+      "precoData": "2026-12-18",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E01644/f5568b8c-dccf-4018-a956-436211af5ae6-eudora-siage-hairplastia-mascara-capilar-250g.png"
     },
     {
       "id": "club-6",
@@ -488,14 +500,15 @@
       "precoCentavos": 15490,
       "precoConfirmado": true,
       "descricao": "Perfume moderno com presença marcante e estilo jovial.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E94091/6c321777-2fef-411f-a351-eeffea740baa-e94091-club-6-regular-des-col-95ml-1.jpg",
+      "foto": "imagens/produtos/club-6.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/club-6-desodorante-colonia-95ml-v4",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
-      "precoData": "2026-12-03"
+      "precoData": "2026-12-03",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E94091/6c321777-2fef-411f-a351-eeffea740baa-e94091-club-6-regular-des-col-95ml-1.jpg"
     }
   ]
 }
