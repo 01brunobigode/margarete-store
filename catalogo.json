@@ -373,7 +373,7 @@
       "precoConfirmado": true,
       "descricao": "Perfume moderno com presença marcante e estilo jovial.",
       "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E94091/6c321777-2fef-411f-a351-eeffea740baa-e94091-club-6-regular-des-col-95ml-1.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
