@@ -36,6 +36,24 @@
   ],
   "produtos": [
     {
+      "id": "kaiak-aventura",
+      "nome": "KAIAK AVENTURA",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 14999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/kaiak-aventura-mxxkcoxm.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
       "id": "kaiak-urbe",
       "nome": "KAIAK URBE",
       "marca": "Natura",
