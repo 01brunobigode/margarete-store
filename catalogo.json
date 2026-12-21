@@ -36,6 +36,25 @@
   ],
   "produtos": [
     {
+      "id": "kaiak-pulso",
+      "nome": "KAIAK PULSO",
+      "marca": "Natura",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "natura"
+      ],
+      "precoCentavos": 14999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/kaiak-pulso-mxxjw585.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": true,
+      "maisVendido": false,
+      "precoAntigoCentavos": 18999
+    },
+    {
       "id": "floratta-secrets",
       "nome": "Floratta secrets",
       "marca": "O Boticário",
