@@ -635,3 +635,13 @@ body:has(.ap-gv.on) #toast{bottom:auto!important;top:16px;left:50%!important}
   .logo-a{font-size:1.3rem}
 }
 @media(max-width:300px){.grade{grid-template-columns:1fr}}
+
+/* Voltar ao topo (loja e painel) e busca sempre visível no painel */
+#topo,.ap-topo{position:fixed;z-index:19;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1px solid var(--l);background:#fff;color:var(--t);box-shadow:0 8px 22px #0002;opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .25s,transform .3s var(--ease)}
+#topo.on,.ap-topo.on{opacity:1;transform:none;pointer-events:auto}
+#topo svg,.ap-topo svg{width:22px;height:22px}
+#topo{right:22px;bottom:92px}
+body.com-hub #topo{bottom:92px}
+.ap-topo{z-index:8;right:14px;bottom:calc(160px + env(safe-area-inset-bottom));color:var(--p)}
+@media(min-width:900px){.ap-topo{right:28px;bottom:100px}}
+#adm .abusca{position:sticky;top:67px;z-index:4;box-shadow:0 6px 18px #1f1a1d12}

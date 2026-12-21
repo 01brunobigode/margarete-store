@@ -382,6 +382,7 @@ function adm(){const root=$('#adm');root.hidden=!S.adm||S.prev;$('#hub').hidden=
  +'<main class="ap-main" tabindex="-1">'+(RESERVA?'<p class="ap-alerta">'+AI.alerta+'<span><b>Não consegui ler a lista que está no site agora</b> (internet fraca ou site fora do ar). Feche e abra de novo daqui a pouco antes de mudar preços.</span></p>':'')
  +'<div class="ap-pag'+(nova?' entra':'')+'">'+pagina(ab,c)+'</div></main>'
  +'<button class="ap-cesta'+(n?' tem':'')+(cresceu?' pulo':'')+'" data-act="alt"><span class="ap-cesta-ic">'+AI.lista+(n?'<i>'+n+'</i>':'')+'</span><span class="ap-cesta-tx"><b>'+(n?n+(n===1?' alteração':' alterações'):env?'Site atualizando':'Nenhuma alteração')+'</b><small>'+(n?'Revisar e salvar':env?'Em 1 a 2 minutos':'Tudo igual ao site')+'</small></span>'+(n?'<span class="ap-cesta-ir">'+AI.seta+'</span>':'')+'</button></div>'
+ +'<button class="ap-topo'+(st>500&&!nova?' on':'')+'" data-act="topo" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>'
  +'<div id="altp" class="ap-gv'+(S.altOpen?' on':'')+'"'+(S.altOpen?'':' hidden')+'>'+(S.altOpen?altHTML():'')+'</div>';
  rListaAdm();rPromoAdm();root.scrollTop=nova?0:st}
 function irAba(v){S.aba=v;try{sessionStorage.setItem('ms1:aba',v)}catch(e){}adm();const m=$('#adm .ap-main');if(m)m.focus({preventScroll:true})}
@@ -536,7 +537,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
  case'hidewa':LS.set('wahide',true);rLoja();break;case'showwa':LS.set('wahide',false);rLoja();break;
  /* painel */
  case'sair':sair();break;case'prevon':S.prev=true;atualizar();scrollTo(0,0);break;case'admback':S.prev=false;if(!S.adm){location.hash='#admin';break}atualizar();break;
- case'irsec':irSecao(v);break;case'salvarloja':salvarLoja();break;case'aba':irAba(v);break;
+ case'irsec':irSecao(v);break;case'salvarloja':salvarLoja();break;case'aba':irAba(v);break;case'topo':{const r=S.adm&&!$('#adm').hidden?$('#adm'):window;r.scrollTo({top:0,behavior:'smooth'});break}
  case'alt':abrirAlt();break;case'fechalt':fecharAlt();break;case'desfazer':desfazer(v);if(S.altOpen){const el=$('#altp');if(el)el.innerHTML=altHTML()}break;
  case'pubmanualok':if(confirm('Você já enviou o arquivo catalogo.json no GitHub e tocou em “Commit changes”?'))concluirEnvio();break;
  case'amarca':S.am=v;document.querySelectorAll('.amarcas .chip').forEach(x=>x.classList.toggle('on',x.dataset.v===v));rListaAdm();break;
@@ -583,7 +584,9 @@ let tx0=null;document.addEventListener('touchstart',e=>{if(e.target.closest('#he
 document.addEventListener('touchend',e=>{if(tx0==null)return;const dx=e.changedTouches[0].clientX-tx0;tx0=null;if(Math.abs(dx)>45)carIr(carI+(dx<0?1:-1))},{passive:true});
 window.addEventListener('beforeunload',e=>{if(S.dirty){e.preventDefault();e.returnValue=''}});
 window.addEventListener('hashchange',rota);
-window.addEventListener('scroll',()=>document.body.classList.toggle('rolou',scrollY>40),{passive:true});
+window.addEventListener('scroll',()=>{document.body.classList.toggle('rolou',scrollY>40);const t=$('#topo');if(t)t.classList.toggle('on',scrollY>700)},{passive:true});
+/* No painel, o botão de voltar ao topo aparece quando a página desce */
+document.addEventListener('scroll',e=>{if(e.target&&e.target.id==='adm'){const b=$('#adm .ap-topo');if(b)b.classList.toggle('on',e.target.scrollTop>500)}},{passive:true,capture:true});
 function rota(){const h=decodeURIComponent(location.hash);if(h==='#admin'){S.adm?atualizar():gate()}else if(h.indexOf('#produto-')===0)detalhes(h.slice(9));
  else if(h.indexOf('#marca-')===0){const k=h.slice(7),m=TEMAS[k]?k:(marcasDoCatalogo().find(o=>slug(o.k)===k)||{}).k;if(m!=null&&m!==S.f.marca){S.f.marca=m;rVitrine()}}}
 
