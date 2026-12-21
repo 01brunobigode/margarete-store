@@ -36,6 +36,43 @@
   ],
   "produtos": [
     {
+      "id": "refil-eudora-instance-karite-350ml",
+      "nome": "REFIL EUDORA INSTANCE KARITÉ 350ml",
+      "marca": "Eudora",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "eudora"
+      ],
+      "precoCentavos": 4999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/refil-eudora-instance-karite-350ml-mxxq9zlt.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "kit-eudora-karite",
+      "nome": "KIT EUDORA KARITÉ",
+      "marca": "Eudora",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "eudora"
+      ],
+      "precoCentavos": 10999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/kit-eudora-karite-mxxqa12v.jpg",
+      "emEstoque": true,
+      "destaque": true,
+      "novo": true,
+      "maisVendido": false,
+      "precoAntigoCentavos": 13998
+    },
+    {
       "id": "kit-eudora-instance-morango-irresistivel",
       "nome": "KIT EUDORA INSTANCE MORANGO IRRESISTÍVEL",
       "marca": "Eudora",
