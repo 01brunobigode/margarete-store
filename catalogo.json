@@ -247,28 +247,6 @@
       "precoData": "2026-12-19"
     },
     {
-      "id": "batom-ultramatte-avon",
-      "nome": "Batom Ultramatte Color True FPS 15",
-      "marca": "Avon",
-      "categoria": "Maquiagem",
-      "tags": [
-        "maquiagem",
-        "avon"
-      ],
-      "precoCentavos": 2659,
-      "precoAntigoCentavos": 3799,
-      "precoConfirmado": true,
-      "descricao": "Batom ultramatte com FPS 15, alta cobertura e cor intensa. Consulte as cores disponíveis.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dwd256ce99/produtos/173066.jpg",
-      "emEstoque": true,
-      "destaque": true,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.avon.com.br/p/batom-avon-ultramatte/AVNBRA-173069",
-      "precoFonteNome": "Avon (site oficial)",
-      "precoData": "2026-12-21"
-    },
-    {
       "id": "floratta-red",
       "nome": "Floratta Red Desodorante Colônia 75ml",
       "marca": "O Boticário",
@@ -497,24 +475,6 @@
       "precoFonte": "https://www.belezanaweb.com.br/eudora-siage-hairplastia-mascara-capilar-250g",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
       "precoData": "2026-12-18"
-    },
-    {
-      "id": "eudora-velvet-cristal",
-      "nome": "Eudora Velvet Cristal",
-      "marca": "Eudora",
-      "categoria": "Maquiagem",
-      "tags": [
-        "maquiagem",
-        "eudora"
-      ],
-      "precoCentavos": 5990,
-      "precoConfirmado": false,
-      "descricao": "Batom cremoso com acabamento sofisticado e cor elegante.",
-      "foto": "imagens/sem-foto.svg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false
     },
     {
       "id": "club-6",
