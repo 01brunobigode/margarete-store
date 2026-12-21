@@ -492,7 +492,8 @@ async function gh(path,opt){const tk=LS.get('ghtoken','');opt=opt||{};const r=aw
  if(!r.ok){const e=new Error('GitHub '+r.status);e.status=r.status;throw e}return r.status===204?null:r.json()}
 const b64=s=>{const b=new TextEncoder().encode(s);let x='';for(let i=0;i<b.length;i+=0x8000)x+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));return btoa(x)};
 async function shaDe(path){try{return (await gh('/contents/'+path+'?ref='+RAMO)).sha}catch(e){if(e.status===404)return null;throw e}}
-async function lerSite(){const j=await gh('/contents/catalogo.json?ref='+RAMO);const t=new TextDecoder().decode(Uint8Array.from(atob(String(j.content||'').replace(/\s/g,'')),c=>c.charCodeAt(0)));return JSON.parse(t)}
+async function lerSite(){const j=await gh('/contents/catalogo.json?ref='+RAMO);if(j&&j.content){const t=new TextDecoder().decode(Uint8Array.from(atob(String(j.content).replace(/\s/g,'')),c=>c.charCodeAt(0)));return JSON.parse(t)}
+ /* arquivo grande: o GitHub não manda o conteúdo junto; lê direto do site */const r=await fetch('catalogo.json?v='+Date.now(),{cache:'no-store'});return r.json()}
 async function putArq(path,conteudo64,msg){for(let t=0;t<2;t++){const sha=await shaDe(path);try{return await gh('/contents/'+path,{method:'PUT',body:JSON.stringify(Object.assign({message:msg,content:conteudo64,branch:RAMO},sha?{sha}:{}))})}catch(e){if(e.status!==409||t)throw e}}}
 async function publicarDireto(){const bt=$('#pubauto'),msg=$('#pubmsg'),diz=m=>{if(msg)msg.textContent=m};if(!S.draft||!naoPublicado())return;
  const v=validate(S.draft);if(!v.ok)return toast('Algo no catálogo precisa de ajuste: '+v.erros[0],'err');if(bt)bt.disabled=true;
