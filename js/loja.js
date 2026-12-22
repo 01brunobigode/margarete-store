@@ -36,7 +36,7 @@ function validate(c){const e=[];if(!c||typeof c!=='object'||Array.isArray(c))ret
  if(!Array.isArray(c.produtos)||!c.produtos.length)e.push('Lista de produtos ausente ou vazia.');
  const ids=new Set();(Array.isArray(c.produtos)?c.produtos:[]).forEach((p,i)=>{const r='Produto '+(i+1)+': ';
   if(!p||typeof p!=='object'){e.push(r+'inválido.');return}
-  if(!/^[a-z0-9-]{2,60}$/.test(p.id||''))e.push(r+'id inválido.');else if(ids.has(p.id))e.push(r+'id duplicado ('+p.id+').');ids.add(p.id);
+  if(!/^[a-z0-9-]{2,100}$/.test(p.id||''))e.push(r+'id inválido.');else if(ids.has(p.id))e.push(r+'id duplicado ('+p.id+').');ids.add(p.id);
   if(!String(p.nome||'').trim())e.push(r+'nome vazio.');if(!p.marca)e.push(r+'marca vazia.');if(!p.categoria)e.push(r+'categoria vazia.');
   if(!Number.isInteger(p.precoCentavos)||p.precoCentavos<=0)e.push(r+'preço deve ser um número inteiro de centavos maior que zero.');
   if(p.precoAntigoCentavos!=null&&(!Number.isInteger(p.precoAntigoCentavos)||p.precoAntigoCentavos<=p.precoCentavos))e.push(r+'preço anterior deve ser maior que o atual.');
@@ -368,7 +368,7 @@ function desfazer(k){if(!S.draft)return;const d=S.draft,pub=S.pub;
   if(!o){if(i>=0)d.produtos.splice(i,1)}else if(i>=0)d.produtos[i]=clone(o);else d.produtos.splice(Math.min(pub.produtos.indexOf(o),d.produtos.length),0,clone(o))}
  if(!alteracoes().length){S.draft=null;LS.del('draft');LS.del('base')}else salvarDraft();toast('Alteração desfeita.','ok');atualizar()}
 /* Depois que tudo foi para o site, a lista começa do zero */
-function concluirEnvio(){LS.del('base');const novo=clone(S.draft||S.pub);LS.set('enviado',{em:Date.now(),h:JSON.stringify(novo),cat:novo});S.pub=novo;S.draft=null;LS.del('draft');S.altOk=true;S.altOpen=true;atualizar()}
+function concluirEnvio(){LS.del('base');const novo=clone(S.draft||S.pub);LS.set('enviado',{em:Date.now(),h:JSON.stringify(novo),cat:novo,antes:JSON.stringify(S.pub)});S.pub=novo;S.draft=null;LS.del('draft');S.altOk=true;S.altOpen=true;atualizar()}
 function abrirAlt(){S.altOk=false;S.altOpen=true;const el=$('#altp');if(!el)return;el.innerHTML=altHTML();el.hidden=false;void el.offsetWidth;el.classList.add('on');setTimeout(()=>{const b=el.querySelector('.ap-gv-cab .ap-ib');if(b)b.focus()},60)}
 function fecharAlt(ja){S.altOpen=false;S.altOk=false;const el=$('#altp');if(!el)return;el.classList.remove('on');if(ja)el.hidden=true;else setTimeout(()=>{if(!S.altOpen)el.hidden=true},280)}
 function altHTML(){const A=alteracoes(),tk=LS.get('ghtoken',''),n=A.length;let corpo;
@@ -611,7 +611,8 @@ function rota(){const h=decodeURIComponent(location.hash);if(h==='#admin'){S.adm
 /* ===== 10. INICIALIZAÇÃO ===== */
 /* A DeMillus saiu da loja: tira os produtos dela também das mudanças guardadas no aparelho (com cópia antes) */
 function semDemillus(c){return c&&Array.isArray(c.produtos)&&c.produtos.some(p=>marcaKey(p.marca)==='demillus')}
-(async()=>{S.pub=await carregarPublicado();{const e=LS.get('enviado',null);if(e&&e.cat&&Date.now()-e.em<15*60e3&&JSON.stringify(S.pub)!==e.h&&validate(e.cat).ok)S.pub=e.cat}if(semDemillus(S.pub))S.pub.produtos=S.pub.produtos.filter(p=>marcaKey(p.marca)!=='demillus');
+(async()=>{S.pub=await carregarPublicado();{const e=LS.get('enviado',null);/* Logo depois de enviar, o site pode demorar a mostrar a mudança: usa a cópia enviada só se o site ainda está exatamente como era antes do envio. Se o site já tem algo diferente (envio de outro aparelho), vale o site. */
+ if(e&&e.cat&&e.antes&&Date.now()-e.em<15*60e3&&JSON.stringify(S.pub)===e.antes&&validate(e.cat).ok)S.pub=e.cat}if(semDemillus(S.pub))S.pub.produtos=S.pub.produtos.filter(p=>marcaKey(p.marca)!=='demillus');
  const d=LS.get('draft',null);if(d&&Array.isArray(d.produtos)&&d.config)S.draft=d;else if(d)toast('As mudanças guardadas neste aparelho estavam com defeito e foram ignoradas.','err');
  if(semDemillus(S.draft)){LS.set('backup',{em:new Date().toISOString(),catalogo:clone(S.draft)});S.draft.produtos=S.draft.produtos.filter(p=>marcaKey(p.marca)!=='demillus');LS.set('draft',S.draft)}
  if(S.draft){let base=LS.get('base',null);const e=LS.get('enviado',null);if(!base&&e&&e.h){try{base=JSON.parse(e.h)}catch(x){}}
