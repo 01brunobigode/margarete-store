@@ -23,7 +23,7 @@
       "valor": 10,
       "minimoCentavos": 7599,
       "validade": "2026-12-22",
-      "ativo": false
+      "ativo": true
     }
   ],
   "produtos": [
