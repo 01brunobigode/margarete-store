@@ -18,9 +18,11 @@ Instagram, endereço de retirada e WhatsApp ficam em *Dados da loja*.
 
 ## Visual da loja
 
-- Cores principais: branco e rosa (`#D81B60`), definidas no começo de `css/loja.css`.
-- Cada marca (O Boticário, Natura, Eudora) tem cor, foto, frase e logo próprios em `TEMAS`, no começo de `js/loja.js`. Ao escolher a marca, o site inteiro troca para a cor dela.
-- Fotos do carrossel e dos cartões de marca: fotos gratuitas do Unsplash (licença Unsplash). Logos oficiais: Natura copiado do site de cada marca para `imagens/marcas/`; O Boticário e Eudora carregados do endereço oficial das lojas delas (cdn.gbmedia.com.br).
+- Cores principais: rosa (`#D81B60`), vinho (`#4B1230`) e fundo rosado, definidas no começo de `css/loja.css`.
+- Cada marca (O Boticário, Natura, Eudora) tem cores, frase, logo, cenário (`ceu`) e partículas (`efeito`) próprios em `TEMAS`, no começo de `js/loja.js`. Ao escolher a marca, o site inteiro troca.
+- Produtos no pedestal do topo: `RECORTES` em `js/loja.js`, com as fotos sem fundo em `imagens/recortes/<id>.webp`. Só aparecem os que estão no catálogo e disponíveis.
+- Céus, nuvens e magnólia em `imagens/cenario/`: fotos gratuitas do Unsplash (licença Unsplash). Logos das marcas em `imagens/marcas/`.
+- As animações param sozinhas em aparelhos com "reduzir movimento" ligado.
 
 ## Onde fica cada coisa
 
@@ -29,5 +31,7 @@ Instagram, endereço de retirada e WhatsApp ficam em *Dados da loja*.
 | `catalogo.json` | Produtos, preços, cupons e configurações (o painel gera este arquivo) |
 | `imagens/` | Fotos dos produtos |
 | `css/loja.css` | Visual do site. Cores e fontes ficam nas variáveis no topo do arquivo |
+| `css/vitrine.css` | Visual da vitrine: topo, cenários, arcos, ofertas, rodapé |
+| `js/efeitos.js` | Animações: partículas, cortina entre marcas, movimento dos cartões |
 | `js/loja.js` | Funcionamento da loja, da sacola e do painel |
 | `index.html` | Estrutura da página e textos fixos (topo, faixa de vantagens e rodapé) |
