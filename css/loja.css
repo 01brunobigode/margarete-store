@@ -93,9 +93,9 @@ body.rolou header{box-shadow:0 6px 24px #5a1d3612}
 @media(max-width:900px){.marcas{justify-content:flex-start}}
 .mk{position:relative;flex:none;min-height:44px;padding:0 14px;border:0;background:none;font:600 .86rem var(--f-titulo);color:var(--t);letter-spacing:.01em;transition:color .2s}
 .mk::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:3px;border-radius:3px;background:var(--mc,var(--p));transform:scaleX(0);transition:transform .3s var(--ease)}
-.mk:hover{color:var(--mc,var(--p))}.mk:hover::after,.mk.on::after{transform:scaleX(1)}
+@media (hover:hover){.mk:hover{color:var(--mc,var(--p))}.mk:hover::after{transform:scaleX(1)}.mk.col:hover{color:var(--rosa)}}.mk.on::after{transform:scaleX(1)}
 .mk.on{color:var(--mc,var(--p))}
-.mk.col{color:var(--m)}.mk.col.on,.mk.col:hover{color:var(--rosa)}.mk.col::after{background:var(--rosa)}
+.mk.col{color:var(--m)}.mk.col.on{color:var(--rosa)}.mk.col::after{background:var(--rosa)}
 .mk.col:first-of-type{margin-left:10px;border-left:1px solid var(--l)}
 
 /* ===== CARROSSEL DO TOPO (fotos reais) ===== */
