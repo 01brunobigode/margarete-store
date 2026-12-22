@@ -185,7 +185,7 @@ body.rolou header{box-shadow:0 6px 24px #5a1d3612}
 /* Logos em texto (quando a marca não tem logo em arquivo) */
 .wm{font:600 1.15rem/1 var(--f-titulo);color:var(--mc,var(--t));letter-spacing:.01em}
 .wm-eudora{font:italic 600 1.45rem/1 var(--f-logo);color:#4A154B;letter-spacing:.02em}
-.wm-boticario{color:#006B4E}.wm-avon{color:#E5004B;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.wm-natura{color:#C4500E;text-transform:lowercase}
+.wm-boticario{color:#006B4E}.wm-natura{color:#C4500E;text-transform:lowercase}
 .logo-m{display:block}
 
 /* ===== VITRINE ===== */
@@ -216,7 +216,7 @@ main{padding-bottom:100px}
 .card:hover .img img{transform:scale(1.07)}
 .card .img.nofoto{background:linear-gradient(135deg,var(--pl),#fff)}
 .card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;z-index:2;background:var(--mc,transparent)}
-.card[data-m=boticario]{--mc:#006B4E}.card[data-m=avon]{--mc:#C2004D}.card[data-m=natura]{--mc:#C4500E}.card[data-m=eudora]{--mc:#6B21A8}
+.card[data-m=boticario]{--mc:#006B4E}.card[data-m=natura]{--mc:#C4500E}.card[data-m=eudora]{--mc:#6B21A8}
 .tag{position:absolute;left:10px;top:10px;background:var(--p);color:#fff;border-radius:8px;padding:3px 8px;font-size:.7rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
 .tag.off{left:0;right:0;top:auto;bottom:0;border-radius:0;background:#2a2326cc;text-align:center;padding:6px}
 .selos{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;z-index:1}

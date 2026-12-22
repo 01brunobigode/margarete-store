@@ -24,7 +24,7 @@ const desconto=p=>Math.round((1-p.precoCentavos/p.precoAntigoCentavos)*100);
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'produto';
 const idUnico=(b,l)=>{let id=b,i=2;while(l.some(p=>p.id===id))id=b+'-'+i++;return id};
 /* Chave da marca para cores e banners: "O Boticário" → "boticario" */
-const marcaKey=m=>{const n=norm(m).replace(/[^a-z]/g,'');return n.includes('boticario')?'boticario':n.includes('avon')?'avon':n.includes('natura')?'natura':n.includes('eudora')?'eudora':n.includes('demillus')?'demillus':''};
+const marcaKey=m=>{const n=norm(m).replace(/[^a-z]/g,'');return n.includes('boticario')?'boticario':n.includes('natura')?'natura':n.includes('eudora')?'eudora':n.includes('demillus')?'demillus':''};
 /* Dados de contato com valores padrão (o catálogo pode sobrescrever) */
 const CONTATO_PADRAO={instagram:'margaretesilva553',retirada:{endereco:'Rua Tom Jobim, 36 — Parque Imperial, Barueri - SP',cep:'06462-095'}};
 function contato(cfg){cfg=cfg||{};const r=cfg.retirada||{};return{instagram:String(cfg.instagram||CONTATO_PADRAO.instagram).replace(/^@/,''),retirada:{endereco:r.endereco||CONTATO_PADRAO.retirada.endereco,cep:r.cep||CONTATO_PADRAO.retirada.cep}}}
@@ -97,16 +97,14 @@ function nomeBonito(s){return String(s||'').trim().replace(/\s+/g,' ').split(' '
    foto = foto do banner (Unsplash, uso livre). logo = arquivo do logo (vazio = nome escrito). */
 const TEMAS={
  '':{nome:'Margarete Store',p:'#D81B60',pd:'#AD1457',pl:'#FDEEF4',foto:'photo-1728727217834-b190862837a3',
-  olho:'O Boticário · Avon · Natura · Eudora',sub:'Perfumaria e cuidados das marcas que você ama, com pronta entrega e pedido rápido pelo WhatsApp.'},
+  olho:'O Boticário · Natura · Eudora',sub:'Perfumaria e cuidados das marcas que você ama, com pronta entrega e pedido rápido pelo WhatsApp.'},
  boticario:{nome:'O Boticário',p:'#006B4E',pd:'#00523b',pl:'#E6F4EF',logo:'imagens/marcas/boticario.svg',foto:'photo-1787676889408-9358de660187',
   titulo:'Perfumes que contam histórias',sub:'Fragrâncias icônicas, cuidados para o corpo e presentes que encantam.'},
- avon:{nome:'Avon',p:'#C2004D',pd:'#9e003f',pl:'#FDE7F0',logo:'imagens/marcas/avon.svg',foto:'photo-1728727217834-b190862837a3',
-  titulo:'Ousadia e preço bom',sub:'Perfumes e cuidados para brilhar no dia a dia.'},
  natura:{nome:'Natura',p:'#C4500E',pd:'#a3420b',pl:'#FFF0E6',logo:'imagens/marcas/natura.svg',foto:'photo-1767449417782-74cf02ab66c5',
   titulo:'Beleza que vem da natureza',sub:'Hidratantes, perfumes e cuidados com ingredientes da biodiversidade brasileira.'},
  eudora:{nome:'Eudora',p:'#6B21A8',pd:'#4A154B',pl:'#F3EBF8',logo:'imagens/marcas/eudora.svg',foto:'photo-1766187428430-51943ba66bcd',
   titulo:'Sofisticação em cada detalhe',sub:'Perfumes marcantes e o tratamento capilar Siàge.'}};
-const MARCAS=['boticario','avon','natura','eudora'];
+const MARCAS=['boticario','natura','eudora'];
 const tema=k=>TEMAS[k]||TEMAS[''];
 const nomeMarca=m=>{const k=marcaKey(m);return k&&TEMAS[k]?TEMAS[k].nome:m};
 /* Fotos dos banners guardadas no próprio site (imagens/banners) */
