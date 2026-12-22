@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-21",
+  "atualizadoEm": "2026-12-22",
   "config": {
     "loja": "Margarete Store",
     "whatsapp": "5511976173954",
@@ -18,19 +18,11 @@
   },
   "cupons": [
     {
-      "codigo": "PRIMEIRA10",
+      "codigo": "T3ST3",
       "tipo": "percentual",
       "valor": 10,
-      "minimoCentavos": 0,
-      "validade": "2027-12-31",
-      "ativo": false
-    },
-    {
-      "codigo": "MARGARETE5",
-      "tipo": "fixo",
-      "valor": 500,
-      "minimoCentavos": 5000,
-      "validade": "2027-12-31",
+      "minimoCentavos": 7599,
+      "validade": "2026-12-22",
       "ativo": false
     }
   ],
@@ -786,7 +778,7 @@
       "precoConfirmado": false,
       "descricao": "Base de alta cobertura com acabamento uniforme e longa duração.",
       "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-avon-br-storefront-catalog/default/dw22fbb19b/800/155670_1.jpg?sw=600&q=80",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
