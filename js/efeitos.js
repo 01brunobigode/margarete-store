@@ -82,9 +82,9 @@ document.addEventListener('pointermove',e=>{if(!fino.matches||calmo.matches)retu
 document.addEventListener('pointerleave',solta);
 
 /* ===== FOTOS: fundo branco some no cartão, foto com cenário preenche o cartão ===== */
-const provaC=document.createElement('canvas');provaC.width=provaC.height=16;const prova=provaC.getContext('2d',{willReadFrequently:true});
-function fundoBranco(im){if(/sem-foto\.svg/.test(im.src))return true;prova.fillStyle='#fff';prova.fillRect(0,0,16,16);prova.drawImage(im,0,0,16,16);
- const d=prova.getImageData(0,0,16,16).data;let claros=0,n=0;for(let i=0;i<16;i++)[[i,0],[0,i],[15,i]].forEach(([x,y])=>{const k=(y*16+x)*4;n++;if(Math.min(d[k],d[k+1],d[k+2])>=247)claros++});return claros/n>.9}
+const provaC=document.createElement('canvas');provaC.width=provaC.height=64;const prova=provaC.getContext('2d',{willReadFrequently:true});
+function fundoBranco(im){if(/sem-foto\.svg/.test(im.src))return true;/* olha só a beirada fina: produto que chega perto da borda ainda é foto de fundo branco */prova.fillStyle='#fff';prova.fillRect(0,0,64,64);prova.drawImage(im,0,0,64,64);
+ const d=prova.getImageData(0,0,64,64).data;let claros=0,n=0;for(let i=0;i<64;i++)[[i,0],[0,i],[63,i]].forEach(([x,y])=>{const k=(y*64+x)*4;n++;if(Math.min(d[k],d[k+1],d[k+2])>=247)claros++});return claros/n>.6}
 const marcaFoto=(f,b)=>{f.classList.toggle('f-branco',b);f.classList.toggle('f-cena',!b)};
 document.addEventListener('load',e=>{const im=e.target,f=im.tagName==='IMG'&&im.closest('.foto');if(!f)return;
  /* As fotos dos sites das marcas têm fundo branco e não deixam ler os pixels */
