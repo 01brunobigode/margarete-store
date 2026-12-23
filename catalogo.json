@@ -762,7 +762,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21670,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Cereja e Avelã.",
       "foto": "imagens/produtos/kit-tododia-cereja-e-avela-sabonete-creme-body-splash.jpg",
@@ -773,7 +773,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-tododia/NATBRA-208146",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-208146_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-208146_1.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 21670
     },
     {
       "id": "kit-tododia-cereja-negra-e-praline-sabonete-creme-body-splash",
@@ -786,7 +787,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21070,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Cereja Negra e Praliné.",
       "foto": "imagens/produtos/kit-tododia-cereja-negra-e-praline-sabonete-creme-body-splash.jpg",
@@ -797,7 +798,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-tododia/NATBRA-265103",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-265103_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-265103_1.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 21070
     },
     {
       "id": "kit-tododia-pistache-em-creme-sabonete-creme-body-splash",
@@ -810,7 +812,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21070,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Pistache em Creme.",
       "foto": "imagens/produtos/kit-tododia-pistache-em-creme-sabonete-creme-body-splash.jpg",
@@ -820,7 +822,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/tododia",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 21070
     },
     {
       "id": "kit-tododia-macadamia-sabonete-creme-body-splash",
@@ -833,7 +836,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21170,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Macadâmia.",
       "foto": "imagens/produtos/kit-tododia-macadamia-sabonete-creme-body-splash.jpg",
@@ -843,7 +846,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/tododia",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 21170
     },
     {
       "id": "kit-tododia-flor-de-pera-e-melissa-sabonete-creme-body-splash",
@@ -879,7 +883,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21070,
+      "precoCentavos": 15999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Jambo Rosa e Flor de Caju.",
       "foto": "imagens/produtos/kit-tododia-jambo-rosa-e-flor-de-caju-sabonete-creme-body-splash.jpg",
@@ -889,7 +893,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/tododia",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 21070
     },
     {
       "id": "kit-tododia-morango-e-baunilha-dourada-sabonete-creme-body-splash",
@@ -902,7 +907,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21070,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Morango e Baunilha Dourada.",
       "foto": "imagens/produtos/kit-tododia-morango-e-baunilha-dourada-sabonete-creme-body-splash.jpg",
@@ -912,11 +917,12 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/tododia",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 21070
     },
     {
       "id": "kit-mamae-e-bebe-colonia-50ml-lencos",
-      "nome": "Kit Mamãe e Bebê: Água de Colônia 50ml + Lenços Umedecidos 16 un.",
+      "nome": "Kit Mamãe e Bebê:sabonete Líquido 50ml + Lenços Umedecidos 16 Un.",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
@@ -926,16 +932,16 @@
         "kit"
       ],
       "precoCentavos": 6600,
+      "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
+      "precoFonte": "https://www.natura.com.br/c/mamae-e-bebe",
+      "precoData": "2026-12-23",
       "precoConfirmado": true,
       "descricao": "Água de colônia miniatura 50ml e lenços umedecidos com 16 unidades Natura Mamãe e Bebê.",
       "foto": "imagens/produtos/kit-mamae-e-bebe-colonia-50ml-lencos.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/c/mamae-e-bebe",
-      "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "maisVendido": false
     },
     {
       "id": "kit-mamae-e-bebe-colonia-flor-de-laranjeira-sabonete-saboneteira",
@@ -948,7 +954,7 @@
         "infantil",
         "kit"
       ],
-      "precoCentavos": 13580,
+      "precoCentavos": 10999,
       "precoConfirmado": true,
       "descricao": "Água de colônia Flor de Laranjeira 100ml e sabonete em barra 100g com saboneteira Natura Mamãe e Bebê.",
       "foto": "imagens/produtos/kit-mamae-e-bebe-colonia-flor-de-laranjeira-sabonete-saboneteira.jpg",
@@ -958,7 +964,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/mamae-e-bebe",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 13580
     },
     {
       "id": "kit-mamae-e-bebe-sabonete-liquido-200ml-colonia-100ml",
@@ -994,7 +1001,7 @@
         "infantil",
         "kit"
       ],
-      "precoCentavos": 17680,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Loção hidratante 200ml e água de colônia 100ml Natura Mamãe e Bebê.",
       "foto": "imagens/produtos/kit-mamae-e-bebe-hidratante-200ml-colonia-100ml.jpg",
@@ -1004,7 +1011,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/mamae-e-bebe",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17680
     },
     {
       "id": "hadiya-eau-de-parfum-75ml",
@@ -2729,7 +2737,7 @@
         "natura",
         "infantil"
       ],
-      "precoCentavos": 8480,
+      "precoCentavos": 6999,
       "precoConfirmado": true,
       "descricao": "Kit infantil Natura Naturé para cabelos cacheados e crespos, com shampoo 250ml e condicionador 250ml.",
       "foto": "imagens/produtos/kit-nature-cacheados-e-crespos-shampoo-condicionador.jpg",
@@ -2740,7 +2748,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-natura-nature-shampoo-e-condicionador-cabelos-cacheados-e-crespos-2-produtos-de-250-ml/NATBRA-281321",
       "precoFonteNome": "Natura (preço cheio do kit)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-281321_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-281321_1.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 8480
     },
     {
       "id": "kit-nature-revitalizante-shampoo-condicionador",
@@ -2752,7 +2761,7 @@
         "natura",
         "infantil"
       ],
-      "precoCentavos": 8480,
+      "precoCentavos": 6999,
       "precoConfirmado": true,
       "descricao": "Kit infantil Natura Naturé para o cabelo depois do sol, da praia e da piscina, com shampoo revitalizante 250ml e condicionador restaurador 250ml. Para todos os tipos de cabelo.",
       "foto": "imagens/produtos/kit-nature-revitalizante-shampoo-condicionador.jpg",
@@ -2763,7 +2772,8 @@
       "precoFonte": "https://www.natura.com.br/p/condicionador-restaurador-nature-250-ml/NATBRA-166873",
       "precoFonteNome": "Natura (soma dos dois produtos)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-166872_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-166872_1.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 8480
     },
     {
       "id": "nature-shampoo-cacheados-e-crespos-250ml",
@@ -5282,7 +5292,7 @@
       "precoConfirmado": true,
       "descricao": "Sabonetes em barra infantis Naturé, caixa com 3 unidades.",
       "foto": "imagens/produtos/nature-sabonetes-em-barra-3-unidades.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
