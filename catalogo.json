@@ -79,7 +79,7 @@
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 18490,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Refil do Malbec Desodorante Colônia tradicional, 100ml.",
       "foto": "imagens/produtos/malbec-refil-desodorante-colonia-100ml.jpg",
@@ -90,7 +90,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/refil-malbec-desodorante-colonia-100ml",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1200,f_jpg,q_92/v1/imagens/product/Z84705/39bee8f5-335e-4f9d-a1e0-dcd8e554ba2c-bot-84705-malbec-desodorante-colonia-refil-01.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1200,f_jpg,q_92/v1/imagens/product/Z84705/39bee8f5-335e-4f9d-a1e0-dcd8e554ba2c-bot-84705-malbec-desodorante-colonia-refil-01.jpg",
+      "precoAntigoCentavos": 18490
     },
     {
       "id": "malbec-facial-serum-antioleosidade-30ml",
@@ -101,7 +102,7 @@
         "corpo & banho",
         "o boticario"
       ],
-      "precoCentavos": 14990,
+      "precoCentavos": 9999,
       "precoConfirmado": true,
       "descricao": "Sérum facial antioleosidade Malbec Facial, 30ml.",
       "foto": "imagens/produtos/malbec-facial-serum-antioleosidade-30ml.jpg",
@@ -112,7 +113,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/serum-antioleosidade-malbec-facial-30ml/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1200,f_jpg,q_92/v1/imagens/product/B56687/a5962ac4-0c22-457f-b7f8-962e25580750-bot-56687-malbec-facial-serum-frontal-01.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1200,f_jpg,q_92/v1/imagens/product/B56687/a5962ac4-0c22-457f-b7f8-962e25580750-bot-56687-malbec-facial-serum-frontal-01.jpg",
+      "precoAntigoCentavos": 14990
     },
     {
       "id": "next-toy-story-rodeio-do-xerife-colonia-infantil-75ml",
@@ -149,7 +151,7 @@
       "precoConfirmado": true,
       "descricao": "Liz D'essence Desodorante Colônia, 100ml.",
       "foto": "imagens/produtos/liz-d-essence-desodorante-colonia-100ml.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
@@ -257,7 +259,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 10780,
+      "precoCentavos": 9999,
       "precoConfirmado": true,
       "descricao": "Loção Hidratante Corporal 200ml e Antitranspirante Aerossol 75g/125ml Malbec.",
       "foto": "imagens/produtos/kit-malbec-locao-antitranspirante.jpg",
@@ -267,7 +269,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.boticario.com.br/produto/desodorante-antitranspirante-malbec-aerossol-125ml/",
       "precoFonteNome": "O Boticário (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 10780
     },
     {
       "id": "kit-lily-creme-acetinado-l-eau-de-lily",
@@ -279,7 +282,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 37980,
+      "precoCentavos": 34999,
       "precoConfirmado": true,
       "descricao": "Creme Acetinado Corporal Lily 250g e L'eau de Lily Desodorante Colônia 75ml.",
       "foto": "imagens/produtos/kit-lily-creme-acetinado-l-eau-de-lily.jpg",
@@ -290,7 +293,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/combo-leau-de-lily-desodorante-colonia-75ml-creme-acetinado-corporal-250g/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1200,f_jpg,q_92/v1/imagens/product/B2024071018/5d76ce8a-55e4-4667-bc41-71ddf09a148a-bot-2024071018.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1200,f_jpg,q_92/v1/imagens/product/B2024071018/5d76ce8a-55e4-4667-bc41-71ddf09a148a-bot-2024071018.jpg",
+      "precoAntigoCentavos": 37980
     },
     {
       "id": "kit-presente-natal-lily-acetinados-2-itens",
@@ -306,7 +310,7 @@
       "precoConfirmado": true,
       "descricao": "Óleo acetinado 150ml e creme acetinado 250g Lily, na caixa de presente de Natal.",
       "foto": "imagens/produtos/kit-presente-natal-lily-acetinados-2-itens.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
@@ -363,7 +367,7 @@
     },
     {
       "id": "tododia-amora-e-flor-de-pessego-sabonete-em-barra-5-un",
-      "nome": "Tododia Amora e Flor de Pêssego Sabonete em Barra 5 unidades",
+      "nome": "Tododia Amora e Flor de Pêssego Sabonete Em Barra 5 Unidades",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
@@ -372,17 +376,16 @@
         "tododia"
       ],
       "precoCentavos": 3690,
+      "precoFonteNome": "Natura (site oficial)",
+      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-181138",
+      "precoData": "2026-12-23",
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra puro vegetal de 90g, Natura Tododia Amora e Flor de Pêssego.",
       "foto": "imagens/produtos/tododia-amora-e-flor-de-pessego-sabonete-em-barra-5-un.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-181138",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-181138_1.jpg?sw=1000&q=90"
+      "maisVendido": false
     },
     {
       "id": "tododia-noz-peca-e-cacau-sabonete-em-barra-5-un",
