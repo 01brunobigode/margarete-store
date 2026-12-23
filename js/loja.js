@@ -168,7 +168,7 @@ function selos(p){const s=[];if(emPromo(p))s.push('<span class="selo promo">-'+d
 function card(p,i){const f=S.favs.includes(p.id),sf=safeFoto(p.foto)===SEMFOTO,k=marcaKey(p.marca);
  return '<article class="card rv" style="--d:'+((i||0)%4)*70+'ms" data-m="'+(k||'outra')+'"><button class="img foto'+(sf?' nofoto':'')+'" data-act="det" data-id="'+p.id+'" aria-label="Ver detalhes de '+esc(p.nome)+'">'+imgTag(p,300)+selos(p)+(!p.emEstoque?'<span class="tag off">Esgotado</span>':'')+'</button>'
  +'<button class="fav" data-act="fav" data-id="'+p.id+'" aria-pressed="'+f+'" aria-label="Favoritar '+esc(p.nome)+'">'+(f?'♥':'♡')+'</button>'
- +'<div class="info"><small>'+esc(nomeMarca(p.marca))+'</small><h3>'+esc(p.nome)+'</h3>'+precoHTML(p)+botao(p)+'<button class="lnk shr" data-act="sharewa" data-id="'+p.id+'">'+ICO.wa+' Indicar</button></div></article>'}
+ +'<div class="info"><small>'+esc(nomeMarca(p.marca))+'</small><h3 data-act="det" data-id="'+p.id+'">'+esc(p.nome)+'</h3>'+precoHTML(p)+botao(p)+'<button class="lnk shr" data-act="sharewa" data-id="'+p.id+'">'+ICO.wa+' Indicar</button></div></article>'}
 function marcasDoCatalogo(){const c=cat(),out=MARCAS.map(k=>({k,nome:TEMAS[k].nome}));c.produtos.forEach(p=>{if(!marcaKey(p.marca)&&!out.some(o=>o.k===p.marca))out.push({k:p.marca,nome:p.marca})});return out}
 function rMarcas(){const f=S.f,ms=marcasDoCatalogo(),todos=[{k:'',nome:'Início'}].concat(ms);
  $('#marcas').innerHTML=todos.map(o=>'<button class="mk'+(f.marca===o.k&&!f.col?' on':'')+'" data-act="marca" data-v="'+esc(o.k)+'" style="--mc:'+tema(TEMAS[o.k]?o.k:'').p+'"'+(f.marca===o.k?' aria-current="true"':'')+'>'+esc(o.nome)+'</button>').join('')
@@ -211,7 +211,7 @@ function rMarcasGrid(){const c=cat(),el=$('#marcasgrid');el.hidden=!!S.f.marca;i
   return '<button class="portal rv cena-'+t.ceu+'" style="--mc:'+t.p+';--mce:'+t.pe+';--d:'+i*110+'ms" data-act="marca" data-v="'+k+'" aria-label="Entrar em '+esc(t.nome)+', '+n+(n===1?' produto':' produtos')+'"><span class="portal-arco"><img class="portal-ceu" src="imagens/cenario/'+t.ceu+'-900.webp" alt="" loading="lazy"><img class="nuvens" src="imagens/cenario/nuvens.webp" alt="" loading="lazy">'+(x?'<img class="portal-prod" src="'+recorte(x.p)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</span><span class="portal-placa">'+logoHTML(k)+'</span><span class="portal-tx">'+n+(n===1?' produto':' produtos')+' <span class="seta" aria-hidden="true">→</span></span></button>'}).join('')}
 /* Vitrine escura de ofertas */
 function rOfertas(){const l=cat().produtos.filter(p=>daMarca(p)&&emPromo(p)&&p.emEstoque).sort((a,b)=>desconto(b)-desconto(a)).slice(0,12);$('#ofertas').hidden=!l.length;
- $('#oftrilho').innerHTML=l.map((p,i)=>'<article class="of rv" style="--d:'+Math.min(i,4)*90+'ms"><button class="of-foto foto img" data-act="det" data-id="'+p.id+'" aria-label="Ver detalhes de '+esc(p.nome)+'">'+imgTag(p,220)+'</button><span class="of-sel">-'+desconto(p)+'%</span><small>'+esc(nomeMarca(p.marca))+'</small><h3>'+esc(p.nome)+'</h3><div class="of-pe">'+precoHTML(p)+'<button class="of-mais" data-act="add" data-id="'+p.id+'" aria-label="Adicionar '+esc(p.nome)+' à sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></div></article>').join('');$('#oftrilho').scrollLeft=0}
+ $('#oftrilho').innerHTML=l.map((p,i)=>'<article class="of rv" style="--d:'+Math.min(i,4)*90+'ms"><button class="of-foto foto img" data-act="det" data-id="'+p.id+'" aria-label="Ver detalhes de '+esc(p.nome)+'">'+imgTag(p,220)+'</button><span class="of-sel">-'+desconto(p)+'%</span><small>'+esc(nomeMarca(p.marca))+'</small><h3 data-act="det" data-id="'+p.id+'">'+esc(p.nome)+'</h3><div class="of-pe">'+precoHTML(p)+'<button class="of-mais" data-act="add" data-id="'+p.id+'" aria-label="Adicionar '+esc(p.nome)+' à sacola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></div></article>').join('');$('#oftrilho').scrollLeft=0}
 /* Produto que flutua no meio do "Como funciona" */
 function rComo(){const x=noPedestal(TEMAS[S.f.marca]?S.f.marca:'boticario')[0],el=$('#como-prod');el.innerHTML=x?'<img src="'+recorte(x.p)+'" alt="" loading="lazy" onerror="this.remove()">':''}
 function rFiltros(){const c=cat(),f=S.f,cs=[...new Set(c.produtos.filter(daMarca).map(p=>p.categoria))].sort();
@@ -229,15 +229,15 @@ const POR_VEZ=24;let gradeN=POR_VEZ,gradeF='';
 function limite(){const f=JSON.stringify(S.f);if(f!==gradeF){gradeF=f;gradeN=POR_VEZ}return gradeN}
 function rVerMais(total){const el=$('#vermais'),falta=total-gradeN;el.hidden=falta<=0;if(falta>0)el.querySelector('button').textContent='Mostrar mais '+Math.min(POR_VEZ,falta)+(Math.min(POR_VEZ,falta)===1?' produto':' produtos')}
 function verMais(){const l=filtrados(),de=gradeN;gradeN+=POR_VEZ;$('#grade').insertAdjacentHTML('beforeend',l.slice(de,gradeN).map(card).join(''));rVerMais(l.length);revelar();const n=$('#grade').children[de];if(n)n.querySelector('button').focus({preventScroll:true})}
-function rLoja(){const c=cat();document.title=c.config.loja+' | Cosméticos e Beleza';
+function rLoja(){const c=cat();tituloPagina();
  const w=waLink();$('#wa').href=w;document.querySelectorAll('[data-wa]').forEach(a=>a.href=w);const h=LS.get('wahide',false);$('#waw').hidden=h;$('#bwa').hidden=!h;
  const l=filtrados(),k=S.f.marca,col=COLECOES.find(x=>x.k===S.f.col);$('#ptitulo').textContent=(col?col.nome:k?'Produtos '+(TEMAS[k]?TEMAS[k].nome:k):'Nossos produtos')+(col&&k?' · '+(TEMAS[k]?TEMAS[k].nome:k):'');
  $('#cont').textContent=l.length+(l.length===1?' produto':' produtos');$('#grade').innerHTML=l.length?l.slice(0,limite()).map(card).join(''):'<div class="vazio"><p><b>Nenhum produto encontrado.</b></p><p class="hint">Tente outra busca ou limpe os filtros. Se não achar o que procura, chame a gente no WhatsApp.</p><div class="acts"><button class="btn alt" data-act="limpar">Limpar filtros</button><button class="btn wa" data-act="irwa">Perguntar no WhatsApp</button></div></div>';
  rVerMais(l.length);$('#nfav').textContent=S.favs.length;$('#nfav').hidden=!S.favs.length;document.querySelector('[data-act=favs]').classList.toggle('on',S.f.fav);rHub();revelar()}
 function rVitrine(){aplicarTema(TEMAS[S.f.marca]?S.f.marca:'');rMarcas();rHero();rColecoes();rMarcasGrid();rOfertas();rComo();rFiltros();rLoja();rContato()}
-function escolherMarca(k,rolar){const mudou=k!==S.f.marca;S.f.marca=k;S.f.cat='';S.f.col='';fecharPainel('menu');const troca=()=>{if(location.hash!=='#admin')trocaEndereco(k?'#marca-'+(TEMAS[k]?k:slug(k)):location.pathname);rVitrine();if(rolar)scrollTo({top:0,behavior:'instant'})};
+function escolherMarca(k,rolar){const mudou=k!==S.f.marca||!!S.ficha;S.f.marca=k;S.f.cat='';S.f.col='';fecharPainel('menu');const troca=()=>{fecharProduto();if(location.hash!=='#admin')trocaEndereco(k?'#marca-'+(TEMAS[k]?k:slug(k)):location.pathname);rVitrine();if(rolar)scrollTo({top:0,behavior:'instant'})};
  if(rolar&&mudou&&window.Efeitos)Efeitos.cortina(tema(k),k&&TEMAS[k]?logoHTML(k):'',troca);else troca()}
-function escolherColecao(k){S.f.col=S.f.col===k?'':k;rMarcas();rFiltros();rLoja();$('#produtos').scrollIntoView({behavior:'smooth'})}
+function escolherColecao(k){sairDoProduto();S.f.col=S.f.col===k?'':k;rMarcas();rFiltros();rLoja();$('#produtos').scrollIntoView({behavior:'smooth'})}
 /* Animação de entrada: os elementos aparecem suavemente ao rolar a página */
 let obs=null;function revelar(){const els=document.querySelectorAll('.rv:not(.vis)');if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('vis'));return}
  if(!obs)obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target)}}),{rootMargin:'0px 0px -40px 0px'});els.forEach(e=>obs.observe(e))}
@@ -246,13 +246,69 @@ function voar(img){if(!img||matchMedia('(prefers-reduced-motion: reduce)').match
  const c=img.cloneNode();c.className='voa';c.removeAttribute('loading');Object.assign(c.style,{left:a.left+'px',top:a.top+'px',width:a.width+'px',height:a.height+'px'});document.body.appendChild(c);
  const dx=b.left+b.width/2-(a.left+a.width/2),dy=b.top+b.height/2-(a.top+a.height/2);
  const an=c.animate([{transform:'translate(0,0) scale(1)',opacity:1,borderRadius:'12px'},{transform:'translate('+dx*.5+'px,'+(dy*.5-80)+'px) scale(.55)',opacity:.95,offset:.55},{transform:'translate('+dx+'px,'+dy+'px) scale(.12)',opacity:.3,borderRadius:'50%'}],{duration:750,easing:'cubic-bezier(.5,0,.3,1)'});an.onfinish=()=>c.remove()}
-function detalhes(id){const p=cat().produtos.find(x=>x.id===id);if(!p)return;
- openModal('<div class="det"><div class="dimg img'+(safeFoto(p.foto)===SEMFOTO?' nofoto':'')+'">'+imgTag(p,340)+selos(p)+'</div><div class="dtx"><p class="dmarca">'+esc(nomeMarca(p.marca))+' · '+esc(p.categoria)+'</p><h2>'+esc(p.nome)+'</h2>'+precoHTML(p)+(emPromo(p)?'<p class="hint">Economia de '+brl(p.precoAntigoCentavos-p.precoCentavos)+' ('+desconto(p)+'% de desconto)</p>':'')+(!p.precoConfirmado?'<p class="hint">Valor sujeito a confirmação pela loja.</p>':'')+'<p class="hint">'+(p.emEstoque?'✓ Disponível para pronta entrega':'Esgotado no momento')+'</p><p>'+esc(p.descricao)+'</p><div class="acts">'+botao(p)+'</div><div class="acts"><button class="btn alt" data-act="fav" data-id="'+p.id+'">'+(S.favs.includes(p.id)?'♥ Favoritado':'♡ Favoritar')+'</button><button class="btn alt" data-act="sharewa" data-id="'+p.id+'">'+ICO.wa+' Indicar no WhatsApp</button><button class="btn alt" data-act="share" data-id="'+p.id+'">Compartilhar link</button></div></div></div>',p.nome)}
-function adicionar(id,b){const p=cat().produtos.find(x=>x.id===id);if(!p)return;if(!p.emEstoque)return toast('Produto esgotado.','err');if(!p.precoConfirmado)return toast('Preço a confirmar: consulte pelo WhatsApp.','err');
- const it=S.cart.find(i=>i.id===id);if(it){if(it.qtd>=99)return toast('Quantidade máxima atingida.','err');it.qtd++}else S.cart.push({id,qtd:1});S.num=null;S.enviado=false;LS.set('cart',S.cart);
- const im=b&&(b.closest('.card,.det,.of')||document).querySelector('.img img,.dimg img');rHub();voar(im);if(b&&window.Efeitos)Efeitos.estouro(b);
+/* ----- PÁGINA DO PRODUTO -----
+   Abre dentro da própria loja, no endereço #produto-<id> (o botão voltar do celular funciona).
+   Nome, preço, foto e descrição curta vêm do catalogo.json (painel). Os textos longos, a ficha e as
+   fotos extras vêm do detalhes.json, que o painel não altera. Produto sem detalhes também abre. */
+let DETALHES={},homeY=0;
+async function carregarDetalhes(){try{const r=await fetch('detalhes.json',{cache:'no-cache'});if(!r.ok)throw 0;DETALHES=(await r.json()).produtos||{};if(S.ficha)rFicha()}catch(e){DETALHES={}}}
+const acharProduto=id=>cat().produtos.find(x=>x.id===id);
+const volumeDoNome=n=>{const m=String(n).match(/(\d+(?:[.,]\d+)?)\s?(ml|g|kg)\b/gi);return m&&m.length===1?m[0].replace(/\s?([a-z]+)$/i,' $1').toLowerCase():''};
+function tituloPagina(){const p=S.ficha&&acharProduto(S.ficha),l=cat().config.loja;document.title=p?p.nome+' | '+l:l+' | Cosméticos e Beleza'}
+function abrirProduto(id){if(!acharProduto(id))return;if(S.ficha===id)return scrollTo({top:0,behavior:'smooth'});
+ if(!S.ficha)homeY=scrollY;try{history.scrollRestoration='manual';history.pushState({ms:1},'','#produto-'+id)}catch(e){}mostrarProduto(id)}
+function mostrarProduto(id){if(!acharProduto(id)){fecharProduto();trocaEndereco(enderecoVitrine());toast('Este produto não está mais na loja.','err');return}
+ S.ficha=id;S.fotoN=0;S.qtdF=1;document.body.classList.add('na-ficha');$('#ficha').hidden=false;rFicha();scrollTo({top:0,behavior:'instant'});const t=$('#ficha h1');if(t)t.focus({preventScroll:true})}
+/* volta = true devolve a pessoa ao ponto da vitrine em que ela estava */
+function fecharProduto(volta){if(!S.ficha)return;const id=S.ficha;S.ficha=null;document.body.classList.remove('na-ficha');$('#ficha').hidden=true;$('#ficha').innerHTML='';aplicarTema(TEMAS[S.f.marca]?S.f.marca:'');tituloPagina();
+ if(volta){scrollTo({top:homeY,behavior:'instant'});const b=document.querySelector('#grade [data-act=det][data-id="'+id+'"]');if(b)b.focus({preventScroll:true})}}
+const enderecoVitrine=()=>{const k=S.f.marca;return k?'#marca-'+(TEMAS[k]?k:slug(k)):location.pathname+location.search};
+/* Sai do produto para a vitrine sem voltar no histórico (busca, favoritos, menu) */
+function sairDoProduto(){if(!S.ficha)return;fecharProduto();trocaEndereco(enderecoVitrine())}
+function voltarDoProduto(){if(history.state&&history.state.ms)history.back();else{sairDoProduto();scrollTo({top:0,behavior:'instant'})}}
+function verCategoria(k,c){fecharProduto();S.f=Object.assign(S.f,{marca:k,cat:c,col:'',q:'',fav:false,promo:false,est:false});$('#q').value='';trocaEndereco(enderecoVitrine());rVitrine();$('#produtos').scrollIntoView({behavior:'instant'})}
+/* Produtos parecidos: primeiro a mesma linha (nome começa igual), depois a mesma categoria e marca */
+function parecidos(p){const lin=norm(p.nome).split(' ').filter(w=>!['kit','eudora','presente','creme','locao'].includes(w))[0],pts=x=>(norm(x.nome).split(' ').includes(lin)?4:0)+(x.categoria===p.categoria?2:0)+(marcaKey(x.marca)===marcaKey(p.marca)?1:0);
+ return cat().produtos.filter(x=>x.id!==p.id&&x.emEstoque&&pts(x)>=3).sort((a,b)=>pts(b)-pts(a)).slice(0,8)}
+function fichaTecnica(p,d){const l=[['Marca',nomeMarca(p.marca)],['Tipo',p.categoria],['Tamanho',d.tamanho||volumeDoNome(p.nome)],['Família olfativa',d.familia],['Notas',d.notas],['Indicado para',d.para],['Idade',d.idade],['Ocasião',d.ocasiao],['Ingredientes de destaque',d.ativos],['Vegano',d.vegano?'Sim':'']];
+ return l.filter(x=>x[1]).map(x=>'<div><dt>'+x[0]+'</dt><dd>'+esc(x[1])+'</dd></div>').join('')}
+function rFicha(){const p=acharProduto(S.ficha);if(!p){sairDoProduto();return}
+ const d=DETALHES[p.id]||{},k=marcaKey(p.marca),fotos=[p.foto].concat(d.fotos||[]).map(safeFoto).filter((f,i)=>i===0||f!==SEMFOTO),fav=S.favs.includes(p.id),compra=p.emEstoque&&p.precoConfirmado,longa=d.sobre||p.descricao,piramide=[['Saída','a primeira impressão',d.topo],['Corpo','o coração do perfume',d.corpo],['Fundo','o que fica na pele',d.fundo]].filter(x=>x[2]),par=parecidos(p);
+ S.fotoN=Math.min(S.fotoN||0,fotos.length-1);aplicarTema(TEMAS[k]?k:'');
+ const bloco=(t,h)=>h?'<section class="fi-bloco"><h2>'+t+'</h2>'+h+'</section>':'';
+ $('#ficha').innerHTML='<div class="wrap"><nav class="fi-trilha" aria-label="Você está em"><button class="fi-voltar" data-act="voltarprod"><span aria-hidden="true">←</span> Voltar</button><span class="fi-mig"><button data-act="marca" data-v="'+esc(k||p.marca)+'">'+esc(nomeMarca(p.marca))+'</button><i aria-hidden="true">›</i><button data-act="vercat" data-m="'+esc(k||p.marca)+'" data-v="'+esc(p.categoria)+'">'+esc(p.categoria)+'</button></span></nav>'
+ +'<div class="fi-topo"><div class="fi-gal"><div class="fi-palco"><button class="fi-foto foto img'+(fotos[0]===SEMFOTO?' nofoto':'')+'" data-act="zoom" aria-label="Ampliar a foto">'+fotoFicha(p,fotos[S.fotoN])+'</button>'+selos(p)
+ +'<button class="fav" data-act="fav" data-id="'+p.id+'" aria-pressed="'+fav+'" aria-label="Favoritar '+esc(p.nome)+'">'+(fav?'♥':'♡')+'</button>'+(fotos.length>1?'<span class="fi-conta" aria-hidden="true">'+(S.fotoN+1)+' / '+fotos.length+'</span>':'')+'</div>'
+ +(fotos.length>1?'<div class="fi-minis" role="group" aria-label="Fotos do produto">'+fotos.map((f,i)=>'<button data-act="fifoto" data-v="'+i+'" aria-label="Foto '+(i+1)+' de '+fotos.length+'" aria-pressed="'+(i===S.fotoN)+'"><img src="'+esc(miniFoto(f))+'" alt="" width="64" height="64" onerror="this.parentNode.remove()"></button>').join('')+'</div>':'')+'</div>'
+ +'<div class="fi-compra"><p class="fi-marca">'+esc(nomeMarca(p.marca))+'</p><h1 tabindex="-1">'+esc(p.nome)+'</h1>'+(d.sobre&&p.descricao?'<p class="fi-curta">'+esc(p.descricao)+'</p>':'')
+ +precoHTML(p)+(emPromo(p)?'<p class="fi-eco">Você economiza '+brl(p.precoAntigoCentavos-p.precoCentavos)+' ('+desconto(p)+'%)</p>':'')
+ +'<p class="fi-est'+(p.emEstoque?'':' off')+'">'+(p.emEstoque?'Disponível à pronta entrega':'Esgotado no momento')+'</p>'
+ +(compra?'<div class="fi-qtd"><span id="fi-ql">Quantidade</span><div class="qty" role="group" aria-labelledby="fi-ql"><button data-act="fimenos" aria-label="Diminuir quantidade">−</button><b id="fi-q" aria-live="polite">'+S.qtdF+'</b><button data-act="fimais" aria-label="Aumentar quantidade">+</button></div></div><button class="btn grande" data-act="comprar" data-id="'+p.id+'">Comprar agora</button><button class="btn alt grande" data-act="addficha" data-id="'+p.id+'">'+ICO.sacola+' Adicionar à sacola</button>':botao(p).replace('class="btn','class="btn grande'))
+ +'<ul class="fi-info"><li>'+ICO.loja+'<span><b>Retirada grátis em Barueri</b>Ou combine a entrega pelo WhatsApp</span></li><li>'+ICO.cartao+'<span><b>Pix, cartão ou dinheiro</b>Você combina o pagamento na conversa</span></li></ul>'
+ +'<div class="fi-acoes"><button class="lnk" data-act="duvida" data-id="'+p.id+'">'+ICO.wa+' Tirar dúvida</button><button class="lnk" data-act="share" data-id="'+p.id+'">'+ICO.link+' Compartilhar</button></div></div></div>'
+ +'<div class="fi-textos"><div>'+bloco('Descrição','<p class="fi-desc">'+esc(longa||'Ainda não escrevemos a descrição deste produto. Chame a gente no WhatsApp que contamos tudo sobre ele.')+'</p>')
+ +bloco('Benefícios',d.beneficios&&d.beneficios.length?'<ul class="fi-ben">'+d.beneficios.map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul>':'')
+ +bloco('Notas do perfume',piramide.length?'<ol class="fi-pir">'+piramide.map(x=>'<li><b>'+x[0]+'</b><small>'+x[1]+'</small><span>'+esc(x[2])+'</span></li>').join('')+'</ol>':'')
+ +bloco('Como usar',d.uso?'<p>'+esc(d.uso)+'</p>':'')+'</div>'
+ +'<aside>'+bloco('Características','<dl class="fi-ficha">'+fichaTecnica(p,d)+'</dl>'+(d.fonte?'<p class="hint">Informações conferidas em '+esc(d.fonte)+'. A embalagem pode mudar sem aviso da marca.</p>':''))+'</aside></div>'
+ +(par.length?'<section class="fi-par"><div class="sec-titulo"><h2>Produtos parecidos</h2></div><div class="grade">'+par.map(card).join('')+'</div></section>':'')+'</div>';tituloPagina();revelar()}
+const fotoFicha=(p,f)=>'<img src="'+esc(f)+'" alt="'+esc(p.nome)+'" width="700" height="700" onerror="this.onerror=null;this.src=\''+SEMFOTO+'\'">';
+/* As fotos do site da Natura aceitam o tamanho no endereço: miniatura leve */
+const miniFoto=f=>/natura\.com\/dw\/image/.test(f)?f.replace(/([?&]sw=)\d+/,'$1160'):f;
+function trocarFoto(i){const p=acharProduto(S.ficha),ms=[...document.querySelectorAll('.fi-minis button')],b=ms.find(x=>+x.dataset.v===i);if(!p||!b)return;S.fotoN=i;ms.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const f=[p.foto].concat((DETALHES[p.id]||{}).fotos||[]).map(safeFoto).filter((x,j)=>j===0||x!==SEMFOTO)[i];$('.fi-foto').innerHTML=fotoFicha(p,f);const c=$('.fi-conta');if(c)c.textContent=(ms.indexOf(b)+1)+' / '+ms.length}
+/* passo +1 ou -1 ao arrastar a foto com o dedo */
+function passarFoto(n){const ms=[...document.querySelectorAll('.fi-minis button')],i=ms.findIndex(x=>x.getAttribute('aria-pressed')==='true');if(ms.length>1)trocarFoto(+ms[(i+n+ms.length)%ms.length].dataset.v)}
+function ampliarFoto(){const im=$('.fi-foto img');if(im&&im.src.indexOf(SEMFOTO)<0)openModal('<img class="fi-zoom" src="'+esc(im.getAttribute('src').replace(/([?&]sw=)\d+/,'$11400'))+'" alt="'+esc(im.alt)+'">','Foto ampliada: '+im.alt)}
+function mudarQtdFicha(n){S.qtdF=Math.max(1,Math.min(99,S.qtdF+n));$('#fi-q').textContent=S.qtdF}
+/* "Comprar agora" garante o produto na sacola com a quantidade escolhida e abre a sacola */
+function comprarAgora(id){const it=S.cart.find(i=>i.id===id),falta=S.qtdF-(it?it.qtd:0);if(falta>0&&!adicionar(id,null,falta))return;abrirGaveta('itens')}
+function duvida(id){const p=acharProduto(id);if(p)window.open(waLink('Olá! Tenho uma dúvida sobre este produto: '+p.nome+' ('+nomeMarca(p.marca)+'). '+linkProduto(id)),'_blank','noopener')}
+function adicionar(id,b,n){n=n||1;const p=cat().produtos.find(x=>x.id===id);if(!p)return;if(!p.emEstoque)return toast('Produto esgotado.','err');if(!p.precoConfirmado)return toast('Preço a confirmar: consulte pelo WhatsApp.','err');
+ const it=S.cart.find(i=>i.id===id);if(it){if(it.qtd>=99)return toast('Quantidade máxima atingida.','err');it.qtd=Math.min(99,it.qtd+n)}else S.cart.push({id,qtd:n});S.num=null;S.enviado=false;LS.set('cart',S.cart);
+ const im=b&&(b.closest('.card,.fi-topo,.of')||document).querySelector('.img img');rHub();if(b)voar(im);if(b&&window.Efeitos)Efeitos.estouro(b);
  if(b&&b.classList.contains('btn')){const o=b.innerHTML;b.classList.add('feito');b.innerHTML='✓ Adicionado!';setTimeout(()=>{b.classList.remove('feito');b.innerHTML=o},1300)}
- const hub=$('#hub');hub.classList.remove('pulo');void hub.offsetWidth;hub.classList.add('pulo');toast('✓ '+p.nome+' foi para a sacola.');if(!$('#gaveta').hidden)rGaveta()}
+ const hub=$('#hub');hub.classList.remove('pulo');void hub.offsetWidth;hub.classList.add('pulo');toast('✓ '+p.nome+' foi para a sacola.');if(!$('#gaveta').hidden)rGaveta();return true}
 const linkProduto=id=>location.href.split('#')[0]+'#produto-'+id;
 function consultar(id){const p=cat().produtos.find(x=>x.id===id);if(p)window.open(waLink('Olá! Gostaria de saber o preço e a disponibilidade de: '+p.nome+' ('+nomeMarca(p.marca)+').'),'_blank','noopener')}
 function avise(id){const p=cat().produtos.find(x=>x.id===id);if(p)window.open(waLink('Olá! Quero ser avisada quando chegar: '+p.nome+' ('+nomeMarca(p.marca)+').'),'_blank','noopener')}
@@ -337,7 +393,7 @@ async function enviarGate(){const f=$('#gateform'),a=$('#gs').value,er=$('#gerr'
 function entrar(lembrar){S.adm=true;try{sessionStorage.setItem('ms1:adm','1')}catch(e){}if(lembrar)LS.set('adm',1);closeModal();atualizar();$('#adm').scrollTop=0}
 function sair(){if(S.dirty&&!confirm('Você começou a cadastrar um produto e não salvou. Sair mesmo assim?'))return;S.dirty=false;S.adm=false;S.prev=false;S.altOpen=false;try{sessionStorage.removeItem('ms1:adm')}catch(e){}LS.del('adm');trocaEndereco(location.pathname);atualizar()}
 function barra(){const b=$('#prevbar');let h='';if(RESERVA&&!S.adm)h='Não conseguimos carregar a lista mais nova agora. Preços e estoque são confirmados no WhatsApp.';if(S.prev)h='Você está vendo a loja como a cliente vai ver (com suas mudanças). <button class="mini" data-act="admback">Voltar ao painel</button>';else if(S.adm&&naoPublicado()&&$('#adm').hidden)h='● Há mudanças que ainda não estão no site. <button class="mini" data-act="admback">Abrir painel</button>';b.innerHTML=h;b.hidden=!h}
-function atualizar(){rVitrine();adm();barra()}
+function atualizar(){rVitrine();if(S.ficha)rFicha();adm();barra()}
 const enviadoRecente=()=>{const e=LS.get('enviado',null);const atual=JSON.stringify(S.draft||S.pub);return !!(e&&Date.now()-e.em<15*60e3&&e.h===atual)};
 function contaMudancas(){return alteracoes().length}
 /* Ícones do painel (desenho de linha, combinam com as fontes) */
@@ -456,7 +512,7 @@ function formNovo(c){const nv=S.nv||(S.nv={marca:'',foto:'',cat:''}),cs=[...new 
  +'<div class="fld"><label for="nv_preco">4. Preço que você vende</label><div class="rs"><span>R$</span><input id="nv_preco" class="gigante" inputmode="decimal" placeholder="Ex.: 89,90" autocomplete="off"></div><small class="err" id="nverr_preco"></small></div>'
  +'<div class="fld fotofld"><span class="lbl">5. Foto (opcional)</span><img id="nvprev" class="prev" src="'+esc(nv.foto||SEMFOTO)+'" alt="Foto do produto"><label class="btn alt" for="nv_file">'+AI.foto+' Tirar ou escolher foto</label><input type="file" id="nv_file" accept="image/*" class="escondido"></div>'
  +'<label class="chk grande"><input type="checkbox" id="nv_est" checked> Tenho para vender agora</label>'
- +'<details class="mais"><summary>Mais detalhes (opcional)</summary><div class="fld"><label for="nv_desc">Descrição curta</label><textarea id="nv_desc" rows="3" placeholder="Ex.: Perfume floral, delicado e marcante."></textarea></div><div class="fld"><label for="nv_antigo">Preço antigo (para mostrar desconto)</label><input id="nv_antigo" inputmode="decimal" placeholder="Ex.: 99,90"></div>'
+ +'<details class="mais"><summary>Mais detalhes (opcional)</summary><div class="fld"><label for="nv_desc">Descrição (aparece na página do produto)</label><textarea id="nv_desc" rows="3" placeholder="Ex.: Perfume floral, delicado e marcante."></textarea></div><div class="fld"><label for="nv_antigo">Preço antigo (para mostrar desconto)</label><input id="nv_antigo" inputmode="decimal" placeholder="Ex.: 99,90"></div>'
  +'<label class="chk"><input type="checkbox" id="nv_novo" checked> Selo “Novidade”</label><label class="chk"><input type="checkbox" id="nv_mv"> Selo “Mais vendido”</label><label class="chk"><input type="checkbox" id="nv_dest"> Destaque no início</label><div class="fld"><label for="nv_tags">Palavras para a busca (separe com vírgula)</label><input id="nv_tags" placeholder="Ex.: floral, presente"></div></details>'
  +'<button class="btn grande destaque" type="submit">Salvar produto</button><div id="nvok" aria-live="polite"></div></form>'}
 function salvarNovo(){const g=i=>$('#nv_'+i),v=i=>g(i).value.trim(),nv=S.nv,er={};const outra=v('outra');if(outra)nv.marca=outra;
@@ -476,7 +532,7 @@ function dlgEditar(id){const c=S.draft||S.pub,p=c.produtos.find(x=>x.id===id);if
  +F('preco','Preço que você vende (R$)',p.precoCentavos?fromCents(p.precoCentavos):'','inputmode="decimal" placeholder="Ex.: 89,90"')+K('conf','Este preço está certo (a cliente já pode comprar)',p.precoConfirmado)
  +'<div class="fld fotofld"><span class="lbl">Foto</span><img id="fprev" class="prev" src="'+esc(safeFoto(p.foto))+'" alt="Foto do produto"><label class="btn alt" for="f_file">'+AI.foto+' Trocar foto</label><input type="file" id="f_file" accept="image/*" class="escondido"></div>'
  +K('est','Disponível para vender',p.emEstoque)
- +'<details class="mais"><summary>Mais detalhes (opcional)</summary><div class="fld"><label for="f_desc">Descrição curta</label><textarea id="f_desc" rows="3">'+esc(p.descricao)+'</textarea></div>'+F('antigo','Preço antigo (para mostrar desconto)',p.precoAntigoCentavos?fromCents(p.precoAntigoCentavos):'','inputmode="decimal"')
+ +'<details class="mais"><summary>Mais detalhes (opcional)</summary><div class="fld"><label for="f_desc">Descrição (aparece na página do produto)</label><textarea id="f_desc" rows="3">'+esc(p.descricao)+'</textarea></div>'+F('antigo','Preço antigo (para mostrar desconto)',p.precoAntigoCentavos?fromCents(p.precoAntigoCentavos):'','inputmode="decimal"')
  +K('novo','Selo “Novidade”',p.novo)+K('mv','Selo “Mais vendido”',p.maisVendido)+K('dest','Destaque no início',p.destaque)+F('tags','Palavras para a busca (separe com vírgula)',(p.tags||[]).join(', '))
  +F('foto','Endereço da foto (só se alguém te passou um link)',dt?'':p.foto)+F('fnome','De onde veio o preço (opcional)',p.precoFonteNome||'')+F('furl','Link de onde veio o preço (opcional)',p.precoFonte||'','inputmode="url" placeholder="https://"')+F('fdata','Data em que o preço foi conferido (opcional)',p.precoData||'','type="date"')+'</details>'
  +'<button class="btn grande destaque" type="submit">Salvar produto</button><button class="btn alt grande" type="button" data-act="close">Cancelar</button></form>','Editar produto')}
@@ -548,7 +604,7 @@ async function importar(file){const er=$('#imperr');er.textContent='';try{const 
  if(confirm('Usar esta cópia no lugar do que está aqui? (O que está aqui agora fica guardado, caso precise voltar.)'))trocarDraft(c,'Cópia recuperada. Confira antes de atualizar a loja.')}catch(e){er.textContent='Este arquivo não é uma cópia da loja.'}}
 
 /* Ícones pequenos usados nos botões */
-const ICO={sacola:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',wa:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
+const ICO={link:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5L12 3.500l4 4M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',sacola:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9L5 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',wa:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
  pin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
  copia:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
  loja:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 10l2-6h14l2 6M3 10h18M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
@@ -560,10 +616,10 @@ const ICO={sacola:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l
 /* ===== 9. EVENTOS ===== */
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id,v=b.dataset.v;if(a==='marca'&&b.tagName==='A')e.preventDefault();
  switch(a){case'close':closeModal();break;
- case'fav':S.favs=S.favs.includes(id)?S.favs.filter(x=>x!==id):[...S.favs,id];LS.set('favs',S.favs);rLoja();if(!$('#modal').hidden&&b.closest('.box'))detalhes(id);break;
- case'favs':S.f.fav=!S.f.fav;rFiltros();rLoja();$('#produtos').scrollIntoView();break;
+ case'fav':S.favs=S.favs.includes(id)?S.favs.filter(x=>x!==id):[...S.favs,id];LS.set('favs',S.favs);rLoja();document.querySelectorAll('#ficha .fav[data-id="'+id+'"]').forEach(x=>{const f=S.favs.includes(id);x.setAttribute('aria-pressed',f);x.textContent=f?'♥':'♡'});break;
+ case'favs':if(S.ficha){sairDoProduto();S.f.fav=false}S.f.fav=!S.f.fav;rFiltros();rLoja();$('#produtos').scrollIntoView();break;
  case'cart':abrirGaveta('itens');break;case'fechagv':fecharPainel('gaveta');break;case'menu':abrirPainel('menu');setTimeout(()=>{const x=$('#menu .x');if(x)x.focus()},30);break;case'fechamenu':fecharPainel('menu');break;
- case'det':detalhes(id);break;case'add':adicionar(id,b);break;case'consultar':consultar(id);break;case'avise':avise(id);break;case'sharewa':indicarWa(id);break;case'share':compartilhar(id);break;
+ case'det':abrirProduto(id);break;case'voltarprod':voltarDoProduto();break;case'vercat':verCategoria(b.dataset.m,v);break;case'fifoto':trocarFoto(+v);break;case'zoom':ampliarFoto();break;case'fimais':mudarQtdFicha(1);break;case'fimenos':mudarQtdFicha(-1);break;case'addficha':adicionar(id,b,S.qtdF);break;case'comprar':comprarAgora(id);break;case'duvida':duvida(id);break;case'add':adicionar(id,b);break;case'consultar':consultar(id);break;case'avise':avise(id);break;case'sharewa':indicarWa(id);break;case'share':compartilhar(id);break;
  case'marca':escolherMarca(v,true);break;case'col':escolherColecao(v);break;case'irprod':$('#produtos').scrollIntoView({behavior:'smooth'});break;case'cat':S.f.cat=v;rFiltros();rLoja();break;case'catir':S.f.cat=v;S.f.col='';rMarcas();rFiltros();rLoja();$('#produtos').scrollIntoView({behavior:'smooth'});break;case'vermais':verMais();break;
  case'ofant':case'ofprox':{const t=$('#oftrilho');t.scrollBy({left:(a==='ofprox'?1:-1)*t.clientWidth*.8,behavior:'smooth'});break}
  case'carant':carIr(carI-1);break;case'carprox':carIr(carI+1);break;case'carir':carIr(+v);break;
@@ -598,7 +654,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
  case'padrao':if(confirm('Voltar ao catálogo original que vem com o site? O que está aqui agora fica guardado como cópia.'))trocarDraft(clone(FALLBACK),'Catálogo original restaurado.');break;
  case'descartar':if(confirm('Desfazer todas as mudanças que ainda não foram para o site?')){LS.del('draft');LS.del('base');S.draft=null;toast('Mudanças desfeitas. Está igual ao site.','ok');atualizar()}break}});
 document.addEventListener('input',e=>{const t=e.target;
- if(t.id==='q'){S.f.q=t.value;rLoja();if(t.value&&window.scrollY<($('#produtos').offsetTop-160))$('#produtos').scrollIntoView({behavior:'smooth'})}
+ if(t.id==='q'){sairDoProduto();S.f.q=t.value;rLoja();if(t.value&&window.scrollY<($('#produtos').offsetTop-160))$('#produtos').scrollIntoView({behavior:'smooth'})}
  else if(t.closest('#coform')&&t.name){if(t.name==='cep'){const d=t.value.replace(/\D/g,'').slice(0,8);t.value=d.length>5?d.slice(0,5)+'-'+d.slice(5):d;S.co.cep=t.value;if(d.length===8)viaCep(d)}else if(t.type!=='radio')S.co[t.name]=t.value;if(S.step==='resumo')S.num=null}
  else if(t.id==='ap'){S.aq=t.value;rListaAdm()}
  else if(t.id==='apr'){S.pq=t.value;rPromoAdm()}
@@ -621,21 +677,21 @@ document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,id=f.
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#modal').hidden)closeModal();else if(S.altOpen)fecharAlt();else if(!$('#gaveta').hidden)fecharPainel('gaveta');else if(!$('#menu').hidden)fecharPainel('menu');else if(S.prev){S.prev=false;atualizar()}}
  if(e.key==='Tab'){const r=!$('#modal').hidden?$('#modal'):S.altOpen&&$('#altp')?$('#altp'):!$('#gaveta').hidden?$('#gaveta'):!$('#menu').hidden?$('#menu'):(S.adm&&!$('#adm').hidden?$('#adm'):null);if(!r)return;const f=[...r.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]):not(.escondido),select,textarea,summary,label.btn')].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 document.addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
-/* Arrastar o banner com o dedo */
-let tx0=null;document.addEventListener('touchstart',e=>{if(e.target.closest('#hero .car'))tx0=e.touches[0].clientX},{passive:true});
-document.addEventListener('touchend',e=>{if(tx0==null)return;const dx=e.changedTouches[0].clientX-tx0;tx0=null;if(Math.abs(dx)>45)carIr(carI+(dx<0?1:-1))},{passive:true});
+/* Arrastar o banner e as fotos do produto com o dedo */
+let tx0=null,txF=false;document.addEventListener('touchstart',e=>{txF=!!e.target.closest('.fi-palco');if(txF||e.target.closest('#hero .car'))tx0=e.touches[0].clientX},{passive:true});
+document.addEventListener('touchend',e=>{if(tx0==null)return;const dx=e.changedTouches[0].clientX-tx0;tx0=null;if(Math.abs(dx)>45){if(txF)passarFoto(dx<0?1:-1);else carIr(carI+(dx<0?1:-1))}},{passive:true});
 window.addEventListener('beforeunload',e=>{if(S.dirty){e.preventDefault();e.returnValue=''}});
 window.addEventListener('hashchange',rota);
 window.addEventListener('scroll',()=>{document.body.classList.toggle('rolou',scrollY>40);const t=$('#topo');if(t)t.classList.toggle('on',scrollY>700)},{passive:true});
 /* No painel, o botão de voltar ao topo aparece quando a página desce */
 document.addEventListener('scroll',e=>{if(e.target&&e.target.id==='adm'){const b=$('#adm .ap-topo');if(b)b.classList.toggle('on',e.target.scrollTop>500)}},{passive:true,capture:true});
-function rota(){const h=decodeURIComponent(location.hash);if(h==='#admin'){S.adm?atualizar():gate()}else if(h.indexOf('#produto-')===0)detalhes(h.slice(9));
- else if(h.indexOf('#marca-')===0){const k=h.slice(7),m=TEMAS[k]?k:(marcasDoCatalogo().find(o=>slug(o.k)===k)||{}).k;if(m!=null&&m!==S.f.marca){S.f.marca=m;rVitrine()}}}
+function rota(){const h=decodeURIComponent(location.hash);if(h==='#admin'){fecharProduto();S.adm?atualizar():gate()}else if(h.indexOf('#produto-')===0){if(S.ficha!==h.slice(9))mostrarProduto(h.slice(9))}
+ else{fecharProduto(true);if(h.indexOf('#marca-')===0){const k=h.slice(7),m=TEMAS[k]?k:(marcasDoCatalogo().find(o=>slug(o.k)===k)||{}).k;if(m!=null&&m!==S.f.marca){S.f.marca=m;rVitrine()}}}}
 
 /* ===== 10. INICIALIZAÇÃO ===== */
 /* A DeMillus saiu da loja: tira os produtos dela também das mudanças guardadas no aparelho (com cópia antes) */
 function semDemillus(c){return c&&Array.isArray(c.produtos)&&c.produtos.some(p=>marcaKey(p.marca)==='demillus')}
-(async()=>{S.pub=await carregarPublicado();{const e=LS.get('enviado',null);/* Logo depois de enviar, o site pode demorar a mostrar a mudança: usa a cópia enviada só se o site ainda está exatamente como era antes do envio. Se o site já tem algo diferente (envio de outro aparelho), vale o site. */
+(async()=>{carregarDetalhes();S.pub=await carregarPublicado();{const e=LS.get('enviado',null);/* Logo depois de enviar, o site pode demorar a mostrar a mudança: usa a cópia enviada só se o site ainda está exatamente como era antes do envio. Se o site já tem algo diferente (envio de outro aparelho), vale o site. */
  if(e&&e.cat&&e.antes&&Date.now()-e.em<15*60e3&&JSON.stringify(S.pub)===e.antes&&validate(e.cat).ok)S.pub=e.cat}if(semDemillus(S.pub))S.pub.produtos=S.pub.produtos.filter(p=>marcaKey(p.marca)!=='demillus');
  const d=LS.get('draft',null);if(d&&Array.isArray(d.produtos)&&d.config)S.draft=d;else if(d)toast('As mudanças guardadas neste aparelho estavam com defeito e foram ignoradas.','err');
  if(semDemillus(S.draft)){LS.set('backup',{em:new Date().toISOString(),catalogo:clone(S.draft)});S.draft.produtos=S.draft.produtos.filter(p=>marcaKey(p.marca)!=='demillus');LS.set('draft',S.draft)}
