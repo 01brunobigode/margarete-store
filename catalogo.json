@@ -840,6 +840,75 @@
       "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-190850_1.jpg"
     },
     {
+      "id": "kit-nature-cacheados-e-crespos-shampoo-condicionador",
+      "nome": "Kit Naturé Cacheados e Crespos: Shampoo 250ml + Condicionador 250ml",
+      "marca": "Natura",
+      "categoria": "Cabelos",
+      "tags": [
+        "cabelos",
+        "natura",
+        "infantil"
+      ],
+      "precoCentavos": 8480,
+      "precoConfirmado": true,
+      "descricao": "Kit infantil Natura Naturé para cabelos cacheados e crespos, com shampoo 250ml e condicionador 250ml.",
+      "foto": "imagens/produtos/kit-nature-cacheados-e-crespos-shampoo-condicionador.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.natura.com.br/p/kit-natura-nature-shampoo-e-condicionador-cabelos-cacheados-e-crespos-2-produtos-de-250-ml/NATBRA-281321",
+      "precoFonteNome": "Natura (preço cheio do kit)",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-281321_1.jpg?sw=1000&q=90"
+    },
+    {
+      "id": "kit-nature-revitalizante-shampoo-condicionador",
+      "nome": "Kit Naturé: Shampoo Revitalizante 250ml + Condicionador Restaurador 250ml",
+      "marca": "Natura",
+      "categoria": "Cabelos",
+      "tags": [
+        "cabelos",
+        "natura",
+        "infantil"
+      ],
+      "precoCentavos": 8480,
+      "precoConfirmado": true,
+      "descricao": "Kit infantil Natura Naturé para o cabelo depois do sol, da praia e da piscina, com shampoo revitalizante 250ml e condicionador restaurador 250ml. Para todos os tipos de cabelo.",
+      "foto": "imagens/produtos/kit-nature-revitalizante-shampoo-condicionador.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.natura.com.br/p/condicionador-restaurador-nature-250-ml/NATBRA-166873",
+      "precoFonteNome": "Natura (soma dos dois produtos)",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-166872_1.jpg?sw=1000&q=90"
+    },
+    {
+      "id": "nature-sabonete-em-barra-com-saboneteira-90g",
+      "nome": "Naturé Sabonete em Barra Peixinho 90g com Saboneteira",
+      "marca": "Natura",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "natura",
+        "infantil"
+      ],
+      "precoCentavos": 4280,
+      "precoConfirmado": true,
+      "descricao": "Sabonete em barra infantil Natura Naturé Peixinho de 90g com saboneteira.",
+      "foto": "imagens/produtos/nature-sabonete-em-barra-com-saboneteira-90g.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-nature-com-saboneteira/NATBRA-177282",
+      "precoFonteNome": "Natura",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-177282_1.jpg?sw=1000&q=90"
+    },
+    {
       "id": "nature-esconde-esconde-colonia-infantil-100ml",
       "nome": "Naturé Esconde-Esconde Colônia Infantil 100ml",
       "marca": "Natura",
