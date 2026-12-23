@@ -3326,7 +3326,7 @@
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 18990,
+      "precoCentavos": 15499,
       "precoConfirmado": true,
       "descricao": "Desodorante colônia masculina Quasar Brave, 100ml.",
       "foto": "imagens/produtos/quasar-brave-desodorante-colonia-100ml.jpg",
@@ -3337,7 +3337,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/quasar-brave-o-boticario-desodorante-colonia-100ml/",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-21",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B51242/abf66533-0f42-4acb-97cf-ea5fc686fa74-bot-51242-quasar-brave-frontal-01.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B51242/abf66533-0f42-4acb-97cf-ea5fc686fa74-bot-51242-quasar-brave-frontal-01.jpg",
+      "precoAntigoCentavos": 18990
     },
     {
       "id": "celebre-sua-forca-desodorante-colonia-masculino-100ml",
@@ -3599,7 +3600,7 @@
       "precoConfirmado": true,
       "descricao": "Loção hidratante desodorante corporal Malbec, 200ml.",
       "foto": "imagens/produtos/malbec-locao-hidratante-corporal-200ml.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
