@@ -2359,14 +2359,15 @@
         "perfumaria",
         "eudora"
       ],
-      "precoCentavos": 7499,
+      "precoCentavos": 5999,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/body-splash-ameixa-e-praline-mxxqe8zm.jpg",
       "emEstoque": true,
       "destaque": true,
       "novo": true,
-      "maisVendido": false
+      "maisVendido": false,
+      "precoAntigoCentavos": 7499
     },
     {
       "id": "body-splash-obsessao-por-baunilha",
@@ -2377,14 +2378,15 @@
         "perfumaria",
         "eudora"
       ],
-      "precoCentavos": 7499,
+      "precoCentavos": 5999,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/body-splash-obsessao-por-baunilha-mxxqeaik.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": true,
-      "maisVendido": false
+      "maisVendido": false,
+      "precoAntigoCentavos": 7499
     },
     {
       "id": "refil-eudora-instance-karite-350ml",
@@ -2395,14 +2397,15 @@
         "corpo & banho",
         "eudora"
       ],
-      "precoCentavos": 4999,
+      "precoCentavos": 3999,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/refil-eudora-instance-karite-350ml-mxxq9zlt.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": true,
-      "maisVendido": false
+      "maisVendido": false,
+      "precoAntigoCentavos": 4999
     },
     {
       "id": "kit-eudora-karite",
@@ -3144,7 +3147,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Nutri Rosé com shampoo 250ml, condicionador 200ml e máscara de Reparação 250g.",
       "foto": "imagens/produtos/kit-siage-nutri-rose-shampoo-condicionador-mascara.jpg",
@@ -3154,7 +3157,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/produto/kit-eudora-siage-nutri-rose-shampoo-250ml-mascara-capilar-250g-condicionador-200ml/",
       "precoFonteNome": "Beleza na Web (loja oficial do Grupo Boticário)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-pro-cronology-shampoo-condicionador-mascara",
@@ -3166,7 +3170,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Pro Cronology com shampoo 250ml, condicionador 200ml e máscara de Hidratação 250g.",
       "foto": "imagens/produtos/kit-siage-pro-cronology-shampoo-condicionador-mascara.jpg",
@@ -3176,7 +3180,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.eudora.com.br/produto/combo-siage-pro-cronology-shampoo-250ml-condicionador-200ml-mascara-de-hidratacao-250g/",
       "precoFonteNome": "Eudora (site oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-pro-cronology-shampoo-condicionador",
@@ -3210,7 +3215,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Cauterização dos Fios com shampoo 250ml, condicionador 200ml e máscara Cauterização Imediata 250g.",
       "foto": "imagens/produtos/kit-siage-cauterizacao-dos-fios-shampoo-condicionador-mascara.jpg",
@@ -3220,7 +3225,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/produto/kit-eudora-siage-cauterizacao-dos-fios-trio-de-tratamento-3-produtos/",
       "precoFonteNome": "Beleza na Web (loja oficial do Grupo Boticário)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-resgate-imediato-shampoo-condicionador-mascara",
@@ -3232,7 +3238,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Resgate Imediato com shampoo 250ml, condicionador 200ml e máscara Balm Preenchedora 250g.",
       "foto": "imagens/produtos/kit-siage-resgate-imediato-shampoo-condicionador-mascara.jpg",
@@ -3242,7 +3248,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/eudora/cabelos/",
       "precoFonteNome": "Soma do preço cheio dos produtos (Beleza na Web, loja oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-glow-expert-shampoo-condicionador-mascara",
@@ -3254,7 +3261,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Glow Expert com shampoo 250ml, condicionador 200ml e máscara Ultra Brilho 250g.",
       "foto": "imagens/produtos/kit-siage-glow-expert-shampoo-condicionador-mascara.jpg",
@@ -3264,7 +3271,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/eudora/cabelos/",
       "precoFonteNome": "Soma do preço cheio dos produtos (Beleza na Web, loja oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-hair-plastia-shampoo-condicionador",
@@ -3276,7 +3284,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 10280,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Hair-Plastia com shampoo 250ml e condicionador 200ml.",
       "foto": "imagens/produtos/kit-siage-hair-plastia-shampoo-condicionador.jpg",
@@ -3286,7 +3294,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.eudora.com.br/produto/combo-siage-hair-plastia-shampoo-condicionador/",
       "precoFonteNome": "Eudora (site oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-nutri-diamond-shampoo-condicionador",
@@ -3298,7 +3307,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 10280,
+      "precoCentavos": 8999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Nutri Diamond com shampoo 250ml e condicionador 200ml.",
       "foto": "imagens/produtos/kit-siage-nutri-diamond-shampoo-condicionador.jpg",
@@ -3308,7 +3317,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.eudora.com.br/produto/combo-siage-nutri-diamond-shampoo-250ml-condicionador-200ml-v4/",
       "precoFonteNome": "Eudora (site oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 10280
     },
     {
       "id": "kit-siage-cica-therapy-shampoo-condicionador",
@@ -3671,7 +3681,7 @@
         "cabelos",
         "eudora"
       ],
-      "precoCentavos": 12790,
+      "precoCentavos": 9999,
       "precoConfirmado": true,
       "descricao": "Condicionador Siàge Regeneração Pós Química, 1 litro.",
       "foto": "imagens/produtos/siage-regeneracao-pos-quimica-condicionador-1l.jpg",
@@ -3682,7 +3692,8 @@
       "precoFonte": "https://www.eudora.com.br/condicionador-siage-expert-regeneracao-pos-quimica-1l/",
       "precoFonteNome": "Eudora (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/products/E51508/SIAGE_REGENER_POS_QUIM_CONDIC_1L_E51508.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/products/E51508/SIAGE_REGENER_POS_QUIM_CONDIC_1L_E51508.jpg",
+      "precoAntigoCentavos": 12790
     },
     {
       "id": "siage-nutri-oleos-poderosos-elixir-overnight-150ml",
@@ -3714,7 +3725,7 @@
         "cabelos",
         "eudora"
       ],
-      "precoCentavos": 5554,
+      "precoCentavos": 3999,
       "precoConfirmado": true,
       "descricao": "Condicionador Siàge Remove a Oleosidade, 200ml.",
       "foto": "imagens/produtos/siage-remove-a-oleosidade-condicionador-200ml.jpg",
@@ -3724,7 +3735,8 @@
       "maisVendido": false,
       "precoFonte": "https://florescerperfumes.com.br/produtos/condicionador-siage-remove-a-oleosidade-200ml-eudora/",
       "precoFonteNome": "Florescer Perfumes (preço cheio)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 5554
     },
     {
       "id": "siage-mascara-capilar",
@@ -3747,27 +3759,6 @@
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
       "precoData": "2026-12-18",
       "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/E01644/f5568b8c-dccf-4018-a956-436211af5ae6-eudora-siage-hairplastia-mascara-capilar-250g.png"
-    },
-    {
-      "id": "club-6",
-      "nome": "Club 6 Desodorante Colônia Masculino 95ml",
-      "marca": "Eudora",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "eudora"
-      ],
-      "precoCentavos": 15490,
-      "precoConfirmado": true,
-      "descricao": "Perfume moderno com presença marcante e estilo jovial.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E94091/6c321777-2fef-411f-a351-eeffea740baa-e94091-club-6-regular-des-col-95ml-1.jpg",
-      "emEstoque": false,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.belezanaweb.com.br/club-6-desodorante-colonia-95ml-v4",
-      "precoFonteNome": "Beleza na Web (loja oficial, vendido por Eudora)",
-      "precoData": "2026-12-03"
     },
     {
       "id": "kit-presente-natal-nativa-spa-uva-merlot-2-itens",
