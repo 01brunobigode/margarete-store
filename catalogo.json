@@ -36,7 +36,7 @@
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 41900,
+      "precoCentavos": 38999,
       "precoConfirmado": true,
       "descricao": "Hadiya Eau de Parfum, inspirado na perfumaria árabe, com rosa e oud, 75ml.",
       "foto": "imagens/produtos/hadiya-eau-de-parfum-75ml.jpg",
@@ -47,7 +47,8 @@
       "precoFonte": "https://www.boticario.com.br/hadiya-eau-de-parfum-75ml/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B87951/0c434be2-045b-4415-9a13-e55deb7d701c-bot-87951-hadiya-edp-01.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B87951/0c434be2-045b-4415-9a13-e55deb7d701c-bot-87951-hadiya-edp-01.jpg",
+      "precoAntigoCentavos": 41900
     },
     {
       "id": "diva-esplendida-desodorante-colonia-100ml",
@@ -58,7 +59,7 @@
         "perfumaria",
         "eudora"
       ],
-      "precoCentavos": 15490,
+      "precoCentavos": 11999,
       "precoConfirmado": true,
       "descricao": "Eudora Diva Esplêndida Desodorante Colônia, 100ml.",
       "foto": "imagens/produtos/diva-esplendida-desodorante-colonia-100ml.jpg",
@@ -69,7 +70,8 @@
       "precoFonte": "https://www.eudora.com.br/produto/diva-esplendida-desodorante-colonia-100ml/",
       "precoFonteNome": "Eudora (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/E93541/c2adf414-b32e-435f-b5c1-6bad04daf67b-colonia-diva-esplendida-e93541-fechado.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/E93541/c2adf414-b32e-435f-b5c1-6bad04daf67b-colonia-diva-esplendida-e93541-fechado.jpg",
+      "precoAntigoCentavos": 15490
     },
     {
       "id": "celebre-sua-forca-refil-colonia-masculino-100ml",
@@ -467,7 +469,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 12680,
+      "precoCentavos": 10999,
       "precoConfirmado": true,
       "descricao": "Sabonete em Barra 90g e Body Splash 200ml Nativa Spa Ameixa.",
       "foto": "imagens/produtos/kit-nativa-spa-ameixa-sabonete-body-splash.jpg",
@@ -477,7 +479,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.boticario.com.br/nativa-spa/ameixa/",
       "precoFonteNome": "O Boticário (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 12680
     },
     {
       "id": "kit-lily-l-or-shampoo-mascara",
@@ -929,7 +932,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 17580,
+      "precoCentavos": 12499,
       "precoConfirmado": true,
       "descricao": "Kit com creme para o corpo 400ml e body splash 200ml Natura Tododia Maçã Caramelada e Baunilha.",
       "foto": "imagens/produtos/kit-tododia-maca-caramelada-creme-e-body-splash.jpg",
@@ -940,7 +943,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-tododia-maca-caramelada-e-baunilha-com-body-splash-2-produtos/NATBRA-203531",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-15",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-203531_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-203531_1.jpg",
+      "precoAntigoCentavos": 17580
     },
     {
       "id": "kit-tododia-cereja-negra-creme-e-body-splash",
@@ -953,7 +957,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 17580,
+      "precoCentavos": 12499,
       "precoConfirmado": true,
       "descricao": "Kit com creme para o corpo 400ml e body splash 200ml Natura Tododia Cereja Negra e Praliné.",
       "foto": "imagens/produtos/kit-tododia-cereja-negra-creme-e-body-splash.jpg",
@@ -964,7 +968,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-creme-nutritivo-com-body-splash-tododia-cereja-negra-e-praline/NATBRA-239215",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-15",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-239215_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-239215_1.jpg",
+      "precoAntigoCentavos": 17580
     },
     {
       "id": "kit-tododia-flor-de-pessego-creme-e-body-splash",
@@ -977,7 +982,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 17580,
+      "precoCentavos": 12499,
       "precoConfirmado": true,
       "descricao": "Kit com creme para o corpo 400ml e body splash 200ml Natura Tododia Flores Flor de Pêssego e Jasmim.",
       "foto": "imagens/produtos/kit-tododia-flor-de-pessego-creme-e-body-splash.jpg",
@@ -988,7 +993,8 @@
       "precoFonte": "https://www.natura.com.br/p/creme-desodorante-nutritivo-para-o-corpo-tododia-flor-de-pessego-e-jasmim-400-ml/NATBRA-218354",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-218354_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-218354_1.jpg",
+      "precoAntigoCentavos": 17580
     },
     {
       "id": "kit-tododia-cereja-e-avela-creme-200ml-e-body-splash",
@@ -1001,7 +1007,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 15380,
+      "precoCentavos": 11999,
       "precoConfirmado": true,
       "descricao": "Kit com creme para o corpo 200ml e body splash 200ml Natura Tododia Cereja e Avelã.",
       "foto": "imagens/produtos/kit-tododia-cereja-e-avela-creme-200ml-e-body-splash.jpg",
@@ -1012,7 +1018,8 @@
       "precoFonte": "https://www.natura.com.br/p/creme-desodorante-nutritivo-para-o-corpo-tododia-cereja-e-avela-200-ml/NATBRA-23218",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-23218_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-23218_1.jpg",
+      "precoAntigoCentavos": 15380
     },
     {
       "id": "kit-tododia-algodao-sabonete-e-body-splash",
@@ -1025,7 +1032,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 13180,
+      "precoCentavos": 11999,
       "precoConfirmado": true,
       "descricao": "Kit com caixa de 5 sabonetes em barra de 90g e body splash 200ml Natura Tododia Algodão.",
       "foto": "imagens/produtos/kit-tododia-algodao-sabonete-e-body-splash.jpg",
@@ -1036,7 +1043,8 @@
       "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-puro-vegetal-tododia-algodao-5-un-de-90-g-cada/NATBRA-2830",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-2830_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-2830_1.jpg",
+      "precoAntigoCentavos": 13180
     },
     {
       "id": "kit-tododia-manga-rosa-sabonete-e-creme",
@@ -1049,7 +1057,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 11680,
+      "precoCentavos": 9999,
       "precoConfirmado": true,
       "descricao": "Kit com caixa de 5 sabonetes em barra de 90g e creme sorbet para o corpo 400ml Natura Tododia Manga Rosa e Água de Coco.",
       "foto": "imagens/produtos/kit-tododia-manga-rosa-sabonete-e-creme.jpg",
@@ -1060,7 +1068,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-tododia-manga-rosa-e-agua-de-coco/NATBRA-200137",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-200137_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-200137_1.jpg",
+      "precoAntigoCentavos": 11680
     },
     {
       "id": "kit-tododia-acerola-e-hibisco-sabonete-e-creme",
@@ -1073,7 +1082,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 11480,
+      "precoCentavos": 9999,
       "precoConfirmado": true,
       "descricao": "Kit com caixa de 5 sabonetes em barra de 90g e creme sorbet para o corpo 400ml Natura Tododia Acerola e Hibisco.",
       "foto": "imagens/produtos/kit-tododia-acerola-e-hibisco-sabonete-e-creme.jpg",
@@ -1084,7 +1093,8 @@
       "precoFonte": "https://www.natura.com.br/p/kit-tododia-acerola-e-hibisco/NATBRA-200140",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-200140_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-200140_1.jpg",
+      "precoAntigoCentavos": 11480
     },
     {
       "id": "tododia-pistache-em-creme-sabonete-em-barra-5-un",
@@ -1602,7 +1612,7 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 5890,
+      "precoCentavos": 4999,
       "precoConfirmado": true,
       "descricao": "Refil do creme sorbet para o corpo Natura Tododia Manga Rosa e Água de Coco, 400ml.",
       "foto": "imagens/produtos/tododia-manga-rosa-e-agua-de-coco-refil-creme-400ml.jpg",
@@ -1613,7 +1623,8 @@
       "precoFonte": "https://www.natura.com.br/p/refil-creme-sorbet-desodorante-nutritivo-para-o-corpo-tododia-manga-rosa-e-agua-de-coco-400-ml/NATBRA-103382",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-11-30",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-103382_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-103382_1.jpg",
+      "precoAntigoCentavos": 5890
     },
     {
       "id": "tododia-acerola-e-hibisco-refil-creme-400ml",
@@ -1625,7 +1636,7 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 5890,
+      "precoCentavos": 4499,
       "precoConfirmado": true,
       "descricao": "Refil do creme sorbet para o corpo Natura Tododia Acerola e Hibisco, 400ml.",
       "foto": "imagens/produtos/tododia-acerola-e-hibisco-refil-creme-400ml.jpg",
@@ -1636,7 +1647,8 @@
       "precoFonte": "https://www.natura.com.br/c/tododia-acerola-e-hibisco",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-10",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-117798_1.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-117798_1.jpg",
+      "precoAntigoCentavos": 5890
     },
     {
       "id": "tododia-todanoite-refil-creme-noturno-400ml",
@@ -1648,7 +1660,7 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 5890,
+      "precoCentavos": 4999,
       "precoConfirmado": true,
       "descricao": "Refil do creme noturno para o corpo Natura Tododia Todanoite Chá de Camomila e Lavanda, 400ml.",
       "foto": "imagens/produtos/tododia-todanoite-refil-creme-noturno-400ml.jpg",
@@ -1659,7 +1671,8 @@
       "precoFonte": "https://www.natura.com.br/p/refil-creme-sorbet-desodorante-nutritivo-para-o-corpo-tododia-manga-rosa-e-agua-de-coco-400-ml/NATBRA-103382",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-11-30",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-121961_2.jpg"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-121961_2.jpg",
+      "precoAntigoCentavos": 5890
     },
     {
       "id": "tododia-framboesa-e-pimenta-creme-iluminador-125ml",
@@ -1967,7 +1980,7 @@
         "natura",
         "infantil"
       ],
-      "precoCentavos": 16800,
+      "precoCentavos": 12499,
       "precoConfirmado": true,
       "descricao": "Água de colônia 100ml, sabonete líquido 100ml e hidratante 100ml da linha Relaxante, com sacola de presente.",
       "foto": "imagens/produtos/mamae-e-bebe-presente-natal-relaxante-3-itens.jpg",
@@ -1978,7 +1991,8 @@
       "precoFonte": "https://brcatalogos.com.br/revista-natura/produtos/presente-natal-mamae-e-bebe-relaxante-3-produtos-264646",
       "precoFonteNome": "Revista Natura ciclo 19/2026",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-264646_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-264646_1.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 16800
     },
     {
       "id": "mamae-e-bebe-agua-de-colonia-100ml",
@@ -1990,7 +2004,7 @@
         "natura",
         "infantil"
       ],
-      "precoCentavos": 10690,
+      "precoCentavos": 7999,
       "precoConfirmado": true,
       "descricao": "Água de colônia Natura Mamãe e Bebê, sem álcool, 100ml.",
       "foto": "imagens/produtos/mamae-e-bebe-agua-de-colonia-100ml.jpg",
@@ -2001,7 +2015,8 @@
       "precoFonte": "https://www.natura.com.br/p/mamae-e-bebe-agua-de-colonia-100-ml/NATBRA-92786",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-92786_2.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-92786_2.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 10690
     },
     {
       "id": "mamae-e-bebe-agua-de-colonia-flor-de-laranjeira-100ml",
