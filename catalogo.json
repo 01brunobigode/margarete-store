@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-22",
+  "atualizadoEm": "2026-12-23",
   "config": {
     "loja": "Margarete Store",
     "whatsapp": "5511976173954",
@@ -27,6 +27,168 @@
     }
   ],
   "produtos": [
+    {
+      "id": "celebre",
+      "nome": "Celebre",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 12490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/celebre-my053wy3.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "glamour-black",
+      "nome": "Glamour Black",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 19999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/glamour-black-my053yrx.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "glamour-intenso",
+      "nome": "Glamour intenso",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 19999,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/glamour-intenso-my0540ck.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "her-corde",
+      "nome": "Her corde",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 22990,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/her-corde-my0541ub.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "colonia-lily",
+      "nome": "Colônia lily",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 22990,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/colonia-lily-my0543hy.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "floratta-blue-cristal",
+      "nome": "Floratta Blue cristal",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 17490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/floratta-blue-cristal-my0545b3.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "egeo",
+      "nome": "Egeo",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 16490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/egeo-my0546te.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "egeo-cho",
+      "nome": "Egeo choc",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 16490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/sem-foto.svg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
+    {
+      "id": "egeo-red",
+      "nome": "Egeo red",
+      "marca": "O Boticário",
+      "categoria": "Perfumaria",
+      "tags": [
+        "perfumaria",
+        "o boticario"
+      ],
+      "precoCentavos": 16490,
+      "precoConfirmado": true,
+      "descricao": "",
+      "foto": "imagens/egeo-red-my0548mg.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": true,
+      "maisVendido": false
+    },
     {
       "id": "body-splash-ameixa-e-praline",
       "nome": "BODY SPLASH AMEIXA E PRALINÉ",
@@ -458,14 +620,15 @@
         "perfumaria",
         "natura"
       ],
-      "precoCentavos": 16490,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/humor-primeiro-mxxpemg4.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": true,
-      "maisVendido": false
+      "maisVendido": false,
+      "precoAntigoCentavos": 16490
     },
     {
       "id": "kaiak-aventura-deo-colonia-feminino",
@@ -605,15 +768,14 @@
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 19999,
+      "precoCentavos": 22990,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/floratta-red-passion-mxxhg23f.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": true,
-      "maisVendido": false,
-      "precoAntigoCentavos": 22990
+      "maisVendido": false
     },
     {
       "id": "lily-eau-de-parfum-75ml",
@@ -715,7 +877,7 @@
       "precoConfirmado": true,
       "descricao": "Perfumação doce e moderna com sensação de conforto e leveza.",
       "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/products/B82688/Egeo-Des-Col-Dolce-C-Car-90Ml-B82688_.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
@@ -745,27 +907,6 @@
       "precoData": "2026-11-12"
     },
     {
-      "id": "quasar-classic",
-      "nome": "Quasar Classic Desodorante Colônia 100ml",
-      "marca": "O Boticário",
-      "categoria": "Perfumaria",
-      "tags": [
-        "perfumaria",
-        "o boticario"
-      ],
-      "precoCentavos": 18990,
-      "precoConfirmado": true,
-      "descricao": "Perfume masculino clássico com notas frescas e amadeiradas.",
-      "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B51243/5a9f04af-88a5-4c5d-9f7b-7fdb4d7d839d-bot-51243-quasar-classic-colonia-frontal-01.jpg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.belezanaweb.com.br/quasar-classic-o-boticario-desodorante-colonia-masculino-100ml/",
-      "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
-      "precoData": "2026-12-20"
-    },
-    {
       "id": "kaiak-classico-masculino",
       "nome": "Kaiak Clássico Masculino 100ml",
       "marca": "Natura",
@@ -785,27 +926,6 @@
       "precoFonte": "https://www.natura.com.br/p/desodorante-colonia-kaiak-masculino-100-ml/NATBRA-108400",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-20"
-    },
-    {
-      "id": "chronos-hidratante-facial",
-      "nome": "Chronos Derma Hidratante Acqua Renovador 40g",
-      "marca": "Natura",
-      "categoria": "Skincare",
-      "tags": [
-        "skincare",
-        "natura"
-      ],
-      "precoCentavos": 17900,
-      "precoConfirmado": true,
-      "descricao": "Hidratação diária para manter a pele saudável, macia e protegida.",
-      "foto": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/dwc3d44a71/Produtos/NATBRA-91849_1.jpg?sw=600&q=80",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/chronos-acqua-biohidratante-renovador-40-g/NATBRA-91849",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-21"
     },
     {
       "id": "siage-mascara-capilar",
@@ -859,7 +979,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 15580,
+      "precoCentavos": 12499,
       "precoConfirmado": true,
       "descricao": "Loção Hidratante Corporal Nativa SPA Uva Merlot 100ml + Body Splash Nativa SPA Uva Merlot 200ml.",
       "foto": "imagens/produtos/kit-presente-natal-nativa-spa-uva-merlot-2-itens.jpg",
@@ -870,7 +990,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/-kit-presente-natal-nativa-spa-uva-merlot-2-itens",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-21",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B94574/d851d35c-7adb-4af6-aed5-08e7355c653e-bt-15-26-natal-estojos-nspa-uva-merlot-94574-1.png"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/B94574/d851d35c-7adb-4af6-aed5-08e7355c653e-bt-15-26-natal-estojos-nspa-uva-merlot-94574-1.png",
+      "precoAntigoCentavos": 15580
     },
     {
       "id": "siage-cauterizacao-dos-fios-mascara-capilar-250g",
@@ -1101,7 +1222,7 @@
         "corpo & banho",
         "o boticario"
       ],
-      "precoCentavos": 16990,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Creme acetinado hidratante desodorante corporal Lily L'Or, 200g.",
       "foto": "imagens/produtos/lily-l-or-creme-acetinado-corporal-200g.jpg",
@@ -1112,7 +1233,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/o-boticario-lily-lor-creme-acetinado-hidratante-desodorante-corporal-200g",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-22",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B86809/2e029441-10c3-4ce4-bc3a-c9588925af6a-bt-16-26-lilylor-creme-acetinado-250ml-86809-1.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B86809/2e029441-10c3-4ce4-bc3a-c9588925af6a-bt-16-26-lilylor-creme-acetinado-250ml-86809-1.jpg",
+      "precoAntigoCentavos": 16990
     },
     {
       "id": "kit-presente-natal-malbec-eau-de-parfum-3-itens",
@@ -1124,7 +1246,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 40070,
+      "precoCentavos": 28990,
       "precoConfirmado": true,
       "descricao": "Malbec Eau de Parfum 100ml, Loção Hidratante 200ml e Body Spray 100ml.",
       "foto": "imagens/produtos/kit-presente-natal-malbec-eau-de-parfum-3-itens.jpg",
@@ -1135,7 +1257,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/kit-presente-natal-malbec-edp-3-itens",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-11-25",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B94137/de238301-b7eb-4bc4-8085-6175befa9dda-bt-15-26-natal-estojos-malbec-edp-94137-1.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B94137/de238301-b7eb-4bc4-8085-6175befa9dda-bt-15-26-natal-estojos-malbec-edp-94137-1.jpg",
+      "precoAntigoCentavos": 32770
     },
     {
       "id": "kit-presente-natal-elysee-2-itens",
@@ -1147,7 +1270,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 47980,
+      "precoCentavos": 38499,
       "precoConfirmado": true,
       "descricao": "Elysée Eau de Parfum e Creme Acetinado Hidratante Corporal Elysée.",
       "foto": "imagens/produtos/kit-presente-natal-elysee-2-itens.jpg",
@@ -1158,7 +1281,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/kit-presente-natal-elysee-2-itens",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-22",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B94525/8c911753-5901-4c5b-9f11-e572bd53212c-bt-15-26-natal-estojos-elysee-94525-1.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B94525/8c911753-5901-4c5b-9f11-e572bd53212c-bt-15-26-natal-estojos-elysee-94525-1.jpg",
+      "precoAntigoCentavos": 47980
     },
     {
       "id": "malbec-locao-hidratante-corporal-200ml",
@@ -1416,7 +1540,7 @@
       "precoConfirmado": true,
       "descricao": "Óleo desodorante corporal Sève Amêndoas Doces, 200ml.",
       "foto": "imagens/produtos/seve-oleo-corporal-amendoas-doces-200ml.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
@@ -1424,28 +1548,6 @@
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-21",
       "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-19081_1.jpg?sw=800&q=85"
-    },
-    {
-      "id": "seve-creme-corporal-amendoas-doces-200g",
-      "nome": "Sève Creme Corporal Amêndoas Doces 200g",
-      "marca": "Natura",
-      "categoria": "Corpo & Banho",
-      "tags": [
-        "corpo & banho",
-        "natura"
-      ],
-      "precoCentavos": 11290,
-      "precoConfirmado": true,
-      "descricao": "Creme nutritivo corporal Sève Amêndoas Doces, 200g.",
-      "foto": "imagens/produtos/seve-creme-corporal-amendoas-doces-200g.jpg",
-      "emEstoque": true,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/c/seve",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-21",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-189568_1.jpg?sw=800&q=85"
     },
     {
       "id": "boti-baby-colonia-do-sol-infantil-100ml",
@@ -1479,7 +1581,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 23270,
+      "precoCentavos": 17999,
       "precoConfirmado": true,
       "descricao": "Body splash, loção hidratante corporal e creme para as mãos Nativa SPA Ameixa Negra.",
       "foto": "imagens/produtos/kit-presente-natal-nativa-spa-ameixa-negra-3-itens.jpg",
@@ -1490,7 +1592,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/-kit-presente-natal-nativa-spa-ameixa-negra-3-itens",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-22",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B94154/bdc9b329-cfc4-460d-b397-5947684506b7-bt-15-26-natal-estojos-nspa-ameixa-negra-94154-1.png"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_600,f_auto,q_auto:eco/v1/imagens/product/B94154/bdc9b329-cfc4-460d-b397-5947684506b7-bt-15-26-natal-estojos-nspa-ameixa-negra-94154-1.png",
+      "precoAntigoCentavos": 23270
     },
     {
       "id": "kit-presente-natal-splashes-cuide-se-bem-3-itens",
@@ -1506,7 +1609,7 @@
       "precoConfirmado": true,
       "descricao": "Três body splashes Cuide-se Bem de 60ml: Pessegura, Nuvem e Morango e Leite.",
       "foto": "imagens/produtos/kit-presente-natal-splashes-cuide-se-bem-3-itens.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
