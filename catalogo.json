@@ -221,7 +221,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 24280,
+      "precoCentavos": 19999,
       "precoConfirmado": true,
       "descricao": "Arbo Desodorante Colônia 100ml e Shower Gel Cabelo e Corpo Arbo 200g, em caixa de presente.",
       "foto": "imagens/produtos/kit-presente-arbo-colonia-shower-gel.jpg",
@@ -232,7 +232,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/kit-presente-dia-dos-pais-arbo-2-itens-2026/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B90239/15b81d62-da28-4664-a0b7-b2e4fce27fcc-bt-09-26-estojo-pais-arbo-90239-1.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B90239/15b81d62-da28-4664-a0b7-b2e4fce27fcc-bt-09-26-estojo-pais-arbo-90239-1.jpg",
+      "precoAntigoCentavos": 24280
     },
     {
       "id": "kit-cuide-se-bem-suspiros-de-amor-locao-body-splash",
@@ -1746,14 +1747,14 @@
     },
     {
       "id": "her-corde",
-      "nome": "Her corde",
+      "nome": "Her Corde",
       "marca": "O Boticário",
       "categoria": "Perfumaria",
       "tags": [
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 22990,
+      "precoCentavos": 25490,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/her-corde-my0541ub.jpg",
@@ -2395,14 +2396,15 @@
         "perfumaria",
         "o boticario"
       ],
-      "precoCentavos": 17490,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/floratta-rose-mxxhfym7.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": true,
-      "maisVendido": false
+      "maisVendido": false,
+      "precoAntigoCentavos": 17490
     },
     {
       "id": "floratta-blue",
