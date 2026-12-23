@@ -28,6 +28,94 @@
   ],
   "produtos": [
     {
+      "id": "cuide-se-bem-deleite-body-splash-200ml",
+      "nome": "Cuide-se Bem Deleite Body Splash 200ml",
+      "marca": "O Boticário",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "o boticario"
+      ],
+      "precoCentavos": 9590,
+      "precoConfirmado": true,
+      "descricao": "Body splash desodorante colônia Cuide-se Bem Deleite, 200ml.",
+      "foto": "imagens/produtos/cuide-se-bem-deleite-body-splash-200ml.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.boticario.com.br/produto/body-splash-cuide-se-bem-deleite-200ml-v4/",
+      "precoFonteNome": "O Boticário (site oficial)",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94285/645e9867-0892-4c57-b49e-bc9f2b0af477-bt-16-26-cbem-deleite-bodysplash-200ml-v4-94285-1.jpg"
+    },
+    {
+      "id": "cuide-se-bem-deleite-chocolatudo-body-splash-200ml",
+      "nome": "Cuide-se Bem Deleite Chocolatudo Body Splash 200ml",
+      "marca": "O Boticário",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "o boticario"
+      ],
+      "precoCentavos": 9490,
+      "precoConfirmado": true,
+      "descricao": "Body splash desodorante colônia Cuide-se Bem Deleite Chocolatudo, 200ml.",
+      "foto": "imagens/produtos/cuide-se-bem-deleite-chocolatudo-body-splash-200ml.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.boticario.com.br/produto/body-splash-desodorante-colonia-cuidese-bem-deleite-chocolatudo-200ml",
+      "precoFonteNome": "O Boticário (site oficial)",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B58132/acb03d4f-5544-4815-bfa9-9061695a98d7-bot-58132-cuide-se-bem-de-leite-chocolatudo-body-splash-frontal-01.jpg"
+    },
+    {
+      "id": "dream-viagem-encantada-body-splash-200ml",
+      "nome": "Dream Viagem Encantada Body Splash 200ml",
+      "marca": "O Boticário",
+      "categoria": "Corpo & Banho",
+      "tags": [
+        "corpo & banho",
+        "o boticario"
+      ],
+      "precoCentavos": 11990,
+      "precoConfirmado": true,
+      "descricao": "Body splash desodorante colônia Dream Viagem Encantada, 200ml.",
+      "foto": "imagens/produtos/dream-viagem-encantada-body-splash-200ml.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.boticario.com.br/produto/body-splash-desodorante-colonia-dream-viagem-encantada-200ml/",
+      "precoFonteNome": "O Boticário (site oficial)",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B47908/f8c08d5d-0853-4ce2-9b02-dffed3299396-bot-47908-dream-viagem-encantada-splash-01.jpg"
+    },
+    {
+      "id": "siage-the-ultimates-affinite-4d-elixir-90ml",
+      "nome": "Siàge The Ultimates The Affinité 4D Elixir 90ml",
+      "marca": "Eudora",
+      "categoria": "Cabelos",
+      "tags": [
+        "cabelos",
+        "eudora"
+      ],
+      "precoCentavos": 9499,
+      "precoConfirmado": true,
+      "descricao": "Finalizador capilar Siàge The Ultimates The Affinité 4D Elixir, 90ml.",
+      "foto": "imagens/produtos/siage-the-ultimates-affinite-4d-elixir-90ml.jpg",
+      "emEstoque": true,
+      "destaque": false,
+      "novo": false,
+      "maisVendido": false,
+      "precoFonte": "https://www.eudora.com.br/produto/finalizador-capilar-siage-the-ultimates-the-affinite-4d-elixir-90ml/",
+      "precoFonteNome": "Eudora (site oficial)",
+      "precoData": "2026-12-23",
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/E90186/8bd314a9-7f7c-4ba2-83b0-0076137b7053-e90186-1.jpg"
+    },
+    {
       "id": "kit-presente-natal-floratta-red-3-itens",
       "nome": "Kit Presente Natal Floratta Red (3 itens)",
       "marca": "O Boticário",
