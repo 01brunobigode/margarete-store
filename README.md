@@ -29,9 +29,11 @@ Instagram, endereço de retirada e WhatsApp ficam em *Dados da loja*.
 | Arquivo | O que é |
 |---|---|
 | `catalogo.json` | Produtos, preços, cupons e configurações (o painel gera este arquivo) |
+| `detalhes.json` | Textos longos, características e fotos extras da página de cada produto (o painel não altera) |
 | `imagens/` | Fotos dos produtos |
 | `css/loja.css` | Visual do site. Cores e fontes ficam nas variáveis no topo do arquivo |
 | `css/vitrine.css` | Visual da vitrine: topo, cenários, arcos, ofertas, rodapé |
+| `css/produto.css` | Visual da página de cada produto (`#produto-<id>`) |
 | `js/efeitos.js` | Animações: partículas, cortina entre marcas, movimento dos cartões |
 | `js/loja.js` | Funcionamento da loja, da sacola e do painel |
 | `index.html` | Estrutura da página e textos fixos (topo, faixa de vantagens e rodapé) |
