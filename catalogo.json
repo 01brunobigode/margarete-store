@@ -3118,7 +3118,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Nutri Acid.Complex com shampoo 250ml, condicionador 200ml e máscara Concentrada 250g.",
       "foto": "imagens/produtos/kit-siage-nutri-acid-complex-shampoo-condicionador-mascara.jpg",
@@ -3128,7 +3128,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/eudora/cabelos/",
       "precoFonteNome": "Soma do preço cheio dos produtos (Beleza na Web, loja oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-acelera-o-crescimento-shampoo-condicionador-mascara",
@@ -3140,7 +3141,7 @@
         "eudora",
         "kit"
       ],
-      "precoCentavos": 17770,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Kit Eudora Siàge Acelera o Crescimento com shampoo 250ml, condicionador 200ml e máscara Antiquebra 250g.",
       "foto": "imagens/produtos/kit-siage-acelera-o-crescimento-shampoo-condicionador-mascara.jpg",
@@ -3150,7 +3151,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.eudora.com.br/produto/combo-siage-acelera-o-crescimento-shampoo-250ml-mascara-capilar-250g-condicionador-200ml/",
       "precoFonteNome": "Eudora (site oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 17770
     },
     {
       "id": "kit-siage-nutri-rose-shampoo-condicionador-mascara",
