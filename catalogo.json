@@ -321,7 +321,7 @@
     },
     {
       "id": "tododia-energia-flor-de-gengibre-e-tangerina-sabonete-em-barra-5-un",
-      "nome": "Tododia Energia Flor de Gengibre e Tangerina Sabonete em Barra 5 unidades",
+      "nome": "Tododia Energia Flor de Gengibre e Tangerina Sabonete Em Barra 5 Unidades",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
@@ -329,22 +329,21 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 3690,
+      "precoCentavos": 3490,
+      "precoFonteNome": "Natura (site oficial)",
+      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-152302",
+      "precoData": "2026-12-23",
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra puro vegetal de 90g, Natura Tododia Energia Flor de Gengibre e Tangerina.",
       "foto": "imagens/produtos/tododia-energia-flor-de-gengibre-e-tangerina-sabonete-em-barra-5-un.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-152302",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-152302_1.jpg?sw=1000&q=90"
+      "maisVendido": false
     },
     {
       "id": "tododia-alecrim-e-salvia-sabonete-em-barra-5-un",
-      "nome": "Tododia Alecrim e Sálvia Sabonete em Barra 5 unidades",
+      "nome": "Tododia Alecrim e Sálvia Sabonete Em Barra 5 Unidades",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
@@ -352,18 +351,17 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 3690,
+      "precoCentavos": 3490,
+      "precoFonteNome": "Natura (site oficial)",
+      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-72147",
+      "precoData": "2026-12-23",
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra puro vegetal de 90g, Natura Tododia Alecrim e Sálvia.",
       "foto": "imagens/produtos/tododia-alecrim-e-salvia-sabonete-em-barra-5-un.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-72147",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-72147_1.jpg?sw=1000&q=90"
+      "maisVendido": false
     },
     {
       "id": "tododia-amora-e-flor-de-pessego-sabonete-em-barra-5-un",
@@ -375,7 +373,7 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 3690,
+      "precoCentavos": 3490,
       "precoFonteNome": "Natura (site oficial)",
       "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-181138",
       "precoData": "2026-12-23",
@@ -389,7 +387,7 @@
     },
     {
       "id": "tododia-noz-peca-e-cacau-sabonete-em-barra-5-un",
-      "nome": "Tododia Noz Pecã e Cacau Sabonete em Barra 5 unidades",
+      "nome": "Tododia Noz Pecã e Cacau Sabonete Em Barra 5 Unidades",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
@@ -397,22 +395,21 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 3690,
+      "precoCentavos": 3490,
+      "precoFonteNome": "Natura (site oficial)",
+      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-2832",
+      "precoData": "2026-12-23",
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra puro vegetal de 90g, Natura Tododia Noz Pecã e Cacau.",
       "foto": "imagens/produtos/tododia-noz-peca-e-cacau-sabonete-em-barra-5-un.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-2832",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-2832_1.jpg?sw=1000&q=90"
+      "maisVendido": false
     },
     {
       "id": "tododia-amora-vermelha-e-jabuticaba-sabonete-em-barra-5-un",
-      "nome": "Tododia Amora Vermelha e Jabuticaba Sabonete em Barra 5 unidades",
+      "nome": "Tododia Amora Vermelha e Jabuticaba Sabonete Em Barra 5 Unidades",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
@@ -420,18 +417,17 @@
         "natura",
         "tododia"
       ],
-      "precoCentavos": 3690,
+      "precoCentavos": 3490,
+      "precoFonteNome": "Natura (site oficial)",
+      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-87512",
+      "precoData": "2026-12-23",
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra puro vegetal de 90g, Natura Tododia Amora Vermelha e Jabuticaba.",
       "foto": "imagens/produtos/tododia-amora-vermelha-e-jabuticaba-sabonete-em-barra-5-un.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/p/sabonete-em-barra-tododia/NATBRA-87512",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-87512_1.jpg?sw=1000&q=90"
+      "maisVendido": false
     },
     {
       "id": "tododia-roma-e-flor-de-amora-sabonete-em-barra-5-un",
@@ -741,7 +737,7 @@
         "natura",
         "infantil"
       ],
-      "precoCentavos": 5350,
+      "precoCentavos": 3999,
       "precoConfirmado": true,
       "descricao": "Miniatura do sabonete líquido da cabeça aos pés Natura Mamãe e Bebê, 50ml.",
       "foto": "imagens/produtos/mamae-e-bebe-sabonete-liquido-50ml.jpg",
@@ -752,7 +748,8 @@
       "precoFonte": "https://www.natura.com.br/p/sabonete-liquido-da-cabeca-aos-pes-50-ml/NATBRA-92817",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-92817_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-92817_1.jpg?sw=1000&q=90",
+      "precoAntigoCentavos": 5350
     },
     {
       "id": "kit-tododia-cereja-e-avela-sabonete-creme-body-splash",
@@ -863,7 +860,7 @@
         "tododia",
         "kit"
       ],
-      "precoCentavos": 21070,
+      "precoCentavos": 15999,
       "precoConfirmado": true,
       "descricao": "Caixa com 5 sabonetes em barra de 90g, creme para o corpo 400ml e body splash 200ml Natura Tododia Flor de Pera e Melissa.",
       "foto": "imagens/produtos/kit-tododia-flor-de-pera-e-melissa-sabonete-creme-body-splash.jpg",
@@ -873,7 +870,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.natura.com.br/c/tododia",
       "precoFonteNome": "Natura (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 21070
     },
     {
       "id": "kit-tododia-jambo-rosa-e-flor-de-caju-sabonete-creme-body-splash",
@@ -1415,7 +1413,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 19980,
+      "precoCentavos": 16999,
       "precoConfirmado": true,
       "descricao": "Loção Corporal 400ml e Body Splash 200ml Nativa Spa Ameixa Negra.",
       "foto": "imagens/produtos/kit-nativa-spa-ameixa-negra-locao-body-splash.jpg",
@@ -1425,7 +1423,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.boticario.com.br/nativa-spa/ameixa-negra/",
       "precoFonteNome": "O Boticário (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 19980
     },
     {
       "id": "kit-nativa-spa-ameixa-intensa-creme-body-splash",
@@ -1437,7 +1436,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 19980,
+      "precoCentavos": 16999,
       "precoConfirmado": true,
       "descricao": "Creme Perfumado Corporal 400ml e Body Splash 200ml Nativa Spa Ameixa Intensa.",
       "foto": "imagens/produtos/kit-nativa-spa-ameixa-intensa-creme-body-splash.jpg",
@@ -1447,7 +1446,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.boticario.com.br/produto/combo-nativa-spa-ameixa-intensa-body-splash-desodorante-colonia-200ml-creme-perfumado-hidratante-corporal-400ml/",
       "precoFonteNome": "O Boticário (site oficial)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 19980
     },
     {
       "id": "kit-nativa-spa-ameixa-sabonete-body-splash",
@@ -1482,7 +1482,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 14480,
+      "precoCentavos": 12499,
       "precoConfirmado": true,
       "descricao": "Shampoo 250ml e Máscara Condicionante 200ml Lily L'Or Nutrição Iluminadora.",
       "foto": "imagens/produtos/kit-lily-l-or-shampoo-mascara.jpg",
@@ -1492,7 +1492,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/o-boticario/lily/",
       "precoFonteNome": "Beleza na Web, loja oficial (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 14480
     },
     {
       "id": "kit-lily-l-or-shampoo-mascara-oleo-elixir",
@@ -1504,7 +1505,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 27470,
+      "precoCentavos": 24999,
       "precoConfirmado": true,
       "descricao": "Shampoo 250ml, Máscara Condicionante 200ml e Óleo Elixir Acetinado Capilar 50ml Lily.",
       "foto": "imagens/produtos/kit-lily-l-or-shampoo-mascara-oleo-elixir.jpg",
@@ -1514,7 +1515,8 @@
       "maisVendido": false,
       "precoFonte": "https://www.belezanaweb.com.br/o-boticario/lily/",
       "precoFonteNome": "Beleza na Web, loja oficial (soma do preço cheio dos produtos)",
-      "precoData": "2026-12-23"
+      "precoData": "2026-12-23",
+      "precoAntigoCentavos": 27470
     },
     {
       "id": "cuide-se-bem-deleite-body-splash-200ml",
