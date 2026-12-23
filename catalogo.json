@@ -125,7 +125,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 28470,
+      "precoCentavos": 20999,
       "precoConfirmado": true,
       "descricao": "Floratta Red Desodorante Colônia 75ml, Loção Hidratante Corporal 200ml e lata de presente.",
       "foto": "imagens/produtos/kit-presente-natal-floratta-red-3-itens.jpg",
@@ -136,7 +136,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/kit-presente-natal-floratta-red-3-itens-2026/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94146/e0971162-262c-440d-998e-b904fa797811-bt-15-26-natal-estojos-floratta-red-94146-1.png"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94146/e0971162-262c-440d-998e-b904fa797811-bt-15-26-natal-estojos-floratta-red-94146-1.png",
+      "precoAntigoCentavos": 28470
     },
     {
       "id": "kit-presente-natal-floratta-red-2-itens",
@@ -148,7 +149,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 9780,
+      "precoCentavos": 6999,
       "precoConfirmado": true,
       "descricao": "Loção Hidratante Corporal Floratta Red 75ml e Body Spray Desodorante Floratta Red 100ml, em caixa de presente.",
       "foto": "imagens/produtos/kit-presente-natal-floratta-red-2-itens.jpg",
@@ -159,7 +160,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/-kit-presente-natal-floratta-red-2-itens/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94162/42116602-6a47-4078-97ea-e7c07e6d13ec-bt-15-26-natal-estojos-floratta-red-94162-1.png"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94162/42116602-6a47-4078-97ea-e7c07e6d13ec-bt-15-26-natal-estojos-floratta-red-94162-1.png",
+      "precoAntigoCentavos": 9780
     },
     {
       "id": "kit-presente-natal-clash-2-itens",
@@ -171,7 +173,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 24980,
+      "precoCentavos": 18999,
       "precoConfirmado": true,
       "descricao": "Clash Desodorante Colônia 100ml e Hidratante Gel Facial Refrescante Clash 80g, em caixa de presente.",
       "foto": "imagens/produtos/kit-presente-natal-clash-2-itens.jpg",
@@ -182,7 +184,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/kit-presente-natal-clash-2-itens/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94576/97df1e45-df5e-4d0f-a820-ed94c02d11da-bt-15-26-natal-estojos-clash-94576-1.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B94576/97df1e45-df5e-4d0f-a820-ed94c02d11da-bt-15-26-natal-estojos-clash-94576-1.jpg",
+      "precoAntigoCentavos": 24980
     },
     {
       "id": "kit-presente-natal-arbo-2-itens",
@@ -194,7 +197,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 22280,
+      "precoCentavos": 19999,
       "precoConfirmado": true,
       "descricao": "Arbo Desodorante Colônia 100ml e Body Spray Desodorante Arbo 100ml, em caixa de Natal.",
       "foto": "imagens/produtos/kit-presente-natal-arbo-2-itens.jpg",
@@ -205,7 +208,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/kit-presente-natal-arbo-2-itens/",
       "precoFonteNome": "O Boticário (site oficial)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B86179/9b11b606-9fce-4b8e-b6f4-edca9969fdec-bot-86179-arbo-kit-natal-01.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B86179/9b11b606-9fce-4b8e-b6f4-edca9969fdec-bot-86179-arbo-kit-natal-01.jpg",
+      "precoAntigoCentavos": 22280
     },
     {
       "id": "kit-presente-arbo-colonia-shower-gel",
@@ -240,7 +244,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 17480,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Loção Hidratante Corporal 400ml e Splash Corpo e Cabelo 200ml Cuide-se Bem Suspiros de Amor.",
       "foto": "imagens/produtos/kit-cuide-se-bem-suspiros-de-amor-locao-body-splash.jpg",
@@ -251,7 +255,8 @@
       "precoFonte": "https://www.belezanaweb.com.br/combo-cuide-se-bem-suspiros-de-amor-splash-corpo-e-cabelo-200ml-locao-corporal-400ml",
       "precoFonteNome": "Beleza na Web (loja oficial, vendido por O Boticário)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B202611172146/0f3df3af-960d-40ce-840d-1b5913079760-b202611172146.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B202611172146/0f3df3af-960d-40ce-840d-1b5913079760-b202611172146.jpg",
+      "precoAntigoCentavos": 17480
     },
     {
       "id": "kit-cuide-se-bem-deleite-locao-body-splash",
@@ -267,7 +272,7 @@
       "precoConfirmado": true,
       "descricao": "Loção Hidratante Corporal 400ml e Body Splash 200ml Cuide-se Bem Deleite.",
       "foto": "imagens/produtos/kit-cuide-se-bem-deleite-locao-body-splash.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
@@ -286,7 +291,7 @@
         "o boticario",
         "kit"
       ],
-      "precoCentavos": 17480,
+      "precoCentavos": 15999,
       "precoConfirmado": true,
       "descricao": "Loção Hidratante Corporal 400ml e Body Splash 200ml Cuide-se Bem Nuvem.",
       "foto": "imagens/produtos/kit-cuide-se-bem-nuvem-locao-body-splash.jpg",
@@ -297,7 +302,8 @@
       "precoFonte": "https://www.boticario.com.br/produto/locao-hidratante-desodorante-corporal-cuidese-bem-nuvem-400ml-v2/",
       "precoFonteNome": "O Boticário (soma do preço cheio: loção R$ 78,90 + body splash R$ 95,90)",
       "precoData": "2026-12-23",
-      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B88688/ffc5baf1-46fd-4901-9da8-dbd6e2331d60-bot-88688-cuide-se-bem-nuvem-creme-hidratante-01.jpg"
+      "fotoFonte": "https://cdn.gbmedia.com.br/images/w_1000,f_jpg,q_90/v1/imagens/product/B88688/ffc5baf1-46fd-4901-9da8-dbd6e2331d60-bot-88688-cuide-se-bem-nuvem-creme-hidratante-01.jpg",
+      "precoAntigoCentavos": 17480
     },
     {
       "id": "kit-seve-amendoas-doces-hidratante-sabonete",
