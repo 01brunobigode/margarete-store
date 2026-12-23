@@ -3776,7 +3776,7 @@
         "perfumaria",
         "natura"
       ],
-      "precoCentavos": 14999,
+      "precoCentavos": 13999,
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/humor-primeiro-mxxpemg4.jpg",
@@ -5232,7 +5232,7 @@
         "perfumaria",
         "natura"
       ],
-      "precoCentavos": 18990,
+      "precoCentavos": 14999,
       "precoConfirmado": true,
       "descricao": "Desodorante colônia masculina Kaiak Extremo, 100ml.",
       "foto": "imagens/produtos/kaiak-extremo-desodorante-colonia-masculino-100ml.jpg",
@@ -5243,7 +5243,8 @@
       "precoFonte": "https://www.natura.com.br/c/kaiak",
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-21",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-115668_1.jpg?sw=800&q=85"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-115668_1.jpg?sw=800&q=85",
+      "precoAntigoCentavos": 18990
     },
     {
       "id": "nature-pula-pula-colonia-infantil-100ml",
@@ -5311,28 +5312,6 @@
       "precoFonteNome": "Natura (site oficial)",
       "precoData": "2026-12-21",
       "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-252007_1.jpg?sw=800&q=85"
-    },
-    {
-      "id": "seve-oleo-corporal-amendoas-doces-200ml",
-      "nome": "Sève Óleo Corporal Amêndoas Doces 200ml",
-      "marca": "Natura",
-      "categoria": "Corpo & Banho",
-      "tags": [
-        "corpo & banho",
-        "natura"
-      ],
-      "precoCentavos": 11990,
-      "precoConfirmado": true,
-      "descricao": "Óleo desodorante corporal Sève Amêndoas Doces, 200ml.",
-      "foto": "imagens/produtos/seve-oleo-corporal-amendoas-doces-200ml.jpg",
-      "emEstoque": false,
-      "destaque": false,
-      "novo": false,
-      "maisVendido": false,
-      "precoFonte": "https://www.natura.com.br/c/seve",
-      "precoFonteNome": "Natura (site oficial)",
-      "precoData": "2026-12-21",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/NATBRA-19081_1.jpg?sw=800&q=85"
     },
     {
       "id": "boti-baby-colonia-do-sol-infantil-100ml",
@@ -5460,7 +5439,7 @@
       "precoConfirmado": true,
       "descricao": "Creme nutritivo para o corpo Tododia Ameixa e Flor de Baunilha, 400ml.",
       "foto": "imagens/produtos/tododia-ameixa-e-flor-de-baunilha-creme-corporal-400ml.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
