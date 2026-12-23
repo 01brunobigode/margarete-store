@@ -28,28 +28,24 @@
   ],
   "produtos": [
     {
-      "id": "kit-natal-seve-amendoas-doces-oleo-hidratante-sabonete",
-      "nome": "Kit Natal Sève Amêndoas Doces: Óleo 200ml + Hidratante 300ml + Sabonete 90g",
+      "id": "kit-seve-amendoas-doces-hidratante-sabonete",
+      "nome": "Kit Sève Amêndoas Doces: Hidratante Corporal 300ml + Sabonete em Barra 90g",
       "marca": "Natura",
       "categoria": "Corpo & Banho",
       "tags": [
         "corpo & banho",
         "natura",
-        "sabonete",
-        "presente"
+        "sabonete"
       ],
-      "precoCentavos": 20440,
-      "precoConfirmado": true,
-      "descricao": "Kit Natura Sève Amêndoas Doces com óleo corporal 200ml, desodorante hidratante corporal 300ml e sabonete em barra perfumado 90g.",
-      "foto": "imagens/produtos/kit-natal-seve-amendoas-doces-oleo-hidratante-sabonete.jpg",
+      "precoCentavos": 999,
+      "precoConfirmado": false,
+      "descricao": "Kit Natura Sève Amêndoas Doces com desodorante hidratante corporal 300ml e sabonete em barra perfumado 90g.",
+      "foto": "imagens/produtos/kit-seve-amendoas-doces-hidratante-sabonete.jpg",
       "emEstoque": true,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
-      "precoFonte": "https://brcatalogos.com.br/revista-natura/produtos/kit-natal-oleo-hidratante-e-sabonete-seve-amendoas-doces-264730",
-      "precoFonteNome": "Revista Natura ciclo 19/2026 (preço cheio)",
-      "precoData": "2026-12-23",
-      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-264730_1.jpg?sw=1000&q=90"
+      "fotoFonte": "https://production.na01.natura.com/dw/image/v2/BFKR_PRD/on/demandware.static/-/Sites-natura-br-storefront-catalog/default/Produtos/NATBRA-264730_2.jpg?sw=1000&q=90"
     },
     {
       "id": "ekos-sabonetes-castanha-maracuja-pitanga-buriti-4un",
