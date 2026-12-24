@@ -1331,7 +1331,7 @@
       "precoConfirmado": true,
       "descricao": "Creme Perfumado Desodorante Corporal Nativa Spa Rosas Secretas, 50ml.",
       "foto": "imagens/produtos/nativa-spa-rosas-secretas-creme-perfumado-50ml.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": false,
       "maisVendido": false,
@@ -3242,7 +3242,7 @@
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/glamour-intenso-my0540ck.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": true,
       "maisVendido": false
@@ -3944,7 +3944,7 @@
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/floratta-red-passion-mxxhg23f.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": false,
       "novo": true,
       "maisVendido": false
