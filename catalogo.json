@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-23",
+  "atualizadoEm": "2026-12-25",
   "config": {
     "loja": "Margarete Store",
     "whatsapp": "5511976173954",
@@ -3483,7 +3483,7 @@
       "precoConfirmado": true,
       "descricao": "",
       "foto": "imagens/kit-magnific-rouge-camelia-mxxpdvo7.jpg",
-      "emEstoque": true,
+      "emEstoque": false,
       "destaque": true,
       "novo": true,
       "maisVendido": false,
